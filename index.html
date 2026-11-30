@@ -145,6 +145,40 @@ h1{font:600 clamp(40px,7vw,66px)/1.05 "Cormorant Garamond",Georgia,serif;letter-
 .play-button:disabled{filter:grayscale(.7);cursor:default;transform:none}
 .play-button:focus-visible,.pill:focus-visible,.tab:focus-visible{outline:2px solid #6e4329;outline-offset:3px}
 
+/* ---------- current track / animated equalizer ---------- */
+.music-card.is-current{border-color:#b27a45;box-shadow:0 0 0 2px #e4c28b,0 0 22px #c69a5b55,0 8px 18px #72503320,inset 0 0 0 4px #fffaf0,inset 0 0 0 5.5px #e6cba3}
+.music-card.is-playing .track-title{color:#98583d}
+.music-card.is-playing .artwork{box-shadow:0 0 0 2px #d7b77e,0 0 17px #c99a5b77}
+.music-card.is-playing .track-title:after{content:"  ♫";font-size:.72em;color:#b27a45;white-space:nowrap}
+.music-card.is-playing .play-wrap:before,.music-card.is-playing .play-wrap:after{animation:leaf-dance 2.4s ease-in-out infinite alternate}
+@keyframes leaf-dance{from{transform:rotate(-60deg) translateY(0)}to{transform:rotate(-48deg) translateY(-3px)}}
+.eq{display:inline-flex;align-items:center;gap:2px;height:17px;margin-left:8px;vertical-align:middle}
+.eq i{display:block;width:3px;height:5px;border-radius:3px;background:#a9684d;transform-origin:center;animation:eq-bounce .72s ease-in-out infinite alternate}
+.eq i:nth-child(2){animation-delay:.16s}.eq i:nth-child(3){animation-delay:.31s}.eq i:nth-child(4){animation-delay:.08s}
+@keyframes eq-bounce{from{height:4px}to{height:16px}}
+.music-card:not(.is-playing) .eq{display:none}
+/* ---------- persistent mini player ---------- */
+.mini-player{position:fixed;z-index:50;left:50%;bottom:16px;transform:translate(-50%,calc(100% + 35px));opacity:0;pointer-events:none;width:min(720px,calc(100% - 28px));padding:11px 16px;border:1.5px solid #c49a62;border-radius:18px;background:linear-gradient(135deg,rgba(255,250,240,.97),rgba(246,229,203,.97));box-shadow:0 8px 30px #50351f35,inset 0 0 0 3px #fffaf0;display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:12px;backdrop-filter:blur(12px);transition:transform .28s ease,opacity .28s ease}
+.mini-player.visible{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+.mini-cover{width:48px;height:48px;object-fit:cover;border-radius:10px;border:1px solid #c49a62}
+.mini-main{min-width:0}
+.mini-kicker{font:600 10px "Cormorant Garamond",serif;letter-spacing:.15em;color:#a17a50;text-transform:uppercase;display:flex;align-items:center;gap:5px}
+.mini-title{font-size:15px;font-weight:600;color:#633d27;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:1px 0 5px}
+.mini-progress{display:flex;align-items:center;gap:7px;font:11px "Cormorant Garamond",serif;color:#8b6b4d}
+.mini-progress input{min-width:0;width:100%;height:4px;accent-color:#a9684d;cursor:pointer}
+.mini-actions{display:flex;align-items:center;gap:7px}
+.mini-actions button{border:0;background:transparent;color:#80563a;cursor:pointer;padding:6px;border-radius:50%;font-size:19px;line-height:1}
+.mini-actions button:hover{background:#ead8bd}
+.mini-actions .mini-toggle{width:42px;height:42px;background:#a9684d;color:#fff8ed;border:2px solid #d8b47a;box-shadow:0 2px 0 #784a39;font-size:17px}
+.mini-actions .mini-toggle:hover{background:#92563f}
+@media(max-width:620px){
+ .mini-player{bottom:calc(10px + env(safe-area-inset-bottom));width:calc(100% - 18px);padding:9px 10px;grid-template-columns:42px minmax(0,1fr) auto;gap:9px;border-radius:15px}
+ .mini-cover{width:42px;height:42px}.mini-title{font-size:13px}.mini-kicker{font-size:9px}
+ .mini-actions{gap:2px}.mini-actions button{font-size:17px;padding:5px}.mini-actions .mini-toggle{width:38px;height:38px;font-size:15px}
+ body.has-mini-player .page{padding-bottom:95px}
+}
+@media(prefers-reduced-motion:reduce){.eq i,.music-card.is-playing .play-wrap:before,.music-card.is-playing .play-wrap:after{animation:none!important}}
+
 /* ---------- footer ---------- */
 .credit{position:relative;text-align:center;color:#7d5f43;font-size:11.5px;line-height:1.9;margin:6px -22px 0;padding:14px 16px 22px;background:linear-gradient(#f6e6cdee,#f3e1c4)}
 @media(max-width:620px){.credit{margin:6px -12px 0}}
@@ -219,13 +253,26 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
 </main>
 
 <audio id="audio" preload="none"></audio>
+<aside class="mini-player" id="mini-player" aria-label="再生中の曲" aria-live="polite">
+  <img class="mini-cover" id="mini-cover" src="images/icon.jpg" alt="">
+  <div class="mini-main">
+    <div class="mini-kicker">♫ NOW PLAYING <span class="eq"><i></i><i></i><i></i><i></i></span></div>
+    <div class="mini-title" id="mini-title">曲を選んでください</div>
+    <div class="mini-progress"><span id="mini-elapsed">0:00</span><input id="mini-seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"><span id="mini-duration">--:--</span></div>
+  </div>
+  <div class="mini-actions">
+    <button id="mini-prev" type="button" aria-label="前の曲">⏮</button>
+    <button class="mini-toggle" id="mini-toggle" type="button" aria-label="一時停止">Ⅱ</button>
+    <button id="mini-next" type="button" aria-label="次の曲">⏭</button>
+  </div>
+</aside>
 <template id="card-tpl">
   <article class="music-card">
     <span class="corner tl" aria-hidden="true">❧</span><span class="corner tr" aria-hidden="true">❧</span>
     <span class="corner bl" aria-hidden="true">❧</span><span class="corner br" aria-hidden="true">❧</span>
     <div class="artwork"><img alt="" loading="lazy"><span class="track-no"></span></div>
     <div class="track-info">
-      <h3 class="track-title"></h3>
+      <h3 class="track-title"></h3><span class="eq" aria-label="再生中"><i></i><i></i><i></i><i></i></span>
       <div class="track-sub"></div>
       <div class="labels"><span class="mp3-label">✦ MP3 ✦</span><a class="suno-link" target="_blank" rel="noopener" hidden>SUNO で開く ↗</a></div>
       <div class="timeline"><span class="elapsed">0:00</span><input class="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"><span class="duration">--:--</span></div>
@@ -249,6 +296,13 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
   const tpl = document.getElementById('card-tpl');
   const shuffleBtn = document.getElementById('shuffle');
   const fmt = n => Number.isFinite(n) ? `${Math.floor(n / 60)}:${String(Math.floor(n % 60)).padStart(2, '0')}` : '--:--';
+  const mini = document.getElementById('mini-player');
+  const miniTitle = document.getElementById('mini-title');
+  const miniCover = document.getElementById('mini-cover');
+  const miniElapsed = document.getElementById('mini-elapsed');
+  const miniDuration = document.getElementById('mini-duration');
+  const miniSeek = document.getElementById('mini-seek');
+  const miniToggle = document.getElementById('mini-toggle');
 
   let list = null, cards = [], current = -1, shuffle = false, order = [];
 
@@ -322,6 +376,11 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
     if (current >= 0 && cards[current]) { cards[current].classList.remove('is-current', 'is-playing'); setSeek(cards[current], 0); cards[current].querySelector('.elapsed').textContent = '0:00'; }
     current = i;
     card.classList.add('is-current');
+    miniTitle.textContent = song.title;
+    miniCover.src = song.cover || 'images/icon.jpg';
+    mini.classList.add('visible');
+    document.body.classList.add('has-mini-player');
+    miniElapsed.textContent = '0:00'; miniDuration.textContent = '--:--'; miniSeek.value = 0;
     audio.src = song.file;
     if (startRatio) audio.addEventListener('loadedmetadata', () => { audio.currentTime = audio.duration * startRatio; }, { once: true });
     audio.play().catch(() => {});
@@ -348,16 +407,36 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
     audio.currentTime = 0;
   }
 
-  audio.addEventListener('play', () => cards[current] && cards[current].classList.add('is-playing'));
-  audio.addEventListener('pause', () => cards[current] && cards[current].classList.remove('is-playing'));
-  audio.addEventListener('loadedmetadata', () => cards[current] && (cards[current].querySelector('.duration').textContent = fmt(audio.duration)));
+  audio.addEventListener('play', () => {
+    if (cards[current]) cards[current].classList.add('is-playing');
+    miniToggle.textContent = 'Ⅱ'; miniToggle.setAttribute('aria-label', '一時停止');
+  });
+  audio.addEventListener('pause', () => {
+    if (cards[current]) cards[current].classList.remove('is-playing');
+    miniToggle.textContent = '▶'; miniToggle.setAttribute('aria-label', '再生');
+  });
+  audio.addEventListener('loadedmetadata', () => {
+    if (cards[current]) cards[current].querySelector('.duration').textContent = fmt(audio.duration);
+    miniDuration.textContent = fmt(audio.duration);
+  });
   audio.addEventListener('timeupdate', () => {
     const card = cards[current]; if (!card) return;
     card.querySelector('.elapsed').textContent = fmt(audio.currentTime);
-    if (audio.duration) setSeek(card, audio.currentTime / audio.duration);
+    miniElapsed.textContent = fmt(audio.currentTime);
+    if (audio.duration) { const ratio = audio.currentTime / audio.duration; setSeek(card, ratio); miniSeek.value = Math.round(ratio * 1000); }
   });
   audio.addEventListener('ended', () => next());
   audio.addEventListener('error', () => { if (current >= 0) next(); });
+
+  miniToggle.addEventListener('click', toggle);
+  document.getElementById('mini-prev').addEventListener('click', prev);
+  document.getElementById('mini-next').addEventListener('click', () => next());
+  miniSeek.addEventListener('input', () => {
+    if (current < 0 || !Number.isFinite(audio.duration)) return;
+    const ratio = Number(miniSeek.value) / 1000;
+    audio.currentTime = audio.duration * ratio;
+    if (cards[current]) setSeek(cards[current], ratio);
+  });
 
   if ('mediaSession' in navigator) {
     navigator.mediaSession.setActionHandler('previoustrack', prev);

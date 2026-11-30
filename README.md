@@ -1,9 +1,11 @@
-# もちもちライフ ♫ Music Collection
+# 曲集ページのファイル置き場
 
-マビノギモバイルの「もちもち」が歌う曲集ページです。
-SUNO に登録していない人でも、ブラウザだけで聴けます。
+> ## ▶ 曲を聴くのはこちら：[mochimochi-music.github.io](https://mochimochi-music.github.io)
+> ここは曲集ページを動かすためのファイル（HTML・画像・MP3）の置き場です。
+> 曲を聴くときは、上のリンクから曲集ページを開いてください。
 
-**▶ https://mochimochi-music.github.io**
+マビノギモバイルの「もちもち」が歌う曲集ページのソースです。
+SUNO に登録していない人でも、曲集ページならブラウザだけで聴けます。
 
 ![もちもち](images/icon.jpg)
 

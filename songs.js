@@ -28,7 +28,8 @@ window.PLAYLISTS = [
       { title: "もちもちライフ 〜みんなでキャンプファイア〜", sub: "Campfire Together",       file: "music/13.mp3", cover: "images/covers/13.jpg", suno: "cdd14008-5e8c-44c3-9864-43d862d61044" },
       { title: "もちもちライフ 〜夜の海の ピアノ〜",     sub: "Piano by the Night Sea",      file: "music/14.mp3", cover: "images/covers/14.jpg", suno: "0e270bba-d9e0-455d-985e-347e3b9a1fcc" },
       { title: "もちもちライフ 〜あと いっかいだけ〜",   sub: "Just One More Time",          file: "music/15.mp3", cover: "images/covers/15.jpg", suno: "471d62d1-a02a-485a-90c2-eaed5b014de8" },
-      { title: "もちもちライフ 〜わたしの アビス〜",     sub: "My Abyss",                    file: "music/16.mp3", cover: "images/covers/16.jpg", suno: "354efdbb-9c2b-4242-b550-af8e2647901b" }
+      { title: "もちもちライフ 〜わたしの アビス〜",     sub: "My Abyss",                    file: "music/16.mp3", cover: "images/covers/16.jpg", suno: "354efdbb-9c2b-4242-b550-af8e2647901b" },
+      { title: "もちもちライフ 〜ないしょの プレゼント〜", sub: "A Secret Present",            file: "music/17.mp3", cover: "images/covers/17.jpg", suno: "b98958b1-a01d-4e74-8ba6-3c323eb8c2bc" }
     ]
   }
 ];

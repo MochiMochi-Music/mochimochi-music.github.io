@@ -38,6 +38,7 @@ SUNO に登録していない人でも、曲集ページならブラウザだけ
 | 14 | もちもちライフ 〜夜の海の ピアノ〜 | 4:57 |
 | 15 | もちもちライフ 〜あと いっかいだけ〜 | 4:00 |
 | 16 | もちもちライフ 〜わたしの アビス〜 | 4:22 |
+| 17 | もちもちライフ 〜ないしょの プレゼント〜 | 4:02 |
 
 ## サウンド集（sounds.html）
 
@@ -68,12 +69,12 @@ music/              曲の MP3（01.mp3 〜）
 
 ## 曲を足すとき
 
-1. MP3 を `music/17.mp3`、カバーを `images/covers/17.jpg` のように次の番号で用意する
+1. MP3 を `music/18.mp3`、カバーを `images/covers/18.jpg` のように次の番号で用意する
    - カバーは横4：縦3（480×360 くらい）だときれいに収まります
 2. `songs.js` の `songs: [ ... ]` の最後に1行足す（前の行の最後に `,` を付ける）
 
    ```js
-   { title: "曲名", sub: "English Title", file: "music/17.mp3", cover: "images/covers/17.jpg", suno: "SUNOの曲ID" },
+   { title: "曲名", sub: "English Title", file: "music/18.mp3", cover: "images/covers/18.jpg", suno: "SUNOの曲ID" },
    ```
 
    - `suno` は SUNO の曲ページの URL（`https://suno.com/song/〇〇〇`）の最後の部分

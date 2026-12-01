@@ -39,10 +39,21 @@ SUNO に登録していない人でも、曲集ページならブラウザだけ
 | 15 | もちもちライフ 〜あと いっかいだけ〜 | 4:00 |
 | 16 | もちもちライフ 〜わたしの アビス〜 | 4:22 |
 
+## サウンド集（sounds.html）
+
+楽器だけの曲を集めたページです。MP3 は置かず、各曲の「SUNO で聴く」から SUNO の曲ページを開きます。
+ページの上の「もちもちライフ／サウンド集」で行き来できます。
+
+- 曲の一覧は `sounds.js`。足すときは1行足して、絵を `images/sounds/<SUNOの曲IDの先頭8文字>.jpg` に入れる（絵がなければアイコンが出ます）
+- `cat` で絞り込みのジャンルを決めます（celtic・wa・epic・nordic・etc）
+- もとのプレイリスト：https://suno.com/playlist/29deffcc-def3-43da-955d-bc6ecd9dfb8d
+
 ## フォルダの中身
 
 ```
-index.html          ページ本体（見た目と再生のしくみ）
+index.html          もちもちライフのページ（見た目と再生のしくみ）
+sounds.html         サウンド集のページ（SUNO へのリンク）
+sounds.js           サウンド集の曲の一覧
 songs.js            曲の一覧（曲を増やすときはここを書きかえる）
 images/
   icon.jpg          アイコン・Discord のプレビュー画像
@@ -51,6 +62,7 @@ images/
   card-art.jpg      カバーが無い曲に出る絵
   footer-town.jpg   下の町の絵
   covers/           曲のカバー（01.jpg 〜）
+  sounds/           サウンド集の曲の絵
 music/              曲の MP3（01.mp3 〜）
 ```
 

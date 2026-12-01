@@ -234,6 +234,17 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
   .section-head p{font-size:12.5px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---------- ページの切りかえ（もちもちライフ／サウンド集） ---------- */
+.site-nav{display:flex;justify-content:center;gap:0;margin:18px auto 4px;width:max-content;max-width:100%;
+  border:1.5px solid #c49a62;border-radius:999px;background:linear-gradient(#fffaf0,#f6e6cd);padding:4px;
+  box-shadow:0 3px 8px #7250331c,inset 0 0 0 2px #fffaf0}
+.site-tab{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:#7a5438;
+  font:600 14.5px "Shippori Mincho",serif;letter-spacing:.04em;padding:8px 20px;border-radius:999px;white-space:nowrap}
+.site-tab .ic{font-size:15px}
+.site-tab:hover{background:#fbecd6}
+.site-tab[aria-current=page]{color:#fff6e9;background:radial-gradient(circle at 30% 25%,#c98268,#a85e49 64%,#874b3b);box-shadow:0 2px 0 #784a39}
+@media(max-width:620px){.site-tab{padding:7px 14px;font-size:13.5px}}
 </style>
 </head>
 <body>
@@ -247,6 +258,11 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
     </div>
     <div class="witch" role="img" aria-label="紅茶を飲むもちもち"></div>
   </header>
+
+  <nav class="site-nav" aria-label="ページ">
+    <a class="site-tab" href="./" aria-current="page"><span class="ic" aria-hidden="true">♫</span>もちもちライフ</a>
+    <a class="site-tab" href="sounds.html"><span class="ic" aria-hidden="true">✦</span>サウンド集</a>
+  </nav>
 
   <nav class="tabs" role="tablist" aria-label="プレイリスト"></nav>
 

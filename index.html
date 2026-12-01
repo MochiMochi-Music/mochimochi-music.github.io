@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="HxxjBeBDyehAjZqcgDROtogO_0xOlRcftEGO3AO5X3M" />
+<!-- Google アナリティクス（アクセス数・再生回数の集計。画面には何も表示されません） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SLPL0YXB6D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SLPL0YXB6D');
+</script>
 <title>もちもちライフ | Mochimochi Music</title>
 <script type="application/ld+json">
 {
@@ -259,6 +267,7 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
   <p class="credit"><strong>© 2026 もちもち (MochiMochi-Music)</strong><br>
   楽曲は SUNO、イラストは SUNO・ChatGPT で制作しました。<br>
   無断での転載・再配布はご遠慮ください。<br>
+  アクセス解析に Google アナリティクスを使用しています。<br>
   このページはファンによる非公式のものです。『マビノギモバイル』および NEXON とは関係ありません。</p>
 </main>
 
@@ -380,6 +389,15 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
     if (shuffle) for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
   }
 
+  // 集計用：Google アナリティクスにイベントを送る（届かなくても再生には影響しない）
+  function track(name, params = {}) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
+  }
+  function songInfo(i) {
+    const s = list && list.songs[i];
+    return s ? { song_title: s.title, song_no: String(i + 1).padStart(2, '0'), playlist: list.name } : {};
+  }
+
   function play(i, startRatio = 0) {
     const song = list.songs[i], card = cards[i];
     if (!song || card.classList.contains('is-missing')) return next(i);
@@ -394,6 +412,7 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
     audio.src = song.file;
     if (startRatio) audio.addEventListener('loadedmetadata', () => { audio.currentTime = audio.duration * startRatio; }, { once: true });
     audio.play().catch(() => {});
+    track('song_play', songInfo(i));
     if ('mediaSession' in navigator) {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: song.title, artist: 'もちもち', album: list.name,
@@ -435,7 +454,7 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
     miniElapsed.textContent = fmt(audio.currentTime);
     if (audio.duration) { const ratio = audio.currentTime / audio.duration; setSeek(card, ratio); miniSeek.value = Math.round(ratio * 1000); }
   });
-  audio.addEventListener('ended', () => next());
+  audio.addEventListener('ended', () => { track('song_complete', songInfo(current)); next(); });
   audio.addEventListener('error', () => { if (current >= 0) next(); });
 
   miniToggle.addEventListener('click', toggle);
@@ -454,11 +473,13 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
   }
 
   document.getElementById('play-all').addEventListener('click', () => {
+    track('play_all', { playlist: list.name });
     const first = order.find(i => !cards[i].classList.contains('is-missing'));
     if (first !== undefined) play(first);
   });
   shuffleBtn.addEventListener('click', () => {
     shuffle = !shuffle; shuffleBtn.setAttribute('aria-pressed', shuffle); makeOrder();
+    track('shuffle_toggle', { shuffle_on: shuffle ? 'on' : 'off' });
   });
 
   // プレイリストが2つ以上になったらタブを出す（URL の #id でそのリストを開ける）

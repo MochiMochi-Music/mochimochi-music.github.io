@@ -237,6 +237,7 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
 @media(max-width:620px){.site-tab{padding:7px 14px;font-size:13.5px}}
 
 /* ---------- サウンド集（2026-12-01） ---------- */
+.lead span{display:inline-block}  /* 文の区切りの所でだけ改行する */
 .sound-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;max-width:900px;margin:auto}
 .sound-card{position:relative;display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;align-items:center;
   padding:14px 16px 14px 14px;border-radius:18px;border:1.5px solid #c29158;
@@ -292,7 +293,7 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
 
   <section class="section-head">
     <h2><span aria-hidden="true">✦</span><span>サウンド集<small>Sound Collection</small></span></h2>
-    <p>もちもちが SUNO で作った、楽器だけの曲を集めました。<br>「SUNO で聴く」を押すと、SUNO の曲のページが開きます（SUNO に登録していなくても聴けます）。</p>
+    <p class="lead"><span>もちもちが SUNO で作った、</span><span>楽器だけの曲を集めました。</span><br><span>「SUNO で聴く」を押すと、</span><span>SUNO の曲のページが開きます。</span><br><span>（SUNO に登録していなくても聴けます）</span></p>
     <div class="chips" id="chips" role="group" aria-label="ジャンルで絞り込む"></div>
   </section>
 

@@ -253,6 +253,26 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
 ::-webkit-scrollbar-thumb{background:linear-gradient(90deg,#c99a66,#a8744a 55%,#94633c);border-radius:999px;border:3px solid #f6e8d2;box-shadow:inset 0 0 0 1px #e7c99b}
 ::-webkit-scrollbar-thumb:hover{background:linear-gradient(90deg,#c98268,#a85e49 60%,#874b3b)}
 ::-webkit-scrollbar-corner{background:#f3e3c8}
+
+/* ---------- アニメーションのもちもち（ヘッダー左。images/anim/ の GIF を切り替える） ---------- */
+.mochi-anim{grid-column:1;grid-row:1;justify-self:end;position:relative;width:200px;aspect-ratio:1;
+  padding:0;border:0;border-radius:22px;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mochi-anim img{position:absolute;inset:0;width:100%;height:100%;display:block;border-radius:22px;opacity:0;
+  -webkit-user-select:none;user-select:none;-webkit-user-drag:none;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 2%,#000 98%,transparent);
+  -webkit-mask-composite:source-in;
+          mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 2%,#000 98%,transparent);
+          mask-composite:intersect}
+.mochi-anim img.on{opacity:1}
+.mochi-anim:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:1000px){.mochi-anim{width:170px}}
+@media(max-width:800px){
+  .masthead{grid-template-columns:1fr 1fr;column-gap:6px}
+  .masthead-center{grid-column:1/-1;grid-row:2}
+  .witch{grid-column:2;grid-row:1;justify-self:start}
+  .mochi-anim{grid-column:1;grid-row:1;justify-self:end;width:150px;margin-bottom:-6px}
+}
+@media(max-width:380px){.mochi-anim{width:130px}.witch{width:112px}}
 </style>
 </head>
 <body>
@@ -264,6 +284,10 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
       <h1>Music Collection</h1>
       <div class="tagline"><span class="sprig flip" aria-hidden="true"></span>もちもちの歌の、ちいさな音楽室<span class="sprig" aria-hidden="true"></span></div>
     </div>
+    <button class="mochi-anim" id="mochi-anim" type="button" data-state="blink" aria-label="もちもち（タップすると魔法やモコと遊ぶ動きをします）">
+      <img id="mochi-a" class="on" src="images/anim/01_blink.gif" onerror="this.onerror=null;this.src='images/anim/still.png'" alt="" width="480" height="480" decoding="async" fetchpriority="low">
+      <img id="mochi-b" alt="" width="480" height="480" decoding="async">
+    </button>
     <div class="witch" role="img" aria-label="紅茶を飲むもちもち"></div>
   </header>
 
@@ -516,6 +540,92 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
     });
   }
   render(location.hash.slice(1));
+})();
+</script>
+<script>
+// アニメーションのもちもち。音楽プレーヤーのイベントを聞くだけで、プレーヤーの動きには手を出さない。
+// 停止中 01_blink ／ 再生を始めたら 02_wave を1回 → 再生中 03_music_sway ／ タップで 04_magic・05_play_with_Moco を交互に
+(() => {
+  const box = document.getElementById('mochi-anim');
+  const audio = document.getElementById('audio');
+  if (!box || !audio) return;
+  const layers = [document.getElementById('mochi-a'), document.getElementById('mochi-b')];
+  const DIR = 'images/anim/', STILL = DIR + 'still.png', LOOP = 1200; // 12コマ × 0.10秒
+  const GIF = { blink: '01_blink.gif', wave: '02_wave.gif', sway: '03_music_sway.gif', magic: '04_magic.gif', moco: '05_play_with_Moco.gif' };
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const blobs = {};          // 一度読んだ GIF（毎回1コマ目から始めるため Blob URL で使い回す）
+  let front = 0, shown = 'blink', shownUrl = DIR + GIF.blink, token = 0, playing = false, special = null, specialTurn = 0, pauseTimer = 0;
+  let waveUntil = 0;
+
+  function load(name) {
+    if (!blobs[name]) {
+      blobs[name] = fetch(DIR + GIF[name]).then(r => { if (!r.ok) throw 0; return r.blob(); })
+        .then(b => b, () => null);   // fetch できない環境（file:// など）では普通の URL を使う
+    }
+    return blobs[name];
+  }
+  function urlFor(name, blob) { return blob ? URL.createObjectURL(blob) : DIR + GIF[name]; }
+
+  // 裏の img に読み込んでデコードが済んでから表と入れ替える（ちらつき防止）
+  async function show(name, restart) {
+    if (reduce) name = null;
+    const key = name || 'still';
+    if (key === shown && !restart) return;
+    const my = ++token;
+    let src = STILL;
+    if (name) src = urlFor(name, await load(name));
+    if (my !== token) { if (src.startsWith('blob:')) URL.revokeObjectURL(src); return; }
+    const back = layers[1 - front];
+    const ok = await new Promise(res => {
+      back.onload = () => res(true); back.onerror = () => res(false); back.src = src;
+    });
+    if (ok && back.decode) { try { await back.decode(); } catch (e) {} }
+    if (my !== token) return;
+    if (!ok && src !== STILL) { shown = ''; return fallback(); }
+    back.classList.add('on'); layers[front].classList.remove('on');
+    if (shownUrl.startsWith('blob:')) URL.revokeObjectURL(shownUrl);
+    front = 1 - front; shown = key; shownUrl = src; box.dataset.state = key;
+  }
+  function fallback() {   // GIF が読めない時は静止画
+    const my = ++token, back = layers[1 - front];
+    back.onload = () => { if (my !== token) return; back.classList.add('on'); layers[front].classList.remove('on'); front = 1 - front; shown = 'still'; shownUrl = STILL; box.dataset.state = 'still'; };
+    back.src = STILL;
+  }
+
+  function base() { return playing ? (Date.now() < waveUntil ? 'wave' : 'sway') : 'blink'; }
+  function update() { if (!special) show(base()); }
+
+  audio.addEventListener('play', () => {
+    clearTimeout(pauseTimer);
+    if (playing) return;           // 曲の切り替わり（止まっていない）では手を振らない
+    playing = true;
+    load('sway');
+    if (special || reduce) return update();
+    load('wave').then(() => {
+      if (!playing || special) return update();
+      waveUntil = Date.now() + LOOP;
+      show('wave', true);
+      setTimeout(update, LOOP + 20);
+    });
+  });
+  audio.addEventListener('pause', () => {
+    clearTimeout(pauseTimer);
+    // 次の曲へ進むときの一瞬の停止で止まった絵にならないよう、少し待ってから
+    pauseTimer = setTimeout(() => { if (audio.paused) { playing = false; waveUntil = 0; update(); } }, 400);
+  });
+
+  box.addEventListener('click', () => {
+    if (reduce) return;
+    const name = specialTurn++ % 2 ? 'moco' : 'magic';
+    const me = special = {};
+    load(name).then(() => {
+      if (special !== me) return;
+      show(name, true);
+      setTimeout(() => { if (special === me) { special = null; update(); } }, LOOP * 3);  // 3ループで元に戻る
+    });
+  });
+
+  if (reduce) show(null);
 })();
 </script>
 </body>

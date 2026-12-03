@@ -28,8 +28,11 @@
 <meta property="og:title" content="もちもちライフ ♫ Music Collection">
 <meta property="og:description" content="マビノギモバイルの「もちもち」が歌う曲集。SUNO に登録していなくても、そのまま聴けます。">
 <meta property="og:url" content="https://mochimochi-music.github.io/">
-<meta property="og:image" content="https://mochimochi-music.github.io/images/icon.jpg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://mochimochi-music.github.io/images/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="リュートを弾くもちもちと、となりで聴くモコ">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#a95f49">
 <link rel="icon" href="images/icon.jpg">
 <link rel="apple-touch-icon" href="images/icon.jpg">
@@ -254,14 +257,15 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
 ::-webkit-scrollbar-thumb:hover{background:linear-gradient(90deg,#c98268,#a85e49 60%,#874b3b)}
 ::-webkit-scrollbar-corner{background:#f3e3c8}
 
-/* ---------- アニメーションのもちもち（画面左下に固定。images/anim/ の GIF を切り替える） ---------- */
+/* ---------- アニメーションのもちもち（画面左下に固定。images/anim/ の動く WebP を切り替える） ---------- */
 /* 広い画面：曲の一覧とミニプレーヤーの外側（左下の空き）に置く。狭い画面：左下で、ミニプレーヤーが出たらその上に乗る */
 .mochi-anim{position:fixed;z-index:45;left:calc(12px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));
   width:110px;aspect-ratio:1;padding:0;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent;
   /* 曲のカードやミニプレーヤーと同じ金色の細い枠の「小窓」 */
   border:1.5px solid #c49a62;border-radius:16px;background:#fdf3e4;
   box-shadow:0 6px 18px #50351f30,inset 0 0 0 3px #fffaf0;
-  transform:translateY(calc(var(--dodge,0px) * -1));transition:bottom .28s ease,transform .22s ease}
+  transform:translateY(calc(var(--dodge,0px) * -1));transition:bottom .28s ease,transform .22s ease,opacity .2s ease}
+.mochi-anim.mochi-away{opacity:0;pointer-events:none}
 .mochi-anim img{position:absolute;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);display:block;border-radius:12px;opacity:0;
   -webkit-user-select:none;user-select:none;-webkit-user-drag:none;pointer-events:none}
 .mochi-anim img.on{opacity:1}
@@ -323,8 +327,8 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
 
 <audio id="audio" preload="none"></audio>
 <button class="mochi-anim" id="mochi-anim" type="button" data-state="still" aria-label="もちもち（タップすると魔法やモコと遊ぶ動きをします）">
-  <img id="mochi-a" class="on" src="images/anim/still.png" alt="" width="480" height="480" decoding="async">
-  <img id="mochi-b" alt="" width="480" height="480" decoding="async">
+  <img id="mochi-a" class="on" src="images/anim/still.webp" alt="" width="320" height="320" decoding="async" onerror="this.onerror=null;this.src='images/anim/still.png'">
+  <img id="mochi-b" alt="" width="320" height="320" decoding="async">
 </button>
 <aside class="mini-player" id="mini-player" aria-label="再生中の曲" aria-live="polite">
   <img class="mini-cover" id="mini-cover" src="images/icon.jpg" alt="">
@@ -470,7 +474,7 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
     if ('mediaSession' in navigator) {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: song.title, artist: 'もちもち', album: list.name,
-        artwork: [{ src: new URL(song.cover || 'images/icon.jpg', location.href).href, sizes: '800x800', type: 'image/jpeg' }]
+        artwork: [{ src: new URL(song.cover || 'images/icon.jpg', location.href).href, sizes: song.cover ? '480x480' : '800x800', type: 'image/jpeg' }]
       });
     }
   }
@@ -559,8 +563,8 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
   const audio = document.getElementById('audio');
   if (!box || !audio) return;
   const layers = [document.getElementById('mochi-a'), document.getElementById('mochi-b')];
-  const DIR = 'images/anim/', STILL = DIR + 'still.png', LOOP = 1200; // 12コマ × 0.10秒
-  const GIF = { blink: '01_blink.gif', wave: '02_wave.gif', sway: '03_music_sway.gif', magic: '04_magic.gif', moco: '05_play_with_Moco.gif' };
+  const DIR = 'images/anim/', STILL = DIR + 'still.webp', LOOP = 1200; // 12コマ × 0.10秒
+  const GIF = { blink: '01_blink.webp', wave: '02_wave.webp', sway: '03_music_sway.webp', magic: '04_magic.webp', moco: '05_play_with_Moco.webp' };  // 320×320 の動く WebP（元の GIF から縮小）
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const blobs = {};          // 一度読んだ GIF（毎回1コマ目から始めるため、同じデータから Blob URL を作る）
   let front = 0, shown = 'still', shownUrl = STILL, token = 0;
@@ -656,18 +660,27 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
     if (window.ResizeObserver) new ResizeObserver(setH).observe(mini); else addEventListener('resize', setH);
   }
 
-  // 大事なボタン（「最初から通して聴く」など）に重なる位置に来たときだけ、少し上へよける
+  // ボタン・見出し・文章に重なる位置に来たときだけ、上へよける（よけ先が高すぎる時は、その間だけ消える）
   let dodgeRaf = 0;
+  const AVOID = '.page button, .page a, .page input, .page h1, .page h2, .page h3, .page p';
   function dodge() {
     dodgeRaf = 0;
     const cur = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--dodge')) || 0;
     const r = box.getBoundingClientRect(), top = r.top + cur, bottom = r.bottom + cur;   // よける前の位置
+    const els = [...document.querySelectorAll(AVOID)].map(e => e.getBoundingClientRect())
+      .filter(o => o.width && o.height && o.left < r.right && o.right > r.left && o.top < bottom);
     let need = 0;
-    document.querySelectorAll('.page button, .page a, .page input').forEach(e => {
-      const o = e.getBoundingClientRect();
-      if (o.width && o.left < r.right && o.right > r.left && o.top < bottom && o.bottom > top) need = Math.max(need, bottom - o.top + 8);
-    });
+    for (let k = 0; k < 8; k++) {            // よけた先でまた重なるなら、さらに上へ
+      const t = top - need, b = bottom - need;
+      let n = need;
+      els.forEach(o => { if (o.top < b && o.bottom > t) n = Math.max(n, bottom - o.top + 8); });
+      if (n === need) break;
+      need = n;
+    }
+    const hide = need > innerHeight * 0.5;
+    if (hide) need = 0;
     if (need !== cur) document.documentElement.style.setProperty('--dodge', need + 'px');
+    box.classList.toggle('mochi-away', hide);
   }
   const queueDodge = () => { if (!dodgeRaf) dodgeRaf = requestAnimationFrame(dodge); };
   addEventListener('scroll', queueDodge, { passive: true });

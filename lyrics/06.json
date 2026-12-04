@@ -1,0 +1,394 @@
+{
+ "song": "06",
+ "title": "もちもち休日",
+ "lines": [
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうは おやすみです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "きょうは おやすみ なにもしない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こたつに はいって ごろごろする",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "決めたんだ 作らない 集めない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ちょっとだけ 楽譜を見る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごにんめの 太鼓のパート",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスの ドンを 入れなくちゃ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドン ドン ドンと 書いてたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "気づけば おひるに なっていた",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごろごろ ごろごろ（だらだら！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なにもしないで すごす日に",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なぜか いそがしい もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "お昼ごはんは 休日だから",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "作らないで あるもので",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "れいぞうこに あるのは ひとつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きのうの むらさきスープだけ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あたためたら もっと むらさき",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なぜか ちょっと 光ってる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも食べる もちもちだから",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……午後こそ ほんとに 休もう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごろごろ ごろごろ（だらだら！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なにもしないで すごす日に",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なぜか いそがしい もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ごろごろしてたら 目に入る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "倉庫に ならんだ 右の ながぐつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……そうだ 棚を 作るんだった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスのときに 言ってたやつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちょっとだけ ほんの ちょっとだけ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "木を切って くぎを打って",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "できた棚は 天井まで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドアがまた あかない さんかいめ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごろごろ ごろごろ（だらだら！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なにもしないで すごす日に",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なぜか いそがしい もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「あそびに行かない？」って 誘われた",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "ごめん いま 休むので いそがしい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "夕方 窓から 広場を見る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなが イスで 休んでる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの作った テーブルで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わらって お茶を のんでいる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なんだか うれしく なってきて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "新しいイスを 作りたい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……だめだめ きょうは 休日だ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも 手が勝手に 動いてる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "夜になって ふりかえる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "楽譜を書いて 棚を作って",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "けっきょく いつもと 同じだね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "休日って なんだっけ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも たのしかったから いいの",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "好きなことして すごす日が",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの ほんとの 休日だ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……あしたも 休日に しようかな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごろごろ ごろごろ（だらだら！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なにもしないで すごす日に",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なぜか いそがしい もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごろごろ ごろごろ（だらだら！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "好きなことして すごす日が",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いちばんの 休日 もちもち",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これが わたしの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……あした なに作ろ",
+   "t": null
+  }
+ ]
+}

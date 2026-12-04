@@ -1,0 +1,534 @@
+{
+ "song": "03",
+ "title": "もちもちのはじめてのボス",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "今日は ちょっと ドキドキです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "「ボス行かない？」って また誘われた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いつもは 家具を 作ってるけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "今日は こたつも しまったし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……うん 行ってみる はじめての",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "準備は ちゃんと してきたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ポーション 包帯 むらさきスープ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あと イスと テーブルと 本棚",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カバンが 重くて 走れない",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どきどき どきどき（こわいよ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それでも 行くよ ボスのへや",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの はじめてのボス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "アビスの入口 くらくて こわい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなは「HELL」って 言ってるけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの 戦闘力 見たらね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんな だまって 目をそらした",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "推奨の 半分も ないけれど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "足りない分は かわいさで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「床が光ったら 逃げてね」って",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……床ってどれ？ ぜんぶ光ってる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どきどき どきどき（こわいよ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それでも 行くよ ボスのへや",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの はじめてのボス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "床が光った 気づいたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "毒床で くるくる ソロダンス",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「ブレイク入れて！」チャットが光る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごめん 今 イス出してる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスの前に テーブル置いて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "むらさきスープを そっと出す",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスが ひとくち 飲んだなら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……なんか 動きが おそくなった",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どきどき どきどき（こわいよ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それでも 行くよ ボスのへや",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの はじめてのボス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「え……効いてる？」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「デバフ料理だ……」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "今日は ちょっと ドキドキです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "「ボス行かない？」って また誘われた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いつもは 家具を 作ってるけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "今日は こたつも しまったし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……うん 行ってみる はじめての",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "準備は ちゃんと してきたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "むらさきスープを そっと出す",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスが ひとくち 飲んだなら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……なんか 動きが おそくなった",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "「ボス行かない？」って また誘われた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いつもは 家具を 作ってるけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "今日は こたつも しまったし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どきどき どきどき（こわいよ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それでも 行くよ ボスのへや",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの はじめてのボス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どきどき どきどき（こわいよ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それでも 行くよ ボスのへや",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの はじめてのボス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの はじめてのボス",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「もちもち すげぇ」",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "みんなの こうげき 大当たり",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスが ゆっくり たおれてく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "はじめて見たよ この景色",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ほとんど 床から 見てたけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドロップ 光った 何かな 何かな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドキドキしながら 開けてみる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "出てきたのは……",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "左の 長靴！",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "やっと会えたね 左さん",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "右と 左が そろったよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "倉庫の 右の 長靴たちに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひとつだけ 相棒 できました",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなは「また行こう」って 言うけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……うん また 誘ってね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも あしたは 家具を作るの",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "長靴を 飾る 棚がいるから",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どきどき どきどき（こわいよ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それでも 行けたよ ボスのへや",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの はじめてのボス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わくわく わくわく（たのしい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こわかったけど また行きたい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの はじめてのボス",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ただいま おうちの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ながぐつ そろった",
+   "t": null
+  }
+ ]
+}

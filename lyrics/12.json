@@ -1,0 +1,349 @@
+{
+ "song": "12",
+ "title": "もちもちライフ 〜まちどおしい ひろいへや〜",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうは ちょきんの ひです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "ドアを あけたら イスが たおれる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まどの まえには ながぐつの たな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ベッドの うえにも つくえが ふたつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの ばしょは どこでしょう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふどうさんやで みあげた チラシ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやの ちいさな え",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ねだんを みたら めを こすった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いっせんごひゃくまん ゴールド",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやで くるりと まわりたい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆめの なかなら もう すんでるの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "ちょきんばこに コインを いれる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちゃりん ちゃりんと いい おとが する",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "つった さかなを うって ためて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "アルバイトも がんばった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも ざいりょうが やすかったから",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かぐを つくって また つかった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちょきんばこを ふってみたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ちゃりんと いちまい だけでした",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやで くるりと まわりたい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆめの なかなら もう すんでるの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやを そうぞうする",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ながぐつの へやに ふくの へや",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぼうしの へやに こたつの へや",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "がっそうできる ひろまも ほしい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなが あそびに きてくれて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスも すわれる おおきな イス",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドアが ちゃんと ひらく おうち",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それが いちばんの ゆめ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやで くるりと まわりたい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆめの なかなら もう すんでるの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「あと いくら？」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……けいさんしたら",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ねむくなった",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "よるの まどから ほしを みる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ながれぼしに おねがい した",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「いっせんごひゃくまん おちてきて」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ながれぼしは なにも いわない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それでも あしたも ちょきんする",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いちまい いちまい ゆっくりと",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いつか かならず ひっこして",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやで ワルツを おどろう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやで くるりと まわりたい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆめの なかなら もう すんでるの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやで くるりと まわりたい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まちどおしい（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたも ちょきんの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ちゃりん",
+   "t": null
+  }
+ ]
+}

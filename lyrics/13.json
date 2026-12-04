@@ -1,0 +1,330 @@
+{
+ "song": "13",
+ "title": "もちもちライフ〜みんなでキャンプファイア〜",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうは みんなで キャンプファイアーです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "バンホールの まちの まんなかに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで まきを はこんだよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "つるはし おいて きを きって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスが まとめて ドンと つんだ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ずっと まえに やくそくしたね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おおきな たきびを つくろうねって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "マッチを すったら ぱちぱちと",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひが ともって みんなの かおが あかい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（くるりん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひの まわりで くるくる まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうは みんなで キャンプファイアー",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "フレンドが リュートを ひきだした",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしは うたう ちいさな こえで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスの たいこが ドンドン ひびく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "だれかが おどりだしたら つられて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "くるっと まわって ひだり みぎ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ながぐつも いっしょに ステップ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……いつもの みぎだけ だけどね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ころばないように てを ぎゅっと",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（くるりん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひの まわりで くるくる まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうは みんなで キャンプファイアー",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ほしの したで マシュマロ やいた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こんがり きつねいろの はずが",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きづけば やっぱり むらさきいろ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……でも みんな わらって たべたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ともだちが あちって とびあがって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスが ふーっと いきを かけたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たきびが ちょっと ちいさく なった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……みんなで あわてて まきを たす",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（くるりん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひの まわりで くるくる まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうは みんなで キャンプファイアー",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「ことしも いっしょに いてくれて」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「……ありがとう」",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "ひが ゆらゆら ちいさく なって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなの こえも しずかに なる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てを つないだ まま すわったら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "となりの てが あったかい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい おへやは まだ さきだけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ここなら みんな はいれるね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "そらの したの おおきな わ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これが いちばん ひろい へや",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（くるりん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひの まわりで くるくる まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "また みんなで キャンプファイアー",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで まるく なろう（くるりん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これが わたしの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ぱちぱち",
+   "t": null
+  }
+ ]
+}

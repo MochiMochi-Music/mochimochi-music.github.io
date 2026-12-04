@@ -1,0 +1,398 @@
+{
+ "song": "02",
+ "title": "もちもちライフ 〜冬じたく〜",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "今日は さむいです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "朝起きたら 外はまっしろ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おふとんから 出られない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "片手だけ出して 作曲中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もう片方は ぬくぬく担当",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "テンポは今日も ゆっくりめ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "寒いと指が 動かない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「それ わざとでしょ？」って 聞かれたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ちがうよ 冬のアレンジ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぬくぬく ぬくぬく（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "雪がふっても 作って集める",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの 冬じたく",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "こたつを作った 大きめに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "部屋に入れたら ぴったりすぎ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドアが開かない 2回目だ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "窓も見えない 知ってたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "毛糸を集めて マフラー編む",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "気づけば 長さ 10メートル",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "首に巻いても まだ余る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "家具にもぐるぐる 巻いとこう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぬくぬく ぬくぬく（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "雪がふっても 作って集める",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの 冬じたく",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "雪の中でも 採集に行く",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "木も石も 花も ぜんぶ雪の下",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "掘っても掘っても 出てくるのは",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "雪 雪 雪 また雪",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カバンはいっぱい 雪だけで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "倉庫に入れたら ぜんぶ水",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「それ何に使うの？」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それは知らない",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぬくぬく ぬくぬく（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "雪がふっても 作って集める",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの 冬じたく",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「雪合戦しない？」って 誘われた",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "ごめん 今 こたつから 出られない",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "凍った池で 釣りをする",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "氷に穴を あけてみる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "引いた！ 大物！ と思ったら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こおった 右の 長靴だ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "左は今年も 見つからない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どこかで 冬眠 してるのかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "倉庫に ならんだ 右の長靴",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "今年は雪を つめて 飾ろう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "夜は スープを ことこと煮る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "今日も なぞの むらさき色",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも あったかいから いいの",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふーふーして ごちそうさま",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ツリーの飾りを 作りすぎ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ツリーより 飾りが 大きくなった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てっぺんの星は 右の長靴",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……かわいいから いいの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぬくぬく ぬくぬく（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "雪がふっても 作って集める",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの 冬じたく",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぬくぬく ぬくぬく（ぽかぽか！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたも 作って 集めて 作る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの 冬じたく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おやすみ こたつで もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ぬく",
+   "t": null
+  }
+ ]
+}

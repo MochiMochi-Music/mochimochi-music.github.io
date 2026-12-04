@@ -1,0 +1,393 @@
+{
+ "song": "16",
+ "title": "もちもちライフ 〜わたしの アビス〜",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちの ミュージックサイト できました",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "つくった きょくを ならべたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "じゅうごきょく ずらりと いいかんじ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ほしの マークで おきにいり",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "スマホでも ちゃんと みられるよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……あれ？ もじが はみだしてる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なおしたら こんどは ボタンが きえた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボタンを だしたら えが きえた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……きづけば よなかの にじでした",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（ファイトー！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなは きょうから ぼうけんへ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（がんばれ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの アビスは ここに ある",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "フレンドから メッセージ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「きょうから ヘル スリー いくでしょ？」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの つえは プラスよん",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それに サイトが まだ ずれてる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「ごめん きょうは いけないの」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こたつで パジャマで キーボード",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "むらさきスープが さめていく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ほんとは ちょっと いきたかった",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（ファイトー！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなは きょうから ぼうけんへ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（がんばれ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの アビスは ここに ある",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "みんなの しゃしん とどいたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "くらい アビスで ブイサイン",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「ボスの おにいさん いたよ」って",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……え？ ボス おにいさん いたの？",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "そのころ わたしの がめんでは",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "バグが いっぴき にげまわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "つかまえたら にひき ふえた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……こっちも なかなか ヘルモード",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（ファイトー！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなは きょうから ぼうけんへ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（がんばれ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの アビスは ここに ある",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "ボスから ひとこと きた",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「……ドン」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……おにいちゃんに よろしくって ことかな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "よあけの ひかりが まどから さす",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "さいごの ずれを なおしたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ダークモードで みても かわいい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "スマホで みても かわいい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "はじめの いっきょく ながしてみる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ちゃんと なった ぽろろんと",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "だれにも ほめられ ないけれど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "じぶんで ぱちぱち はくしゅした",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "みんなが ヘトヘト かえってきた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「サイト みたよ」って こえが する",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "アビスの かえりに きいてくれた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ほしの マークが ひとつ ふえた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "つぎの アップデートの ときは",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いっしょに いこうね アビスへ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……でも そのまえに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "サイトの こうしん しなくちゃ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（ファイトー！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなは きょうから ぼうけんへ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（がんばれ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの アビスは ここに ある",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（ファイトー！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなは アビスで わたしは サイト",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "アビス ヘル スリー（おつかれ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これが わたしの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ねおち",
+   "t": null
+  }
+ ]
+}

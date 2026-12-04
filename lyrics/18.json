@@ -1,0 +1,408 @@
+{
+ "song": "18",
+ "title": "もちもちライフ 〜ゆめと かがみの かけら〜",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "かがみの むこうから しょうたいじょうが きました",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "つきが かけてく しわすの よる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かがみの かけらが きらりと ひかる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "しろい バラと むらさきの バラ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かがみの むこうは ゆめの せかい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ホワイトさんが てまねき してる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "モコと ふたりで のぞきこむ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆめへの しょうたい とどきました",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ねむたいけど いってきます",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "あと なんしゅう？（メェメェ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆびおり かぞえて まちきれない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イクリプス シェイド（わくわく！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かがみの まえで おひろめ するの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "よにんで いくよ やくわり きめて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まもる ひと いやす ひと うたう ひと",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしは もちろん かわいい がかり",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それって やくわり なのかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆめへの しょうたい ひとり すいこまれ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "くろい バラの ゆめの なか",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "のこった みんなで よびかける",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てを つないで ひっぱりだす",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "あと なんしゅう？（メェメェ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆびおり かぞえて まちきれない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イクリプス シェイド（わくわく！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かがみの まえで おひろめ するの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ゆめの なかには ブラックさん",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "むらさきの バラに つつまれて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こわい かおで にらんでる けど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……コートの いろ なにに しよう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "しろ くろ むらさき つきの いろ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「しゅうちゅう して！」って おこられた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ブラックさん その いろも すてき",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……そめたら にあうと おもうよ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "あと なんしゅう？（メェメェ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆびおり かぞえて まちきれない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イクリプス シェイド（わくわく！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かがみの まえで おひろめ するの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「こんしゅうこそ かんせいひん でるかも！」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「……かけら いっこ でした」",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "かけらが いっこ てに はいった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "しゅうに いっこの たからもの",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "コートは よんこ ぼうしも よんこ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ブーツと てぶくろ にこずつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "さきに こものに しちゃおうか",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "がまんして コートに しようかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まくらの よこに ならべてみる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……まいばん ながめるのが にっか",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "モコも ぼうしが ほしいって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もこもこの けに ちょこんと のせた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……どこに いったか みえなくなった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぼうしは もこもこの なか",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カレンダーに しるしを つける",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "じゅうにしゅう さきは はるの まえ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆきが とけるころ そろうかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それまで ゆめで れんしゅう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "あと なんしゅう？（メェメェ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆびおり かぞえて まちきれない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イクリプス シェイド（わくわく！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かがみの まえで おひろめ するの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "あと なんしゅう？（メェメェ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆびおり かぞえて まちきれない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イクリプス シェイド（わくわく！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かがみの まえで おひろめ するの",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あと なんしゅう？（メェメェ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "めざめたら また いっしゅうかん",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……でも わらって まってるの",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これが わたしの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……あと じゅういっしゅう",
+   "t": null
+  }
+ ]
+}

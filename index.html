@@ -283,6 +283,35 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
   .page{padding-bottom:calc(106px + env(safe-area-inset-bottom))}
   body.has-mini-player .page{padding-bottom:calc(var(--mini-h,64px) + 112px + env(safe-area-inset-bottom))}
 }
+
+/* ---------- 歌詞（NOW PLAYING の「歌詞」ボタンで下から開く。lyrics/NN.json を読む） ---------- */
+.mini-lyrics{margin-left:auto;flex:none;font:600 11px/1 "Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;letter-spacing:.06em;text-transform:none;color:#80563a;background:#fffaf0;border:1px solid #c49a62;border-radius:999px;padding:4px 10px;cursor:pointer}
+.mini-lyrics:hover,.mini-lyrics[aria-expanded="true"]{background:#a9684d;color:#fff8ed;border-color:#a9684d}
+.lyrics-panel{position:fixed;z-index:49;left:50%;bottom:calc(16px + var(--mini-h,74px) + 10px);width:min(720px,calc(100% - 28px));max-height:min(56vh,520px);display:flex;flex-direction:column;
+  border:1.5px solid #c49a62;border-radius:18px;background:linear-gradient(135deg,#fffaf0,#f6e5cb);box-shadow:0 8px 30px #50351f35,inset 0 0 0 3px #fffaf0;
+  transform:translate(-50%,14px);opacity:0;visibility:hidden;transition:transform .25s ease,opacity .25s ease,visibility 0s linear .25s}
+.lyrics-panel.open{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .25s ease,opacity .25s ease}
+.lyrics-head{display:flex;align-items:center;gap:10px;padding:10px 12px 8px 18px;border-bottom:1px solid #e3cba6}
+.lyrics-head b{flex:1;min-width:0;font-size:14px;color:#633d27;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lyrics-close{border:0;background:transparent;color:#80563a;font-size:20px;line-height:1;padding:4px 8px;border-radius:50%;cursor:pointer}
+.lyrics-close:hover{background:#ead8bd}
+.lyrics-body{position:relative;overflow-y:auto;overscroll-behavior:contain;padding:10px 14px 18px;scroll-behavior:auto}
+.ly{display:block;width:100%;margin:0;border:0;background:transparent;font:inherit;font-size:16px;line-height:1.55;color:#7d5f44;text-align:center;padding:5px 10px;border-radius:10px;transition:color .25s,background .25s}
+.ly[data-t]{cursor:pointer}
+.ly[data-t]:hover{background:#f3e3c8}
+.ly.past{color:#b49c82}
+.ly.now{color:#633d27;font-weight:700;background:#f1dcbc}
+.ly.spoken{font-style:italic;font-size:14px}
+.ly.spoken::before{content:"語り";font:600 10px sans-serif;font-style:normal;color:#a17a50;border:1px solid #d6b98f;border-radius:999px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+.ly-sec{font:600 11px "Cormorant Garamond",serif;letter-spacing:.18em;text-transform:uppercase;color:#b08a5f;text-align:center;margin:14px 0 2px}
+.ly-sec:first-child{margin-top:4px}
+.ly-note{font-size:12px;color:#a17a50;text-align:center;margin:2px 0 8px}
+@media(max-width:1199px){body.lyrics-open .mochi-anim{opacity:0;pointer-events:none}}
+@media(max-width:620px){
+  .lyrics-panel{bottom:calc(10px + env(safe-area-inset-bottom) + var(--mini-h,64px) + 8px);width:calc(100% - 18px);max-height:58vh;border-radius:15px}
+  .ly{font-size:15px}
+  .mini-lyrics{padding:3px 8px;font-size:10px}
+}
 </style>
 </head>
 <body>
@@ -333,7 +362,7 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
 <aside class="mini-player" id="mini-player" aria-label="再生中の曲" aria-live="polite">
   <img class="mini-cover" id="mini-cover" src="images/icon.jpg" alt="">
   <div class="mini-main">
-    <div class="mini-kicker">♫ NOW PLAYING <span class="eq"><i></i><i></i><i></i><i></i></span></div>
+    <div class="mini-kicker">♫ NOW PLAYING <span class="eq"><i></i><i></i><i></i><i></i></span><button class="mini-lyrics" id="mini-lyrics" type="button" aria-controls="lyrics-panel" aria-expanded="false">歌詞</button></div>
     <div class="mini-title" id="mini-title">曲を選んでください</div>
     <div class="mini-progress"><span id="mini-elapsed">0:00</span><input id="mini-seek" type="range" min="0" max="1000" value="0" aria-label="再生位置"><span id="mini-duration">--:--</span></div>
   </div>
@@ -343,6 +372,10 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
     <button id="mini-next" type="button" aria-label="次の曲">⏭</button>
   </div>
 </aside>
+<section class="lyrics-panel" id="lyrics-panel" aria-label="歌詞" aria-hidden="true">
+  <div class="lyrics-head"><b id="lyrics-title">歌詞</b><button class="lyrics-close" id="lyrics-close" type="button" aria-label="歌詞を閉じる">×</button></div>
+  <div class="lyrics-body" id="lyrics-body"></div>
+</section>
 <template id="card-tpl">
   <article class="music-card">
     <span class="corner tl" aria-hidden="true">❧</span><span class="corner tr" aria-hidden="true">❧</span>
@@ -660,14 +693,18 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
     if (window.ResizeObserver) new ResizeObserver(setH).observe(mini); else addEventListener('resize', setH);
   }
 
-  // ボタン・見出し・文章に重なる位置に来たときだけ、上へよける（よけ先が高すぎる時は、その間だけ消える）
+  // ボタン・上部の見出しと説明文に重なる位置に来たときだけ、上へよける（よけ先が高すぎる時は、その間だけ消える）
+  // ページ下の案内文・クレジットはよけない（一番下でページが跳ね返るたびに上下に揺れるため）
   let dodgeRaf = 0;
-  const AVOID = '.page button, .page a, .page input, .page h1, .page h2, .page h3, .page p';
+  const AVOID = '.page button, .page a, .page input, .page h1, .page h2, #list-desc';
+  const SKIP = '.credit, footer, .bottom-note';
   function dodge() {
     dodgeRaf = 0;
+    const se = document.scrollingElement || document.documentElement;
+    if (se.scrollTop < 0 || se.scrollTop > se.scrollHeight - se.clientHeight + 1) return;   // 端で跳ね返っている間は動かさない
     const cur = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--dodge')) || 0;
     const r = box.getBoundingClientRect(), top = r.top + cur, bottom = r.bottom + cur;   // よける前の位置
-    const els = [...document.querySelectorAll(AVOID)].map(e => e.getBoundingClientRect())
+    const els = [...document.querySelectorAll(AVOID)].filter(e => !e.closest(SKIP)).map(e => e.getBoundingClientRect())
       .filter(o => o.width && o.height && o.left < r.right && o.right > r.left && o.top < bottom);
     let need = 0;
     for (let k = 0; k < 8; k++) {            // よけた先でまた重なるなら、さらに上へ
@@ -678,8 +715,8 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
       need = n;
     }
     const hide = need > innerHeight * 0.5;
-    if (hide) need = 0;
-    if (need !== cur) document.documentElement.style.setProperty('--dodge', need + 'px');
+    need = hide ? 0 : Math.round(need);
+    if (Math.abs(need - cur) >= 3 || (need === 0 && cur !== 0)) document.documentElement.style.setProperty('--dodge', need + 'px');   // 小さな差では動かさない
     box.classList.toggle('mochi-away', hide);
   }
   const queueDodge = () => { if (!dodgeRaf) dodgeRaf = requestAnimationFrame(dodge); };
@@ -690,6 +727,102 @@ body.has-mini-player .page{padding-bottom:calc(var(--mini-h,74px) + 146px)}
 
   // ページの表示が終わってから、まばたきの GIF を読み始める
   if (document.readyState === 'complete') idle(2000); else addEventListener('load', () => idle(2000), { once: true });
+})();
+</script>
+<script>
+// 歌詞の追っかけ。プレーヤーの音声を見て、再生中の曲の lyrics/NN.json を表示する（プレーヤーの動きには手を出さない）
+(() => {
+  const audio = document.getElementById('audio');
+  const btn = document.getElementById('mini-lyrics');
+  const panel = document.getElementById('lyrics-panel');
+  const body = document.getElementById('lyrics-body');
+  const titleEl = document.getElementById('lyrics-title');
+  const miniTitle = document.getElementById('mini-title');
+  if (!audio || !btn || !panel) return;
+  let key = '', data = null, items = [], idx = -1, raf = 0, userUntil = 0;
+  const isOpen = () => panel.classList.contains('open');
+
+  function songKey() {
+    const f = decodeURIComponent((audio.currentSrc || audio.src || '').split('/').pop().split('?')[0]);
+    return /\.mp3$/i.test(f) ? f.replace(/\.mp3$/i, '') : '';
+  }
+  async function load() {
+    const k = songKey();
+    if (!k || k === key) return;
+    key = k; data = null; build();
+    try {
+      const r = await fetch('lyrics/' + k + '.json', { cache: 'no-cache' });
+      if (!r.ok) throw 0;
+      const d = await r.json();
+      if (key === k) data = d;
+    } catch (e) { if (key === k) data = false; }
+    if (key === k) build();
+  }
+  function build() {
+    titleEl.textContent = miniTitle ? miniTitle.textContent : '歌詞';
+    body.textContent = ''; items = []; idx = -1;
+    if (data === null) { body.innerHTML = '<p class="ly-note">歌詞を読みこんでいます…</p>'; return; }
+    if (!data || !data.lines || !data.lines.length) { body.innerHTML = '<p class="ly-note">この曲の歌詞はまだありません</p>'; return; }
+    const timed = data.lines.some(l => typeof l.t === 'number');
+    if (!timed) body.insertAdjacentHTML('beforeend', '<p class="ly-note">歌に合わせて光る機能は準備中です</p>');
+    for (const l of data.lines) {
+      if (l.type === 'section') {
+        const h = document.createElement('p'); h.className = 'ly-sec'; h.textContent = l.text; body.appendChild(h); continue;
+      }
+      const el = document.createElement(typeof l.t === 'number' ? 'button' : 'p');
+      el.className = 'ly' + (l.type === 'spoken' ? ' spoken' : '');
+      el.textContent = l.text;
+      if (typeof l.t === 'number') { el.type = 'button'; el.dataset.t = l.t; items.push({ t: l.t, el }); }
+      body.appendChild(el);
+    }
+    items.sort((a, b) => a.t - b.t);
+    tick(true);
+  }
+  function tick(jump) {
+    if (!items.length) return;
+    const now = audio.currentTime + 0.15;
+    let k = -1;
+    for (let i = 0; i < items.length; i++) { if (items[i].t <= now) k = i; else break; }
+    if (k === idx && !jump) return;
+    idx = k;
+    items.forEach((it, i) => { it.el.classList.toggle('now', i === k); it.el.classList.toggle('past', i < k); });
+    if (k >= 0 && isOpen() && (jump || Date.now() > userUntil)) {
+      const el = items[k].el;
+      const top = el.offsetTop - body.clientHeight / 2 + el.offsetHeight / 2;
+      body.scrollTo({ top: Math.max(0, top), behavior: jump ? 'auto' : 'smooth' });
+    }
+  }
+  function loop() { raf = 0; if (!isOpen() || audio.paused) return; tick(); raf = requestAnimationFrame(loop); }
+  function startLoop() { if (!raf && isOpen() && !audio.paused) raf = requestAnimationFrame(loop); }
+
+  function open() {
+    panel.classList.add('open'); panel.setAttribute('aria-hidden', 'false');
+    btn.setAttribute('aria-expanded', 'true'); document.body.classList.add('lyrics-open');
+    load(); titleEl.textContent = miniTitle ? miniTitle.textContent : '歌詞';
+    userUntil = 0; tick(true); startLoop();
+  }
+  function close() {
+    panel.classList.remove('open'); panel.setAttribute('aria-hidden', 'true');
+    btn.setAttribute('aria-expanded', 'false'); document.body.classList.remove('lyrics-open');
+  }
+  btn.addEventListener('click', () => (isOpen() ? close() : open()));
+  document.getElementById('lyrics-close').addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && isOpen()) close(); });
+
+  // 行をタップするとその位置から再生
+  body.addEventListener('click', e => {
+    const el = e.target.closest('.ly[data-t]'); if (!el) return;
+    audio.currentTime = Number(el.dataset.t);
+    if (audio.paused) audio.play().catch(() => {});
+    userUntil = 0; tick(true);
+  });
+  // 自分でスクロールしている間（4秒）は自動で動かさない
+  ['wheel', 'touchmove'].forEach(ev => body.addEventListener(ev, () => { userUntil = Date.now() + 4000; }, { passive: true }));
+
+  audio.addEventListener('loadstart', () => { load(); });
+  audio.addEventListener('play', () => { load(); startLoop(); });
+  audio.addEventListener('seeked', () => tick(true));
+  audio.addEventListener('timeupdate', () => tick());
 })();
 </script>
 </body>

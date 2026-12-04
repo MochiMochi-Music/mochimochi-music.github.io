@@ -1,0 +1,399 @@
+{
+ "song": "09",
+ "title": "もちもちライフ 〜おしゃれのひ〜",
+ "lines": [
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうは あたらしい ふくの ひです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "ラッキーボックス あけてみる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でたのは ……また ぼうし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もういっかい ……また ぼうし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぼうしの へやが できそうだ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "さいごの いっかい いのりこめて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひかった！ きらきら ワンピース",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ゆめじゃ ないよね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ほっぺを つねる もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（にあうね！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あたらしい ふくで くるりと まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの おしゃれの ひ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "いろを そめたい なにいろに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ラベンダー ピンク みずいろも",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ためしに そめたら ……むらさき",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "スープと おなじ いろに なった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かがみの まえで ポーズ とる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みぎむき ひだりむき ななめから",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぼうしは まじょ？ ねこみみ？",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……きめられないまま ひがくれる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（にあうね！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あたらしい ふくで くるりと まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの おしゃれの ひ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ひろばに いって さんぽする",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "だれか きづいて くれるかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "フレンドが ふりむいた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「あれ？ なんか ちがう？」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふくだよ ふく あたらしいの",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "くるっと まわって みせてあげる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「ああ ほんとだ にあってる」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……でしょ？",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（にあうね！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あたらしい ふくで くるりと まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの おしゃれの ひ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "ボスにも みせに いったら",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「……ドン」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ほめてるよね？",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "でも きづいた ひとつだけ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしもと みたら いつもの まま",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら ワンピースに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みぎだけの ながぐつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひだりは そうこに ねむってる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "とりに いこうか まよって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……これも おしゃれ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "という ことに しておこう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "よるに なって かたづける",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "クローゼット もう いっぱい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぼうし ぼうし また ぼうし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドアが また あかない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ふくの へやも つくらなきゃ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたの わたしの しごとです",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あたらしい ふくを まくらもとに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……きたまま ねちゃおうかな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（にあうね！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あたらしい ふくで くるりと まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの おしゃれの ひ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（にあうね！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたも あたらしい じぶんに なる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの おしゃれの ひ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきらする もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……あしたは なに きよう",
+   "t": null
+  }
+ ]
+}

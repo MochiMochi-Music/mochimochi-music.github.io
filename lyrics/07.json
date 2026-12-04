@@ -1,0 +1,398 @@
+{
+ "song": "07",
+ "title": "もちもちのまえのよる",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "あしたから 新エリアです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "きょうは なんだか そわそわする",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたから 新エリア ひらくんだって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カレンダーに まるを つけて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……もう さんかい 見なおした",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どんな素材が あるのかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どんな家具が 作れるかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ながぐつの 左が もっと",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "釣れる池が あるといいな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わくわく わくわく（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたから あたらしい せかい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの まえのよる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "カバンの中を 整理する",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ポーション 包帯 むらさきスープ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "新しい素材が はいるように",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……倉庫も もう いっぱいだった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ながぐつの棚 天井まで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こたつと ツリーと 楽譜たち",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "捨てられないの ぜんぶ思い出",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "だから あしたは 倉庫を作ろう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わくわく わくわく（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたから あたらしい せかい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの まえのよる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "フレンドから メッセージ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「あした いっしょに 行こうね」って",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスからも ひとこと きた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「……ドン」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それだけ だけど わかるよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「たのしみ」って ことでしょ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで 歩く あたらしい道",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "がっそうしながら 行けたらいいな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わくわく わくわく（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたから あたらしい せかい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの まえのよる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「あしたに そなえて はやく寝よう」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「……ねむれない」",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "こたつで ごろごろ 目をとじる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まぶたの うらに 地図が広がる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "見たことのない 森と 町",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "知らない 花が 咲いている",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あたらしい音が 聞こえたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "すぐに 楽譜に 書きとめよう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆめの中でも 作曲中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……テンポは わすれないように",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "時計の針が まよなか こえて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "やっと ねむけが やってきた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いっさくめから ずっと ここで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "作って 集めて また作った",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたからは あたらしい場所",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも わたしは わたしのまま",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かわいいは どこでも 正義だから",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……おやすみ また あした",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わくわく わくわく（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたから あたらしい せかい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの まえのよる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "すやすや すやすや（おやすみ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたも 作って 集めて 作る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの まえのよる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "つづいていく もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……つづく",
+   "t": null
+  }
+ ]
+}

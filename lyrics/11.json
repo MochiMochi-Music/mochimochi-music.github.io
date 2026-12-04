@@ -1,0 +1,404 @@
+{
+ "song": "11",
+ "title": "もちもちライフ 〜まいにち まいにち〜",
+ "lines": [
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうも いそがしいです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "あさ おきたら まず さいしゅう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きを きって いし ほって はな つんで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "やくそう あつめて ひつじの けがり",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ふわふわ わたあめ みたい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "はたけを たがやす くわさばき",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "はりきりすぎて とまらない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きづけば おうちの ゆかまで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たがやして しまいました",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きって ほって つって つくる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（たのしい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おわらない もちもちの まいにち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "ひるから みずべで つりの れんしゅう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "しゅうちゅうモードで いざ しょうぶ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みどりの ゲージが ふえたら おす",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……いま？ いま？ ……にげられた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もういっかい ……また にげた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゲージは みどり わたしは まっさお",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "となりの ひとは ぽんぽん つって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……どうして そんなに じょうずなの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きって ほって つって つくる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（たのしい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おわらない もちもちの まいにち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "それなら のんびりモードに する",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "すわって まつだけ らくちんだ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぽかぽか ひなたで うとうとして",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……きづけば えさが からっぽ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "バケツの なかを のぞいたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "にじいろマスに アユ サバ サケ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それと もちろん みぎの ながぐつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ねてる ほうが じょうずでした",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きって ほって つって つくる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（たのしい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おわらない もちもちの まいにち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「つりの コツ しってる？」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "ひつじさんに きいてみた",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「……メェ」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ねむれって ことかな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "よるは あたらしい レシピ はつめい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうこそ むらさきじゃ ないやつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "にじいろマスで にじいろパフェ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ちゃんと にじいろ できました！",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひかる チョウチンアンコウ なべ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "へやが あかるい でんき いらない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひつじの けで わたあめ ……それは",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たべられない もちもち はんせい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "あいまに アルバイト ちょっとだけ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "むしとり あみで ちょうちょ おいかけ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ポーション まぜて ふくを ぬって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かぐも つくって へやが ぎゅうぎゅう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いちにち おわって ふりかえる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぜんぶ ちょっとずつ じょうずに なった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "つりだけは まだまだ だけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……あしたは きっと つれるはず",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きって ほって つって つくる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（たのしい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おわらない もちもちの まいにち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きって ほって つって つくる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（たのしい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたも もちもちの まいにち",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まいにち まいにち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これが わたしの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……あしたは つれる……すや",
+   "t": null
+  }
+ ]
+}

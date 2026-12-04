@@ -1,0 +1,454 @@
+{
+ "song": "08",
+ "title": "もちもちライフ〜メンテまちのお客さん〜",
+ "lines": [
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうから しんエリア……",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「ただいま メンテナンス中です」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……え？",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "朝いちばんに ログインしたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "画面に でっかく 「メンテ中」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おわりは じゅうじの はずだった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「えんちょう します」 また えんちょう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カバンの 整理は すんでるし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "倉庫も ぴかぴか 作ったばかり",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "やることなくて こたつで ごろごろ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ピンポーン？ だれか 来た",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "よう もちもち ひまだろ？",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おれも メンテで やることない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "手みやげ 持ってきた ポテトチップ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こたつ いれてよ さむいんだ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……へや せまくない？ 家具 おおすぎ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドア あけたら イスが たおれた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なんで ながぐつ 天井まで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あけたら いっしょに 行こうね",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ひまだから 作曲しよう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いいね おれ ベース ひく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わおんワンは きみ わおんツーは わたし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "テンポ いれた？",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……いま いれた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ティーひゃくにじゅうで ずれてたぞ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それ いっさくめから 言われてる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "せーので ぽろろん 鳴らそうよ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "メンテ メンテ（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりで まってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "メンテ メンテ（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あけたら いっしょに 行こうね",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "よう もちもち ひまだろ？",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おれも メンテで やることない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "手みやげ 持ってきた ポテトチップ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こたつ いれてよ さむいんだ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……へや せまくない？ 家具 おおすぎ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドア あけたら イスが たおれた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なんで ながぐつ 天井まで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「かわいいから」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……そっか",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "メンテ メンテ（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりで まってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "メンテ メンテ（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あけたら いっしょに 行こうね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "メンテ メンテ（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あけたら いっしょに 行こうね",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「なあ メンテ あけたら なにする？」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「……家具 作る」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「しんエリア 行けよ」",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "むらさきスープ 出てきたけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これ のんで だいじょうぶ？ ……あ うまい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なんか からだが かるくなる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスに 効いたって ほんとかよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "外は ゆきが ふってきた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こたつの中は ぽかぽかで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "メンテが あけるの まってるのに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……このままでも いいかもな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "夕方 やっと お知らせ きた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「メンテ おわりました」 やったね！",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりで ログイン せーのっで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……アップデート ダウンロード中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "のこり じかんは にじかん です",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりで 顔を 見あわせる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりで 顔を 見あわせる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "また こたつに もどろうか",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……すや",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "メンテ メンテ（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりで まってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "メンテ メンテ（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あけたら いっしょに 行こうね",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "メンテ メンテ（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりで まってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ダウンロード（まだかな！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたは いっしょに 行こうね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それは まあ そうだな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……おじゃましました",
+   "t": null
+  }
+ ]
+}

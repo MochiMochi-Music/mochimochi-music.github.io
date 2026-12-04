@@ -1,0 +1,393 @@
+{
+ "song": "15",
+ "title": "もちもちライフ 〜あと いっかいだけ〜",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうは そうびを きょうか します",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "ボスに いこうって さそわれた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの つえは プラスゼロ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「せめて プラスご くらいには」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それって どのくらい つよいの",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かじやの まえで ちょきんばこ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちゃりん ちゃりんと ふってみる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひろい へやの ための おかね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ちょっとだけなら いいよね",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（ドキドキ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ハンマー カンカン ひかれ ひかれ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（おねがい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あと いっかいだけ もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "いっかいめ ぴかっと せいこう！",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "プラスいち きらきら かっこいい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "にかいめ さんかいめ どんどん いく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "プラスよん もう とまらない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごかいめ カンカン ……ぷしゅー",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "しっぱい つえは そのまんま",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おかねと ざいりょう だけ きえた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……もういっかい とりかえす",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（ドキドキ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ハンマー カンカン ひかれ ひかれ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（おねがい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あと いっかいだけ もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ろっかいめ ぷしゅー ななかいめ ぷしゅー",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かじやさんが めを そらす",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちょきんばこを さかさに ふったら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……かいがら いちまい でてきた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "うみで もらった おひねりだ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いっせんごひゃくまん たまる まえに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いちまんも のこって ません",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ひろい へやが とおざかる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（ドキドキ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ハンマー カンカン ひかれ ひかれ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（おねがい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あと いっかいだけ もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「おかね なくなっちゃった」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……どうしよう",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……そうだ うろう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "みぎの ながぐつ うりだした",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てんじょうまで ある コレクション",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ねだんを つけても だれも こない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「みぎだけ？」って みんな かえる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ボスが のっしのっし やってきた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おおきな イスを ゆびさして",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「……ドン」と きんかを おいていった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ボスが いちばんの おきゃくさん",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "イスも テーブル ベッドも たなも",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぜんぶ うったら へやが からっぽ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドアが すーっと ひらいたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まどから つきも みえるんだ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ゆかに ねころび くるりと まわる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あれ？ ここ ひろい へやじゃない？",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いっせんごひゃくまん つかわずに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ゆめが かなって しまいました",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（ドキドキ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ハンマー カンカン ひかれ ひかれ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（おねがい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あと いっかいだけ もちもち",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "きょうか きょうか（ドキドキ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ハンマー カンカン ひかれ ひかれ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "からっぽ へやで（ひろーい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これが わたしの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……あした イス つくろ",
+   "t": null
+  }
+ ]
+}

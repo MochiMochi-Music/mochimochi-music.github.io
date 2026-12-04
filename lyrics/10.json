@@ -1,0 +1,420 @@
+{
+ "song": "10",
+ "title": "もちもちのバンホール",
+ "lines": [
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "しんエリアに つきました",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "ゲートを くぐったら ふるい まち",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こうざんの まち バンホール",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "せんろに トロッコ さびた つるはし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……だれか ほった あと ある",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あるくたびに こなが まう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きづけば ほっぺが まっくろ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "くつを ふったら いしころ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ながぐつより いしが おおい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "よう もちもち はやいな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おれも いま ついたとこ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……その かお どうした まっくろだぞ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "よう もちもち はやいな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おれも いま ついたとこ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……その かお どうした まっくろだぞ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こうざんの おしゃれ です",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たきびで ひとやすみ しようぜ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……あれ？ ひろばに ない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みちにも ない どこにも ない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……たきびが ない！",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カンカン カンカン（つるはし！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たきびが なくても ほって あつめる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりの バンホール",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あるくたびに こなが まう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きづけば ほっぺが まっくろ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "くつを ふったら いしころ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ながぐつより いしが おおい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "よう もちもち はやいな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おれも いま ついたとこ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……その かお どうした まっくろだぞ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こうざんの おしゃれ です",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たきびで ひとやすみ しようぜ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……あれ？ ひろばに ない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みちにも ない どこにも ない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……たきびが ない！",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カンカン カンカン（つるはし！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たきびが なくても ほって あつめる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりの バンホール",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ドラゴン おやすみ",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "しんエリアに つきました",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "ゲートを くぐったら ふるい まち",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こうざんの まち バンホール",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "せんろに トロッコ さびた つるはし",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……だれか ほった あと ある",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あるくたびに こなが まう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きづけば ほっぺが まっくろ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "くつを ふったら いしころ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ながぐつより いしが おおい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "よう もちもち はやいな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おれも いま ついたとこ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……その かお どうした まっくろだぞ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こうざんの おしゃれ です",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たきびで ひとやすみ しようぜ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……あれ？ ひろばに ない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みちにも ない どこにも ない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……たきびが ない！",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カンカン カンカン（つるはし！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たきびが なくても ほって あつめる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ふたりの バンホール",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カンカン カンカン（つるはし！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "たきびが なくても ふたりが いれば",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの バンホール",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの バンホール",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それは まあ そうだな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ドラゴン おやすみ",
+   "t": null
+  }
+ ]
+}

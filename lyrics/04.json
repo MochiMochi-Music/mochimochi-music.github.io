@@ -1,0 +1,422 @@
+{
+ "song": "04",
+ "title": "もちもちのクリスマス",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "もうすぐ クリスマスです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "カレンダー見たら 12月",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "今年は 何を 作ろうかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなに プレゼント 家具にしよう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イスに テーブル ベッドに本棚",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "包んでみたら 箱が大きい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "箱が おうちより 大きくなった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "どうやって 届けるか……",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それは あしたの わたしが 考える",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（メリクリ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "サンタを待ってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの クリスマス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（メリクリ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "サンタを待ってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの クリスマス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "ケーキを焼くよ はじめての",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "集めた材料 ぜんぶ入れる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "オーブン開けたら やっぱりね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なぞの むらさき クリスマス",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いちごを のせても むらさきに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ろうそく 立てたら むらさきの火",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも食べる もちもちだから",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ボスにも ひとつ 送っとこう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（メリクリ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "サンタを待ってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの クリスマス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ツリーの てっぺん 右の長靴",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "去年と同じ……でも今年はちがう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "左の長靴 となりに 飾る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "やっと ふたりで メリークリスマス",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "サンタさんへ 手紙を書いた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「ほしいもの：家具を置く へや」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "長靴ふたつ 窓に置いて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "お菓子が入ると いいな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（メリクリ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "サンタを待ってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの クリスマス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「サンタさん 来るまで 起きてる！」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……すや",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "朝起きたら 長靴の中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "お菓子が ぎっしり つまってる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "それと 小さな 手紙が ひとつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「みんなで 合奏 しませんか」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "差出人は 書いてない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも 音符の 絵が かいてある",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "サンタさんかな フレンドかな",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……楽譜帳を 開いてみよう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "プレゼントの 大きな箱は",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなの家に 入らなかった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "だから 広場に 並べたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなが座って 休んでる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イスもテーブルも 大人気",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かわいいは 世界を すくう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "来年は もっと 作ろうね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……へや 足りるかな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（メリクリ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "サンタを待ってる こたつの中",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの クリスマス",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きらきら きらきら（メリクリ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "長靴いっぱい しあわせ つめて",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの クリスマス",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ことしも ありがとう もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……メリー すや",
+   "t": null
+  }
+ ]
+}

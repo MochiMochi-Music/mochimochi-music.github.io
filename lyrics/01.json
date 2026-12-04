@@ -1,0 +1,398 @@
+{
+ "song": "01",
+ "title": "もちもちライフ",
+ "lines": [
+  {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうも かわいいです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "朝起きたら まず作曲",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごせんふじゃなくて エムエムエル",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "にせんよんひゃく文字の壁 ギリギリで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "テンポ入れ忘れて ティーひゃくにじゅう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで がっそう 音が鳴る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ずれても気にしない それも味",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "拍手はないけど 満足顔",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうの名曲 これで さんきょく",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "作って 集めて また作る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "戦わないけど 毎日いそがしい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "木を切って 石ほって 花をつむ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "採集ポイント 先に取られた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "となりの人と 目が合った",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "気まずいから 手を振っとく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カバンはいっぱい 倉庫もいっぱい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「それ なにに使うの？」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……それは知らない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも集める もちもちだから",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "作って 集めて また作る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "戦わないけど 毎日いそがしい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "イスにテーブル ベッドに本棚",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "家具を作って 部屋をかざる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "置く場所ないのに また作る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "部屋はぎゅうぎゅう もちもち仕様",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドアが あかない 気にしない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "窓が見えない 気にしない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "かわいいものは 正義だから",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "きょうも作る あしたも作る",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「ボス行かない？」って 誘われた",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "ごめん いま 家具作ってる",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "作って 集めて また作る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "戦わないけど 毎日いそがしい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これが わたしの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "夕方になったら 釣りに行く",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "しずかな みずべで ひと休み",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "引いた！ おおもの！ と思ったら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ながぐつ ながぐつ また ながぐつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なぜか毎回 みぎあし だけ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひだりは どこに いるんでしょう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "倉庫に ずらりと 右の ながぐつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "これも家具に しちゃおうかな",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "夜になったら 料理する",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "集めた材料 ぜんぶ いれる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "できたのは なぞの むらさき色",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも食べる もちもちだから",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おなかいっぱい まぶたが重い",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "作曲の続きは あしたにしよう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ベッドは自分で 作ったやつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちょっとかたいけど かわいいから",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "作って 集めて また作る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "戦わないけど 毎日いそがしい",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あしたも 作って 集めて 作る",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おやすみ わたしの もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……すや",
+   "t": null
+  }
+ ]
+}

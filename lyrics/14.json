@@ -1,0 +1,413 @@
+{
+ "song": "14",
+ "title": "もちもちライフ 〜夜の海の ピアノ〜",
+ "lines": [
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうは うみで ピアノの れんしゅうです",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "ピアノを じぶんで つくったよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "けんばん はちじゅうはちこ ぜんぶ てづくり",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "へやに いれたら ドアが しまらない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……これで よんかいめ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "だから せおって はまべまで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "おもくて あしあと ふかく なる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "つきが ひかる しずかな うみ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ここなら だれにも きかれない",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ざざーん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なみに あわせて ゆっくり ひく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ぽろろん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの ないしょの れんしゅう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ざざーん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なみに あわせて ゆっくり ひく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ぽろろん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの ないしょの れんしゅう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "がくふちょうを ひらいて みる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "あした みんなと がっそうする きょく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "メロディ わおんワン わおんツー",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……わおんスリーも ひいてみる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "メロディ ひいたら わおんが きえる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わおんを ひいたら メロディ きえる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "てが にほんしか ありません",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ろくパートは さすがに むり",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ざざーん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なみに あわせて ゆっくり ひく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ぽろろん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの ないしょの れんしゅう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "メトロノームは なみの おと",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ざざーん ざざーん いち に さん",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "と おもったら おおきな なみ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……テンポが いきなり おそく なった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちいさな なみで また はやく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしの テンポも ゆれていく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「それ わざとでしょ？」って きかれたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ちがうよ うみの アレンジ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ざざーん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なみに あわせて ゆっくり ひく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ぽろろん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの ないしょの れんしゅう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「だれも きいて ないよね」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ふりむいたら",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "カニさんが ずらっと ならんでた",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "カニさん アザラシ クラゲも きた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "クラゲが ひかって スポットライト",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "アザラシ ぱちぱち はくしゅ くれた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……ひれ だけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なみうちぎわに ながれついた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "やっぱり みぎの ながぐつ ひとつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ピアノの うえに おいてみたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "カニさんが かいがら いれてくれた",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "ながぐつ いっぱいの おひねりだ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちょきんばこに いれたいけど",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……かいがらは ゴールドに ならない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "でも ひろい へやに かざろうね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "さいごに いっきょく ゆっくり ひく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なみも カニも しずかに きいてる",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "まちがえても だれも おこらない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……あしたの がっそう だいじょうぶ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ざざーん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なみに あわせて ゆっくり ひく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ぽろろん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの ないしょの れんしゅう",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとり ピアノ（ざざーん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "なみに あわせて ゆっくり ひく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "よるの うみで ひとりじゃ なかった（ぽろろん！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなが きいてた もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "……ざざーん",
+   "t": null
+  }
+ ]
+}

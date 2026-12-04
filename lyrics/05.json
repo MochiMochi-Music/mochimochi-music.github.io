@@ -1,0 +1,534 @@
+{
+ "song": "05",
+ "title": "もちもちのがっそうなかま",
+ "lines": [
+  {
+   "type": "spoken",
+   "text": "もちもちです",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "きょうは がっそうの日です",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "手紙を持って 広場に行く",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イスとテーブル 去年のまま",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "座って待ってた フレンドたち",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「来てくれたんだ！」手を振った",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "メロディ わおんに バイオリン",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "よにん そろって ろくパート",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "わたしは わおんツー 担当で",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……じつは 楽譜 わたしが書いた",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぽろろん ぽろろん（せーのっ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで鳴らすと たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "せーので鳴らした はじめの音",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひとりだけ 速い なんでだろう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "テンポ入れ忘れ ティーひゃくにじゅう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いっさくめから 変わってない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "直して もういっかい せーのっ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こんどは 音が ひとつ消えた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "同じ高さで 重ねたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "片方 消えるの 知ってたのに",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぽろろん ぽろろん（せーのっ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで鳴らすと たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 3"
+  },
+  {
+   "type": "sung",
+   "text": "ピアノが大きい 聞こえない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "バイオリンは どこいった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "音量 下げて ちょうどよく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "やっと みんなが 聞こえたよ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "文字数 にせんよんひゃく ギリギリで",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "さいごの ひとつが 入らない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "「その音 なくても いいんじゃない？」",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……だめ それがいちばん かわいいの",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぽろろん ぽろろん（せーのっ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで鳴らすと たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Bridge"
+  },
+  {
+   "type": "spoken",
+   "text": "「あれ……ごにんめが いる？」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「その大きいの だれ？」",
+   "t": null
+  },
+  {
+   "type": "spoken",
+   "text": "「……手紙 出したの おれ」",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 4"
+  },
+  {
+   "type": "sung",
+   "text": "手紙をくれたの ボスだった",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "むらさきスープの おかえしだって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "大きな手で 太鼓たたく",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ドン！ で みんなの イスがゆれた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "がっそうは よにんよう なのに",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ごにんめ どこに 入れようか",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……そうだ 楽譜を もういちまい",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "今夜も 作曲 決定です",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "みんなで弾いた さいごの曲",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ずれても 消えても 気にしない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "広場の人が 集まって",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イスに座って 聴いている",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "拍手が聞こえた はじめての",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いっさくめでは なかったやつ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ちょっと泣きそう でも笑う",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "……今日の名曲 これで よんきょく",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぽろろん ぽろろん（せーのっ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで鳴らすと たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Final Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぽろろん ぽろろん（せーのっ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ずれても 消えても たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなと鳴らす もちもちライフ",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Outro"
+  },
+  {
+   "type": "spoken",
+   "text": "……もちもちでした",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 1"
+  },
+  {
+   "type": "sung",
+   "text": "手紙を持って 広場に行く",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "イスとテーブル 去年のまま",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "座って待ってた フレンドたち",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで鳴らすと たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Verse 2"
+  },
+  {
+   "type": "sung",
+   "text": "せーので鳴らした はじめの音",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ひとりだけ 速い なんでだろう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "テンポ入れ忘れ ティーひゃくにじゅう",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "いっさくめから 変わってない",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "直して もういっかい せーのっ",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "こんどは 音が ひとつ消えた",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "同じ高さで 重ねたら",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "片方 消えるの 知ってたのに",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぽろろん ぽろろん（せーのっ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで鳴らすと たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "ぽろろん ぽろろん（せーのっ！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで鳴らすと たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  },
+  {
+   "type": "section",
+   "text": "Chorus"
+  },
+  {
+   "type": "sung",
+   "text": "もちもち もちもち（かわいい！）",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "みんなで鳴らすと たのしいね",
+   "t": null
+  },
+  {
+   "type": "sung",
+   "text": "もちもちの がっそうなかま",
+   "t": null
+  }
+ ]
+}

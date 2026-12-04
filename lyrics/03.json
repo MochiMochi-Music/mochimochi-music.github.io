@@ -9,12 +9,12 @@
   {
    "type": "spoken",
    "text": "もちもちです",
-   "t": null
+   "t": 7.1
   },
   {
    "type": "spoken",
    "text": "今日は ちょっと ドキドキです",
-   "t": null
+   "t": 8.64
   },
   {
    "type": "section",
@@ -23,42 +23,42 @@
   {
    "type": "sung",
    "text": "「ボス行かない？」って また誘われた",
-   "t": null
+   "t": 21.22
   },
   {
    "type": "sung",
    "text": "いつもは 家具を 作ってるけど",
-   "t": null
+   "t": 23.52
   },
   {
    "type": "sung",
    "text": "今日は こたつも しまったし",
-   "t": null
+   "t": 26.06
   },
   {
    "type": "sung",
    "text": "……うん 行ってみる はじめての",
-   "t": null
+   "t": 28.46
   },
   {
    "type": "sung",
    "text": "準備は ちゃんと してきたよ",
-   "t": null
+   "t": 31.0
   },
   {
    "type": "sung",
    "text": "ポーション 包帯 むらさきスープ",
-   "t": null
+   "t": 33.3
   },
   {
    "type": "sung",
    "text": "あと イスと テーブルと 本棚",
-   "t": null
+   "t": 35.94
   },
   {
    "type": "sung",
    "text": "カバンが 重くて 走れない",
-   "t": null
+   "t": 38.8
   },
   {
    "type": "section",
@@ -67,22 +67,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 41.12
   },
   {
    "type": "sung",
    "text": "どきどき どきどき（こわいよ！）",
-   "t": null
+   "t": 43.96
   },
   {
    "type": "sung",
    "text": "それでも 行くよ ボスのへや",
-   "t": null
+   "t": 46.84
   },
   {
    "type": "sung",
    "text": "もちもちの はじめてのボス",
-   "t": null
+   "t": 48.92
   },
   {
    "type": "section",
@@ -91,42 +91,42 @@
   {
    "type": "sung",
    "text": "アビスの入口 くらくて こわい",
-   "t": null
+   "t": 54.18
   },
   {
    "type": "sung",
    "text": "みんなは「HELL」って 言ってるけど",
-   "t": null
+   "t": 56.72
   },
   {
    "type": "sung",
    "text": "わたしの 戦闘力 見たらね",
-   "t": null
+   "t": 59.04
   },
   {
    "type": "sung",
    "text": "みんな だまって 目をそらした",
-   "t": null
+   "t": 61.76
   },
   {
    "type": "sung",
    "text": "推奨の 半分も ないけれど",
-   "t": null
+   "t": 64.32
   },
   {
    "type": "sung",
    "text": "足りない分は かわいさで",
-   "t": null
+   "t": 66.92
   },
   {
    "type": "sung",
    "text": "「床が光ったら 逃げてね」って",
-   "t": null
+   "t": 69.34
   },
   {
    "type": "sung",
    "text": "……床ってどれ？ ぜんぶ光ってる",
-   "t": null
+   "t": 71.82
   },
   {
    "type": "section",
@@ -135,22 +135,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 74.24
   },
   {
    "type": "sung",
    "text": "どきどき どきどき（こわいよ！）",
-   "t": null
+   "t": 77.38
   },
   {
    "type": "sung",
    "text": "それでも 行くよ ボスのへや",
-   "t": null
+   "t": 80.06
   },
   {
    "type": "sung",
    "text": "もちもちの はじめてのボス",
-   "t": null
+   "t": 82.22
   },
   {
    "type": "section",
@@ -159,42 +159,42 @@
   {
    "type": "sung",
    "text": "床が光った 気づいたら",
-   "t": null
+   "t": 84.78
   },
   {
    "type": "sung",
    "text": "毒床で くるくる ソロダンス",
-   "t": null
+   "t": 86.86
   },
   {
    "type": "sung",
    "text": "「ブレイク入れて！」チャットが光る",
-   "t": null
+   "t": 89.68
   },
   {
    "type": "sung",
    "text": "ごめん 今 イス出してる",
-   "t": null
+   "t": 92.26
   },
   {
    "type": "sung",
    "text": "ボスの前に テーブル置いて",
-   "t": null
+   "t": 94.86
   },
   {
    "type": "sung",
    "text": "むらさきスープを そっと出す",
-   "t": null
+   "t": 97.5
   },
   {
    "type": "sung",
    "text": "ボスが ひとくち 飲んだなら",
-   "t": null
+   "t": 100.1
   },
   {
    "type": "sung",
    "text": "……なんか 動きが おそくなった",
-   "t": null
+   "t": 102.32
   },
   {
    "type": "section",
@@ -203,22 +203,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 105.2
   },
   {
    "type": "sung",
    "text": "どきどき どきどき（こわいよ！）",
-   "t": null
+   "t": 108.04
   },
   {
    "type": "sung",
    "text": "それでも 行くよ ボスのへや",
-   "t": null
+   "t": 110.68
   },
   {
    "type": "sung",
    "text": "もちもちの はじめてのボス",
-   "t": null
+   "t": 112.72
   },
   {
    "type": "section",
@@ -227,148 +227,17 @@
   {
    "type": "spoken",
    "text": "「え……効いてる？」",
-   "t": null
+   "t": 117.72
   },
   {
    "type": "spoken",
    "text": "「デバフ料理だ……」",
-   "t": null
+   "t": 120.6
   },
   {
    "type": "spoken",
-   "text": "もちもちです",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "今日は ちょっと ドキドキです",
-   "t": null
-  },
-  {
-   "type": "section",
-   "text": "Verse 1"
-  },
-  {
-   "type": "sung",
-   "text": "「ボス行かない？」って また誘われた",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "いつもは 家具を 作ってるけど",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "今日は こたつも しまったし",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "……うん 行ってみる はじめての",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "準備は ちゃんと してきたよ",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "むらさきスープを そっと出す",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "ボスが ひとくち 飲んだなら",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "……なんか 動きが おそくなった",
-   "t": null
-  },
-  {
-   "type": "section",
-   "text": "Verse 1"
-  },
-  {
-   "type": "sung",
-   "text": "「ボス行かない？」って また誘われた",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "いつもは 家具を 作ってるけど",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "今日は こたつも しまったし",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "もちもち もちもち（かわいい！）",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "どきどき どきどき（こわいよ！）",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "それでも 行くよ ボスのへや",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "もちもちの はじめてのボス",
-   "t": null
-  },
-  {
-   "type": "section",
-   "text": "Chorus"
-  },
-  {
-   "type": "sung",
-   "text": "もちもち もちもち（かわいい！）",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "どきどき どきどき（こわいよ！）",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "それでも 行くよ ボスのへや",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "もちもちの はじめてのボス",
-   "t": null
-  },
-  {
-   "type": "section",
-   "text": "Chorus"
-  },
-  {
-   "type": "sung",
-   "text": "もちもち もちもち（かわいい！）",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "もちもちの はじめてのボス",
-   "t": null
-  },
-  {
-   "type": "sung",
    "text": "「もちもち すげぇ」",
-   "t": null
+   "t": 123.76
   },
   {
    "type": "section",
@@ -377,42 +246,42 @@
   {
    "type": "sung",
    "text": "みんなの こうげき 大当たり",
-   "t": null
+   "t": 125.98
   },
   {
    "type": "sung",
    "text": "ボスが ゆっくり たおれてく",
-   "t": null
+   "t": 128.42
   },
   {
    "type": "sung",
    "text": "はじめて見たよ この景色",
-   "t": null
+   "t": 130.72
   },
   {
    "type": "sung",
    "text": "……ほとんど 床から 見てたけど",
-   "t": null
+   "t": 133.12
   },
   {
    "type": "sung",
    "text": "ドロップ 光った 何かな 何かな",
-   "t": null
+   "t": 135.76
   },
   {
    "type": "sung",
    "text": "ドキドキしながら 開けてみる",
-   "t": null
+   "t": 138.38
   },
   {
    "type": "sung",
    "text": "出てきたのは……",
-   "t": null
+   "t": 140.98
   },
   {
    "type": "sung",
    "text": "左の 長靴！",
-   "t": null
+   "t": 143.84
   },
   {
    "type": "section",
@@ -421,42 +290,42 @@
   {
    "type": "sung",
    "text": "やっと会えたね 左さん",
-   "t": null
+   "t": 146.48
   },
   {
    "type": "sung",
    "text": "右と 左が そろったよ",
-   "t": null
+   "t": 148.22
   },
   {
    "type": "sung",
    "text": "倉庫の 右の 長靴たちに",
-   "t": null
+   "t": 150.92
   },
   {
    "type": "sung",
    "text": "ひとつだけ 相棒 できました",
-   "t": null
+   "t": 153.5
   },
   {
    "type": "sung",
    "text": "みんなは「また行こう」って 言うけど",
-   "t": null
+   "t": 156.26
   },
   {
    "type": "sung",
    "text": "……うん また 誘ってね",
-   "t": null
+   "t": 158.84
   },
   {
    "type": "sung",
    "text": "でも あしたは 家具を作るの",
-   "t": null
+   "t": 161.06
   },
   {
    "type": "sung",
    "text": "長靴を 飾る 棚がいるから",
-   "t": null
+   "t": 163.56
   },
   {
    "type": "section",
@@ -465,22 +334,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 168.74
   },
   {
    "type": "sung",
    "text": "どきどき どきどき（こわいよ！）",
-   "t": null
+   "t": 171.86
   },
   {
    "type": "sung",
    "text": "それでも 行けたよ ボスのへや",
-   "t": null
+   "t": 174.54
   },
   {
    "type": "sung",
    "text": "もちもちの はじめてのボス",
-   "t": null
+   "t": 176.6
   },
   {
    "type": "section",
@@ -489,32 +358,32 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 179.38
   },
   {
    "type": "sung",
    "text": "わくわく わくわく（たのしい！）",
-   "t": null
+   "t": 182.34
   },
   {
    "type": "sung",
    "text": "こわかったけど また行きたい",
-   "t": null
+   "t": 184.22
   },
   {
    "type": "sung",
    "text": "もちもちの はじめてのボス",
-   "t": null
+   "t": 186.9
   },
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 192.0
   },
   {
    "type": "sung",
    "text": "ただいま おうちの もちもちライフ",
-   "t": null
+   "t": 194.48
   },
   {
    "type": "section",
@@ -523,12 +392,12 @@
   {
    "type": "spoken",
    "text": "……もちもちでした",
-   "t": null
+   "t": 202.58
   },
   {
    "type": "spoken",
    "text": "……ながぐつ そろった",
-   "t": null
+   "t": 205.42
   }
  ]
 }

@@ -3,14 +3,18 @@
  "title": "もちもちのバンホール",
  "lines": [
   {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
    "type": "spoken",
    "text": "もちもちです",
-   "t": null
+   "t": 3.18
   },
   {
    "type": "spoken",
    "text": "しんエリアに つきました",
-   "t": null
+   "t": 5.48
   },
   {
    "type": "section",
@@ -19,42 +23,42 @@
   {
    "type": "sung",
    "text": "ゲートを くぐったら ふるい まち",
-   "t": null
+   "t": 11.76
   },
   {
    "type": "sung",
    "text": "こうざんの まち バンホール",
-   "t": null
+   "t": 17.28
   },
   {
    "type": "sung",
    "text": "せんろに トロッコ さびた つるはし",
-   "t": null
+   "t": 22.12
   },
   {
    "type": "sung",
    "text": "……だれか ほった あと ある",
-   "t": null
+   "t": 26.46
   },
   {
    "type": "sung",
    "text": "あるくたびに こなが まう",
-   "t": null
+   "t": 31.12
   },
   {
    "type": "sung",
    "text": "きづけば ほっぺが まっくろ",
-   "t": null
+   "t": 35.9
   },
   {
    "type": "sung",
    "text": "くつを ふったら いしころ",
-   "t": null
+   "t": 40.42
   },
   {
    "type": "sung",
    "text": "……ながぐつより いしが おおい",
-   "t": null
+   "t": 44.52
   },
   {
    "type": "section",
@@ -63,61 +67,42 @@
   {
    "type": "sung",
    "text": "よう もちもち はやいな",
-   "t": null
+   "t": 50.58
   },
   {
    "type": "sung",
    "text": "おれも いま ついたとこ",
-   "t": null
+   "t": 52.64
   },
   {
    "type": "sung",
    "text": "……その かお どうした まっくろだぞ",
-   "t": null
-  },
-  {
-   "type": "section",
-   "text": "Verse 2"
-  },
-  {
-   "type": "sung",
-   "text": "よう もちもち はやいな",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "おれも いま ついたとこ",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "……その かお どうした まっくろだぞ",
-   "t": null
+   "t": 54.78
   },
   {
    "type": "sung",
    "text": "こうざんの おしゃれ です",
-   "t": null
+   "t": 58.38
   },
   {
    "type": "sung",
    "text": "たきびで ひとやすみ しようぜ",
-   "t": null
+   "t": 60.66
   },
   {
    "type": "sung",
    "text": "……あれ？ ひろばに ない",
-   "t": null
+   "t": 62.66
   },
   {
    "type": "sung",
    "text": "みちにも ない どこにも ない",
-   "t": null
+   "t": 65.32
   },
   {
    "type": "sung",
    "text": "……たきびが ない！",
-   "t": null
+   "t": 67.1
   },
   {
    "type": "section",
@@ -126,86 +111,66 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 70.42
   },
   {
    "type": "sung",
    "text": "カンカン カンカン（つるはし！）",
-   "t": null
+   "t": 72.76
   },
   {
    "type": "sung",
    "text": "たきびが なくても ほって あつめる",
-   "t": null
+   "t": 74.56
   },
   {
    "type": "sung",
    "text": "ふたりの バンホール",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "あるくたびに こなが まう",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "きづけば ほっぺが まっくろ",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "くつを ふったら いしころ",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "……ながぐつより いしが おおい",
-   "t": null
+   "t": 77.4
   },
   {
    "type": "section",
-   "text": "Verse 2"
+   "text": "Verse 3"
   },
   {
    "type": "sung",
-   "text": "よう もちもち はやいな",
-   "t": null
+   "text": "ないなら つくれば いいんだよ",
+   "t": 79.86
   },
   {
    "type": "sung",
-   "text": "おれも いま ついたとこ",
-   "t": null
+   "text": "まきは どこだ さがそうぜ",
+   "t": 81.7
   },
   {
    "type": "sung",
-   "text": "……その かお どうした まっくろだぞ",
-   "t": null
+   "text": "ほってみたら いし いし いし",
+   "t": 84.08
   },
   {
    "type": "sung",
-   "text": "こうざんの おしゃれ です",
-   "t": null
+   "text": "てつ ぎん どう ……まきは ない",
+   "t": 86.56
   },
   {
    "type": "sung",
-   "text": "たきびで ひとやすみ しようぜ",
-   "t": null
+   "text": "かばんが じゃらじゃら おもたいな",
+   "t": 89.04
   },
   {
    "type": "sung",
-   "text": "……あれ？ ひろばに ない",
-   "t": null
+   "text": "「それ なにに つかうんだ？」",
+   "t": 91.22
   },
   {
    "type": "sung",
-   "text": "みちにも ない どこにも ない",
-   "t": null
+   "text": "……それは まだ しらない",
+   "t": 93.12
   },
   {
    "type": "sung",
-   "text": "……たきびが ない！",
-   "t": null
+   "text": "でも あつめる もちもちだから",
+   "t": 94.9
   },
   {
    "type": "section",
@@ -214,130 +179,134 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 99.0
   },
   {
    "type": "sung",
    "text": "カンカン カンカン（つるはし！）",
-   "t": null
+   "t": 101.28
   },
   {
    "type": "sung",
    "text": "たきびが なくても ほって あつめる",
-   "t": null
+   "t": 103.22
   },
   {
    "type": "sung",
    "text": "ふたりの バンホール",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "……もちもちでした",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "……ドラゴン おやすみ",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "もちもちです",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "しんエリアに つきました",
-   "t": null
+   "t": 105.94
   },
   {
    "type": "section",
-   "text": "Verse 1"
+   "text": "Bridge"
   },
   {
-   "type": "sung",
-   "text": "ゲートを くぐったら ふるい まち",
-   "t": null
+   "type": "spoken",
+   "text": "「なあ ボスにも きいてみたら？」",
+   "t": 107.88
   },
   {
-   "type": "sung",
-   "text": "こうざんの まち バンホール",
-   "t": null
+   "type": "spoken",
+   "text": "「ボス たきび しらない？」",
+   "t": 112.58
   },
   {
-   "type": "sung",
-   "text": "せんろに トロッコ さびた つるはし",
-   "t": null
+   "type": "spoken",
+   "text": "「……ドン」",
+   "t": 116.22
   },
   {
-   "type": "sung",
-   "text": "……だれか ほった あと ある",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "あるくたびに こなが まう",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "きづけば ほっぺが まっくろ",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "くつを ふったら いしころ",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "……ながぐつより いしが おおい",
-   "t": null
+   "type": "spoken",
+   "text": "……しらないみたい",
+   "t": 117.08
   },
   {
    "type": "section",
-   "text": "Verse 2"
+   "text": "Verse 4"
   },
   {
    "type": "sung",
-   "text": "よう もちもち はやいな",
-   "t": null
+   "text": "まちの おくに おおきな かげ",
+   "t": 117.94
   },
   {
    "type": "sung",
-   "text": "おれも いま ついたとこ",
-   "t": null
+   "text": "ドラゴンの いせきが ねむってる",
+   "t": 120.32
   },
   {
    "type": "sung",
-   "text": "……その かお どうした まっくろだぞ",
-   "t": null
+   "text": "いしの はねに おおきな きば",
+   "t": 122.8
   },
   {
    "type": "sung",
-   "text": "こうざんの おしゃれ です",
-   "t": null
+   "text": "……ボスより ずっと でかいな",
+   "t": 125.12
   },
   {
    "type": "sung",
-   "text": "たきびで ひとやすみ しようぜ",
-   "t": null
+   "text": "あしもとに なにか おちてるよ",
+   "t": 127.46
   },
   {
    "type": "sung",
-   "text": "……あれ？ ひろばに ない",
-   "t": null
+   "text": "ひろって みたら ……ながぐつ！",
+   "t": 129.94
   },
   {
    "type": "sung",
-   "text": "みちにも ない どこにも ない",
-   "t": null
+   "text": "……やっぱり みぎでした",
+   "t": 132.38
   },
   {
    "type": "sung",
-   "text": "……たきびが ない！",
-   "t": null
+   "text": "……おまえ みぎばっかりだな",
+   "t": 134.38
+  },
+  {
+   "type": "section",
+   "text": "Verse 5"
+  },
+  {
+   "type": "sung",
+   "text": "よるに なったら さむく なる",
+   "t": 137.08
+  },
+  {
+   "type": "sung",
+   "text": "たきびが ないと こごえちまう",
+   "t": 139.3
+  },
+  {
+   "type": "sung",
+   "text": "ドラゴンさん ひを ふいて くれたら",
+   "t": 141.7
+  },
+  {
+   "type": "sung",
+   "text": "……たきびに なるかな ……ねてる？",
+   "t": 144.12
+  },
+  {
+   "type": "sung",
+   "text": "ふたりで ちかくに あつまって",
+   "t": 146.54
+  },
+  {
+   "type": "sung",
+   "text": "……おしくらまんじゅう ぬくぬく",
+   "t": 148.26
+  },
+  {
+   "type": "sung",
+   "text": "いつか この まちの まんなかに",
+   "t": 150.72
+  },
+  {
+   "type": "sung",
+   "text": "おおきな たきびを つくろうね",
+   "t": 153.1
   },
   {
    "type": "section",
@@ -346,22 +315,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 158.44
   },
   {
    "type": "sung",
    "text": "カンカン カンカン（つるはし！）",
-   "t": null
+   "t": 161.3
   },
   {
    "type": "sung",
    "text": "たきびが なくても ほって あつめる",
-   "t": null
+   "t": 163.52
   },
   {
    "type": "sung",
    "text": "ふたりの バンホール",
-   "t": null
+   "t": 166.02
   },
   {
    "type": "section",
@@ -370,37 +339,32 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 167.86
   },
   {
    "type": "sung",
    "text": "カンカン カンカン（つるはし！）",
-   "t": null
+   "t": 170.66
   },
   {
    "type": "sung",
    "text": "たきびが なくても ふたりが いれば",
-   "t": null
+   "t": 172.8
   },
   {
    "type": "sung",
    "text": "もちもちの バンホール",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "もちもちの バンホール",
-   "t": null
+   "t": 175.5
   },
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 178.1
   },
   {
    "type": "sung",
    "text": "……それは まあ そうだな",
-   "t": null
+   "t": 180.38
   },
   {
    "type": "section",
@@ -409,12 +373,12 @@
   {
    "type": "spoken",
    "text": "……もちもちでした",
-   "t": null
+   "t": 182.96
   },
   {
    "type": "spoken",
    "text": "……ドラゴン おやすみ",
-   "t": null
+   "t": 185.74
   }
  ]
 }

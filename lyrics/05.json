@@ -3,6 +3,10 @@
  "title": "もちもちのがっそうなかま",
  "lines": [
   {
+   "type": "section",
+   "text": "Intro"
+  },
+  {
    "type": "spoken",
    "text": "もちもちです",
    "t": 8.44
@@ -388,7 +392,12 @@
   {
    "type": "spoken",
    "text": "……もちもちでした",
-   "t": 196.64
+   "t": 196.52
+  },
+  {
+   "type": "spoken",
+   "text": "……ドン",
+   "t": 198.38
   }
  ]
 }

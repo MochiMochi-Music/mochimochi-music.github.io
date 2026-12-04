@@ -9,12 +9,12 @@
   {
    "type": "spoken",
    "text": "……よし だれも いないな",
-   "t": null
+   "t": 0.28
   },
   {
    "type": "spoken",
    "text": "きょうは もちもち いないよな",
-   "t": null
+   "t": 6.94
   },
   {
    "type": "section",
@@ -23,42 +23,42 @@
   {
    "type": "sung",
    "text": "あいつと であって もう いちねん",
-   "t": null
+   "t": 18.02
   },
   {
    "type": "sung",
    "text": "はじめは メンテで こたつの なか",
-   "t": null
+   "t": 21.2
   },
   {
    "type": "sung",
    "text": "ポテトチップと むらさきスープ",
-   "t": null
+   "t": 25.02
   },
   {
    "type": "sung",
    "text": "……あれ のんで へいきだった おれ",
-   "t": null
+   "t": 28.34
   },
   {
    "type": "sung",
    "text": "みぎの ながぐつ てんじょうまで",
-   "t": null
+   "t": 32.46
   },
   {
    "type": "sung",
    "text": "かぐで いっぱい ドアも あかない",
-   "t": null
+   "t": 35.12
   },
   {
    "type": "sung",
    "text": "「かわいいから」って わらってた",
-   "t": null
+   "t": 38.9
   },
   {
    "type": "sung",
    "text": "……そっか って いうしか なかった",
-   "t": null
+   "t": 42.42
   },
   {
    "type": "section",
@@ -67,22 +67,22 @@
   {
    "type": "sung",
    "text": "どうしよう どうしよう（どうする！）",
-   "t": null
+   "t": 46.42
   },
   {
    "type": "sung",
    "text": "あいつに なにを あげようか",
-   "t": null
+   "t": 49.8
   },
   {
    "type": "sung",
    "text": "どうしよう どうしよう（ひみつだ！）",
-   "t": null
+   "t": 53.48
   },
   {
    "type": "sung",
    "text": "ないしょの クリスマス プレゼント",
-   "t": null
+   "t": 57.18
   },
   {
    "type": "section",
@@ -91,42 +91,42 @@
   {
    "type": "sung",
    "text": "かぐは どうだ？ ……もう いらないか",
-   "t": null
+   "t": 60.6
   },
   {
    "type": "sung",
    "text": "ぜんぶ うって へやは からっぽ",
-   "t": null
+   "t": 63.5
   },
   {
    "type": "sung",
    "text": "つえの そざいは？ ……だめだ だめだ",
-   "t": null
+   "t": 67.14
   },
   {
    "type": "sung",
    "text": "また ぷしゅーって とかすだけ",
-   "t": null
+   "t": 70.58
   },
   {
    "type": "sung",
    "text": "りょうりの ほんは？ ……むらさきに なる",
-   "t": null
+   "t": 75.48
   },
   {
    "type": "sung",
    "text": "ぼうしは？ ……ぼうしの へやが ある",
-   "t": null
+   "t": 77.56
   },
   {
    "type": "sung",
    "text": "なにを あげても あいつなら",
-   "t": null
+   "t": 81.3
   },
   {
    "type": "sung",
    "text": "「かわいい」って いうんだろうな",
-   "t": null
+   "t": 84.86
   },
   {
    "type": "section",
@@ -135,22 +135,22 @@
   {
    "type": "sung",
    "text": "どうしよう どうしよう（どうする！）",
-   "t": null
+   "t": 89.0
   },
   {
    "type": "sung",
    "text": "あいつに なにを あげようか",
-   "t": null
+   "t": 92.84
   },
   {
    "type": "sung",
    "text": "どうしよう どうしよう（ひみつだ！）",
-   "t": null
+   "t": 96.5
   },
   {
    "type": "sung",
    "text": "ないしょの クリスマス プレゼント",
-   "t": null
+   "t": 99.74
   },
   {
    "type": "section",
@@ -159,42 +159,42 @@
   {
    "type": "sung",
    "text": "ボスにも そうだん してみたよ",
-   "t": null
+   "t": 103.08
   },
   {
    "type": "sung",
    "text": "「……ドン」 ……わからないって",
-   "t": null
+   "t": 106.12
   },
   {
    "type": "sung",
    "text": "がっそうなかまに きいてみたら",
-   "t": null
+   "t": 109.38
   },
   {
    "type": "sung",
    "text": "「がくふ あげたら？」 ……あいつが かく",
-   "t": null
+   "t": 113.2
   },
   {
    "type": "sung",
    "text": "サイトも つくって よなかまで",
-   "t": null
+   "t": 116.0
   },
   {
    "type": "sung",
    "text": "バグと たたかう ヘルモード",
-   "t": null
+   "t": 120.58
   },
   {
    "type": "sung",
    "text": "いつも だれかの ために つくって",
-   "t": null
+   "t": 123.82
   },
   {
    "type": "sung",
    "text": "じぶんの ぶんは あとまわし",
-   "t": null
+   "t": 127.34
   },
   {
    "type": "section",
@@ -203,22 +203,22 @@
   {
    "type": "sung",
    "text": "どうしよう どうしよう（どうする！）",
-   "t": null
+   "t": 131.56
   },
   {
    "type": "sung",
    "text": "あいつに なにを あげようか",
-   "t": null
+   "t": 134.92
   },
   {
    "type": "sung",
    "text": "どうしよう どうしよう（ひみつだ！）",
-   "t": null
+   "t": 138.62
   },
   {
    "type": "sung",
    "text": "ないしょの クリスマス プレゼント",
-   "t": null
+   "t": 142.32
   },
   {
    "type": "section",
@@ -227,17 +227,17 @@
   {
    "type": "spoken",
    "text": "「……そうだ」",
-   "t": null
+   "t": 145.38
   },
   {
    "type": "spoken",
    "text": "「あいつの へや いま イスが ない」",
-   "t": null
+   "t": 146.44
   },
   {
    "type": "spoken",
    "text": "「……つくるか」",
-   "t": null
+   "t": 150.52
   },
   {
    "type": "section",
@@ -246,72 +246,42 @@
   {
    "type": "sung",
    "text": "きを きって くぎを うって",
-   "t": null
+   "t": 152.78
   },
   {
    "type": "sung",
    "text": "はじめての イスづくり",
-   "t": null
+   "t": 155.74
   },
   {
    "type": "sung",
    "text": "あしが いっぽん みじかくて",
-   "t": null
+   "t": 159.32
   },
   {
    "type": "sung",
    "text": "すわると ちょっと かたむくけど",
-   "t": null
+   "t": 162.88
   },
   {
    "type": "sung",
    "text": "せもたれに ほった ちいさな ほし",
-   "t": null
+   "t": 166.48
   },
   {
    "type": "sung",
    "text": "リボンを むすんで できあがり",
-   "t": null
+   "t": 169.68
   },
   {
    "type": "sung",
    "text": "これなら へやに ちゃんと はいる",
-   "t": null
+   "t": 173.18
   },
   {
    "type": "sung",
    "text": "……ドアも ちゃんと しまるはず",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "……よし だれも いないな",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "きょうは もちもち いないよな",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "せもたれに ほった ちいさな ほし",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "リボンを むすんで できあがり",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "これなら へやに ちゃんと はいる",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "……ドアも ちゃんと しまるはず",
-   "t": null
+   "t": 177.52
   },
   {
    "type": "section",
@@ -320,42 +290,42 @@
   {
    "type": "sung",
    "text": "つつみを かかえて にやけてたら",
-   "t": null
+   "t": 181.2
   },
   {
    "type": "spoken",
    "text": "「なに してるの？」",
-   "t": null
+   "t": 184.12
   },
   {
    "type": "sung",
    "text": "……うわっ！ もちもち！？",
-   "t": null
+   "t": 185.74
   },
   {
    "type": "sung",
    "text": "いや なんでも ない ほんとに ない",
-   "t": null
+   "t": 187.16
   },
   {
    "type": "sung",
    "text": "せなかに かくした おおきな はこ",
-   "t": null
+   "t": 189.64
   },
   {
    "type": "sung",
    "text": "リボンが ちょっと はみでてる",
-   "t": null
+   "t": 191.74
   },
   {
    "type": "spoken",
    "text": "「それ なあに？」",
-   "t": null
+   "t": 193.84
   },
   {
    "type": "sung",
    "text": "……ゆきだるま！ ……たぶん",
-   "t": null
+   "t": 195.14
   },
   {
    "type": "section",
@@ -364,22 +334,22 @@
   {
    "type": "sung",
    "text": "どうしよう どうしよう（どうする！）",
-   "t": null
+   "t": 198.9
   },
   {
    "type": "sung",
    "text": "あいつに なにを あげようか",
-   "t": null
+   "t": 202.3
   },
   {
    "type": "sung",
    "text": "どうしよう どうしよう（ひみつだ！）",
-   "t": null
+   "t": 206.32
   },
   {
    "type": "sung",
    "text": "ないしょの クリスマス プレゼント",
-   "t": null
+   "t": 209.52
   },
   {
    "type": "section",
@@ -388,27 +358,22 @@
   {
    "type": "sung",
    "text": "どうしよう どうしよう（ばれたか！）",
-   "t": null
+   "t": 213.1
   },
   {
    "type": "sung",
    "text": "まだ ないしょの はずだったのに",
-   "t": null
+   "t": 216.18
   },
   {
    "type": "sung",
    "text": "どうしよう どうしよう（メリクリ！）",
-   "t": null
+   "t": 219.98
   },
   {
    "type": "sung",
    "text": "ちょっと はやい クリスマス プレゼント",
-   "t": null
-  },
-  {
-   "type": "sung",
-   "text": "きょうは もちもち いないよな",
-   "t": null
+   "t": 223.46
   }
  ]
 }

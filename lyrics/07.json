@@ -9,12 +9,12 @@
   {
    "type": "spoken",
    "text": "もちもちです",
-   "t": null
+   "t": 2.24
   },
   {
    "type": "spoken",
    "text": "あしたから 新エリアです",
-   "t": null
+   "t": 10.26
   },
   {
    "type": "section",
@@ -23,42 +23,42 @@
   {
    "type": "sung",
    "text": "きょうは なんだか そわそわする",
-   "t": null
+   "t": 16.52
   },
   {
    "type": "sung",
    "text": "あしたから 新エリア ひらくんだって",
-   "t": null
+   "t": 19.1
   },
   {
    "type": "sung",
    "text": "カレンダーに まるを つけて",
-   "t": null
+   "t": 22.72
   },
   {
    "type": "sung",
    "text": "……もう さんかい 見なおした",
-   "t": null
+   "t": 25.3
   },
   {
    "type": "sung",
    "text": "どんな素材が あるのかな",
-   "t": null
+   "t": 29.1
   },
   {
    "type": "sung",
    "text": "どんな家具が 作れるかな",
-   "t": null
+   "t": 32.32
   },
   {
    "type": "sung",
    "text": "ながぐつの 左が もっと",
-   "t": null
+   "t": 34.86
   },
   {
    "type": "sung",
    "text": "釣れる池が あるといいな",
-   "t": null
+   "t": 37.94
   },
   {
    "type": "section",
@@ -67,22 +67,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 41.9
   },
   {
    "type": "sung",
    "text": "わくわく わくわく（まだかな！）",
-   "t": null
+   "t": 44.96
   },
   {
    "type": "sung",
    "text": "あしたから あたらしい せかい",
-   "t": null
+   "t": 47.9
   },
   {
    "type": "sung",
    "text": "もちもちの まえのよる",
-   "t": null
+   "t": 51.04
   },
   {
    "type": "section",
@@ -91,42 +91,42 @@
   {
    "type": "sung",
    "text": "カバンの中を 整理する",
-   "t": null
+   "t": 54.4
   },
   {
    "type": "sung",
    "text": "ポーション 包帯 むらさきスープ",
-   "t": null
+   "t": 57.26
   },
   {
    "type": "sung",
    "text": "新しい素材が はいるように",
-   "t": null
+   "t": 60.44
   },
   {
    "type": "sung",
    "text": "……倉庫も もう いっぱいだった",
-   "t": null
+   "t": 63.82
   },
   {
    "type": "sung",
    "text": "ながぐつの棚 天井まで",
-   "t": null
+   "t": 67.48
   },
   {
    "type": "sung",
    "text": "こたつと ツリーと 楽譜たち",
-   "t": null
+   "t": 70.32
   },
   {
    "type": "sung",
    "text": "捨てられないの ぜんぶ思い出",
-   "t": null
+   "t": 73.26
   },
   {
    "type": "sung",
    "text": "だから あしたは 倉庫を作ろう",
-   "t": null
+   "t": 76.26
   },
   {
    "type": "section",
@@ -135,22 +135,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 79.98
   },
   {
    "type": "sung",
    "text": "わくわく わくわく（まだかな！）",
-   "t": null
+   "t": 83.46
   },
   {
    "type": "sung",
    "text": "あしたから あたらしい せかい",
-   "t": null
+   "t": 86.74
   },
   {
    "type": "sung",
    "text": "もちもちの まえのよる",
-   "t": null
+   "t": 89.38
   },
   {
    "type": "section",
@@ -159,42 +159,42 @@
   {
    "type": "sung",
    "text": "フレンドから メッセージ",
-   "t": null
+   "t": 92.66
   },
   {
    "type": "sung",
    "text": "「あした いっしょに 行こうね」って",
-   "t": null
+   "t": 95.46
   },
   {
    "type": "sung",
    "text": "ボスからも ひとこと きた",
-   "t": null
+   "t": 98.9
   },
   {
    "type": "sung",
    "text": "「……ドン」",
-   "t": null
+   "t": 104.0
   },
   {
    "type": "sung",
    "text": "それだけ だけど わかるよ",
-   "t": null
+   "t": 105.42
   },
   {
    "type": "sung",
    "text": "「たのしみ」って ことでしょ",
-   "t": null
+   "t": 108.56
   },
   {
    "type": "sung",
    "text": "みんなで 歩く あたらしい道",
-   "t": null
+   "t": 110.86
   },
   {
    "type": "sung",
    "text": "がっそうしながら 行けたらいいな",
-   "t": null
+   "t": 114.68
   },
   {
    "type": "section",
@@ -203,22 +203,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 118.42
   },
   {
    "type": "sung",
    "text": "わくわく わくわく（まだかな！）",
-   "t": null
+   "t": 121.84
   },
   {
    "type": "sung",
    "text": "あしたから あたらしい せかい",
-   "t": null
+   "t": 125.46
   },
   {
    "type": "sung",
    "text": "もちもちの まえのよる",
-   "t": null
+   "t": 127.72
   },
   {
    "type": "section",
@@ -227,12 +227,12 @@
   {
    "type": "spoken",
    "text": "「あしたに そなえて はやく寝よう」",
-   "t": null
+   "t": 133.54
   },
   {
    "type": "spoken",
    "text": "「……ねむれない」",
-   "t": null
+   "t": 142.0
   },
   {
    "type": "section",
@@ -241,42 +241,42 @@
   {
    "type": "sung",
    "text": "こたつで ごろごろ 目をとじる",
-   "t": null
+   "t": 144.24
   },
   {
    "type": "sung",
    "text": "まぶたの うらに 地図が広がる",
-   "t": null
+   "t": 147.12
   },
   {
    "type": "sung",
    "text": "見たことのない 森と 町",
-   "t": null
+   "t": 150.04
   },
   {
    "type": "sung",
    "text": "知らない 花が 咲いている",
-   "t": null
+   "t": 152.96
   },
   {
    "type": "sung",
    "text": "あたらしい音が 聞こえたら",
-   "t": null
+   "t": 156.28
   },
   {
    "type": "sung",
    "text": "すぐに 楽譜に 書きとめよう",
-   "t": null
+   "t": 159.44
   },
   {
    "type": "sung",
    "text": "ゆめの中でも 作曲中",
-   "t": null
+   "t": 162.96
   },
   {
    "type": "sung",
    "text": "……テンポは わすれないように",
-   "t": null
+   "t": 165.84
   },
   {
    "type": "section",
@@ -285,42 +285,42 @@
   {
    "type": "sung",
    "text": "時計の針が まよなか こえて",
-   "t": null
+   "t": 169.16
   },
   {
    "type": "sung",
    "text": "やっと ねむけが やってきた",
-   "t": null
+   "t": 172.98
   },
   {
    "type": "sung",
    "text": "いっさくめから ずっと ここで",
-   "t": null
+   "t": 175.42
   },
   {
    "type": "sung",
    "text": "作って 集めて また作った",
-   "t": null
+   "t": 178.82
   },
   {
    "type": "sung",
    "text": "あしたからは あたらしい場所",
-   "t": null
+   "t": 182.3
   },
   {
    "type": "sung",
    "text": "でも わたしは わたしのまま",
-   "t": null
+   "t": 185.3
   },
   {
    "type": "sung",
    "text": "かわいいは どこでも 正義だから",
-   "t": null
+   "t": 188.06
   },
   {
    "type": "sung",
    "text": "……おやすみ また あした",
-   "t": null
+   "t": 191.5
   },
   {
    "type": "section",
@@ -329,22 +329,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 194.88
   },
   {
    "type": "sung",
    "text": "わくわく わくわく（まだかな！）",
-   "t": null
+   "t": 198.78
   },
   {
    "type": "sung",
    "text": "あしたから あたらしい せかい",
-   "t": null
+   "t": 201.96
   },
   {
    "type": "sung",
    "text": "もちもちの まえのよる",
-   "t": null
+   "t": 205.1
   },
   {
    "type": "section",
@@ -353,32 +353,32 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 208.3
   },
   {
    "type": "sung",
    "text": "すやすや すやすや（おやすみ！）",
-   "t": null
+   "t": 213.4
   },
   {
    "type": "sung",
    "text": "あしたも 作って 集めて 作る",
-   "t": null
+   "t": 214.18
   },
   {
    "type": "sung",
    "text": "もちもちの まえのよる",
-   "t": null
+   "t": 217.76
   },
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 220.82
   },
   {
    "type": "sung",
    "text": "つづいていく もちもちライフ",
-   "t": null
+   "t": 223.84
   },
   {
    "type": "section",
@@ -387,12 +387,12 @@
   {
    "type": "spoken",
    "text": "……もちもちでした",
-   "t": null
+   "t": 231.58
   },
   {
    "type": "spoken",
    "text": "……つづく",
-   "t": null
+   "t": 233.28
   }
  ]
 }

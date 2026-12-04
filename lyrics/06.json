@@ -5,12 +5,12 @@
   {
    "type": "spoken",
    "text": "もちもちです",
-   "t": null
+   "t": 6.56
   },
   {
    "type": "spoken",
    "text": "きょうは おやすみです",
-   "t": null
+   "t": 7.84
   },
   {
    "type": "section",
@@ -19,42 +19,42 @@
   {
    "type": "sung",
    "text": "きょうは おやすみ なにもしない",
-   "t": null
+   "t": 14.5
   },
   {
    "type": "sung",
    "text": "こたつに はいって ごろごろする",
-   "t": null
+   "t": 17.58
   },
   {
    "type": "sung",
    "text": "決めたんだ 作らない 集めない",
-   "t": null
+   "t": 21.06
   },
   {
    "type": "sung",
    "text": "……ちょっとだけ 楽譜を見る",
-   "t": null
+   "t": 24.82
   },
   {
    "type": "sung",
    "text": "ごにんめの 太鼓のパート",
-   "t": null
+   "t": 28.2
   },
   {
    "type": "sung",
    "text": "ボスの ドンを 入れなくちゃ",
-   "t": null
+   "t": 31.62
   },
   {
    "type": "sung",
    "text": "ドン ドン ドンと 書いてたら",
-   "t": null
+   "t": 34.94
   },
   {
    "type": "sung",
    "text": "気づけば おひるに なっていた",
-   "t": null
+   "t": 37.76
   },
   {
    "type": "section",
@@ -63,22 +63,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 41.58
   },
   {
    "type": "sung",
    "text": "ごろごろ ごろごろ（だらだら！）",
-   "t": null
+   "t": 45.58
   },
   {
    "type": "sung",
    "text": "なにもしないで すごす日に",
-   "t": null
+   "t": 48.98
   },
   {
    "type": "sung",
    "text": "なぜか いそがしい もちもち",
-   "t": null
+   "t": 51.7
   },
   {
    "type": "section",
@@ -87,42 +87,42 @@
   {
    "type": "sung",
    "text": "お昼ごはんは 休日だから",
-   "t": null
+   "t": 62.0
   },
   {
    "type": "sung",
    "text": "作らないで あるもので",
-   "t": null
+   "t": 65.44
   },
   {
    "type": "sung",
    "text": "れいぞうこに あるのは ひとつ",
-   "t": null
+   "t": 68.92
   },
   {
    "type": "sung",
    "text": "きのうの むらさきスープだけ",
-   "t": null
+   "t": 72.42
   },
   {
    "type": "sung",
    "text": "あたためたら もっと むらさき",
-   "t": null
+   "t": 75.86
   },
   {
    "type": "sung",
    "text": "なぜか ちょっと 光ってる",
-   "t": null
+   "t": 79.32
   },
   {
    "type": "sung",
    "text": "でも食べる もちもちだから",
-   "t": null
+   "t": 82.46
   },
   {
    "type": "sung",
    "text": "……午後こそ ほんとに 休もう",
-   "t": null
+   "t": 86.02
   },
   {
    "type": "section",
@@ -131,22 +131,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 89.76
   },
   {
    "type": "sung",
    "text": "ごろごろ ごろごろ（だらだら！）",
-   "t": null
+   "t": 93.56
   },
   {
    "type": "sung",
    "text": "なにもしないで すごす日に",
-   "t": null
+   "t": 96.7
   },
   {
    "type": "sung",
    "text": "なぜか いそがしい もちもち",
-   "t": null
+   "t": 99.68
   },
   {
    "type": "section",
@@ -155,42 +155,42 @@
   {
    "type": "sung",
    "text": "ごろごろしてたら 目に入る",
-   "t": null
+   "t": 106.78
   },
   {
    "type": "sung",
    "text": "倉庫に ならんだ 右の ながぐつ",
-   "t": null
+   "t": 110.24
   },
   {
    "type": "sung",
    "text": "……そうだ 棚を 作るんだった",
-   "t": null
+   "t": 113.54
   },
   {
    "type": "sung",
    "text": "ボスのときに 言ってたやつ",
-   "t": null
+   "t": 117.36
   },
   {
    "type": "sung",
    "text": "ちょっとだけ ほんの ちょっとだけ",
-   "t": null
+   "t": 120.72
   },
   {
    "type": "sung",
    "text": "木を切って くぎを打って",
-   "t": null
+   "t": 124.1
   },
   {
    "type": "sung",
    "text": "できた棚は 天井まで",
-   "t": null
+   "t": 126.86
   },
   {
    "type": "sung",
    "text": "ドアがまた あかない さんかいめ",
-   "t": null
+   "t": 130.18
   },
   {
    "type": "section",
@@ -199,22 +199,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 136.06
   },
   {
    "type": "sung",
    "text": "ごろごろ ごろごろ（だらだら！）",
-   "t": null
+   "t": 139.8
   },
   {
    "type": "sung",
    "text": "なにもしないで すごす日に",
-   "t": null
+   "t": 143.1
   },
   {
    "type": "sung",
    "text": "なぜか いそがしい もちもち",
-   "t": null
+   "t": 145.94
   },
   {
    "type": "section",
@@ -223,12 +223,12 @@
   {
    "type": "spoken",
    "text": "「あそびに行かない？」って 誘われた",
-   "t": null
+   "t": 151.98
   },
   {
    "type": "spoken",
    "text": "ごめん いま 休むので いそがしい",
-   "t": null
+   "t": 157.44
   },
   {
    "type": "section",
@@ -237,42 +237,42 @@
   {
    "type": "sung",
    "text": "夕方 窓から 広場を見る",
-   "t": null
+   "t": 163.4
   },
   {
    "type": "sung",
    "text": "みんなが イスで 休んでる",
-   "t": null
+   "t": 166.84
   },
   {
    "type": "sung",
    "text": "わたしの作った テーブルで",
-   "t": null
+   "t": 170.56
   },
   {
    "type": "sung",
    "text": "わらって お茶を のんでいる",
-   "t": null
+   "t": 174.1
   },
   {
    "type": "sung",
    "text": "なんだか うれしく なってきて",
-   "t": null
+   "t": 176.92
   },
   {
    "type": "sung",
    "text": "新しいイスを 作りたい",
-   "t": null
+   "t": 180.18
   },
   {
    "type": "sung",
    "text": "……だめだめ きょうは 休日だ",
-   "t": null
+   "t": 183.94
   },
   {
    "type": "sung",
    "text": "でも 手が勝手に 動いてる",
-   "t": null
+   "t": 187.04
   },
   {
    "type": "section",
@@ -281,42 +281,42 @@
   {
    "type": "sung",
    "text": "夜になって ふりかえる",
-   "t": null
+   "t": 192.52
   },
   {
    "type": "sung",
    "text": "楽譜を書いて 棚を作って",
-   "t": null
+   "t": 195.46
   },
   {
    "type": "sung",
    "text": "けっきょく いつもと 同じだね",
-   "t": null
+   "t": 199.48
   },
   {
    "type": "sung",
    "text": "休日って なんだっけ",
-   "t": null
+   "t": 203.2
   },
   {
    "type": "sung",
    "text": "でも たのしかったから いいの",
-   "t": null
+   "t": 205.84
   },
   {
    "type": "sung",
    "text": "好きなことして すごす日が",
-   "t": null
+   "t": 209.34
   },
   {
    "type": "sung",
    "text": "わたしの ほんとの 休日だ",
-   "t": null
+   "t": 213.08
   },
   {
    "type": "sung",
    "text": "……あしたも 休日に しようかな",
-   "t": null
+   "t": 216.46
   },
   {
    "type": "section",
@@ -325,22 +325,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 223.32
   },
   {
    "type": "sung",
    "text": "ごろごろ ごろごろ（だらだら！）",
-   "t": null
+   "t": 227.1
   },
   {
    "type": "sung",
    "text": "なにもしないで すごす日に",
-   "t": null
+   "t": 230.5
   },
   {
    "type": "sung",
    "text": "なぜか いそがしい もちもち",
-   "t": null
+   "t": 233.24
   },
   {
    "type": "section",
@@ -349,32 +349,32 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 237.06
   },
   {
    "type": "sung",
    "text": "ごろごろ ごろごろ（だらだら！）",
-   "t": null
+   "t": 240.44
   },
   {
    "type": "sung",
    "text": "好きなことして すごす日が",
-   "t": null
+   "t": 244.28
   },
   {
    "type": "sung",
    "text": "いちばんの 休日 もちもち",
-   "t": null
+   "t": 247.2
   },
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 254.5
   },
   {
    "type": "sung",
    "text": "これが わたしの もちもちライフ",
-   "t": null
+   "t": 258.56
   },
   {
    "type": "section",
@@ -383,12 +383,12 @@
   {
    "type": "spoken",
    "text": "……もちもちでした",
-   "t": null
+   "t": 267.74
   },
   {
    "type": "spoken",
    "text": "……あした なに作ろ",
-   "t": null
+   "t": 273.44
   }
  ]
 }

@@ -9,12 +9,12 @@
   {
    "type": "spoken",
    "text": "もちもちです",
-   "t": null
+   "t": 2.36
   },
   {
    "type": "spoken",
    "text": "きょうは ちょきんの ひです",
-   "t": null
+   "t": 4.92
   },
   {
    "type": "section",
@@ -23,42 +23,42 @@
   {
    "type": "sung",
    "text": "ドアを あけたら イスが たおれる",
-   "t": null
+   "t": 14.68
   },
   {
    "type": "sung",
    "text": "まどの まえには ながぐつの たな",
-   "t": null
+   "t": 17.98
   },
   {
    "type": "sung",
    "text": "ベッドの うえにも つくえが ふたつ",
-   "t": null
+   "t": 21.78
   },
   {
    "type": "sung",
    "text": "わたしの ばしょは どこでしょう",
-   "t": null
+   "t": 25.16
   },
   {
    "type": "sung",
    "text": "ふどうさんやで みあげた チラシ",
-   "t": null
+   "t": 29.06
   },
   {
    "type": "sung",
    "text": "ひろい おへやの ちいさな え",
-   "t": null
+   "t": 32.64
   },
   {
    "type": "sung",
    "text": "ねだんを みたら めを こすった",
-   "t": null
+   "t": 36.48
   },
   {
    "type": "sung",
    "text": "いっせんごひゃくまん ゴールド",
-   "t": null
+   "t": 39.5
   },
   {
    "type": "section",
@@ -67,22 +67,22 @@
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 44.64
   },
   {
    "type": "sung",
    "text": "ひろい おへやで くるりと まわりたい",
-   "t": null
+   "t": 48.08
   },
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 52.18
   },
   {
    "type": "sung",
    "text": "ゆめの なかなら もう すんでるの",
-   "t": null
+   "t": 54.52
   },
   {
    "type": "section",
@@ -91,42 +91,42 @@
   {
    "type": "sung",
    "text": "ちょきんばこに コインを いれる",
-   "t": null
+   "t": 62.92
   },
   {
    "type": "sung",
    "text": "ちゃりん ちゃりんと いい おとが する",
-   "t": null
+   "t": 66.26
   },
   {
    "type": "sung",
    "text": "つった さかなを うって ためて",
-   "t": null
+   "t": 70.18
   },
   {
    "type": "sung",
    "text": "アルバイトも がんばった",
-   "t": null
+   "t": 73.82
   },
   {
    "type": "sung",
    "text": "でも ざいりょうが やすかったから",
-   "t": null
+   "t": 77.0
   },
   {
    "type": "sung",
    "text": "かぐを つくって また つかった",
-   "t": null
+   "t": 80.66
   },
   {
    "type": "sung",
    "text": "ちょきんばこを ふってみたら",
-   "t": null
+   "t": 84.82
   },
   {
    "type": "sung",
    "text": "……ちゃりんと いちまい だけでした",
-   "t": null
+   "t": 88.14
   },
   {
    "type": "section",
@@ -135,22 +135,22 @@
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 93.28
   },
   {
    "type": "sung",
    "text": "ひろい おへやで くるりと まわりたい",
-   "t": null
+   "t": 96.96
   },
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 100.4
   },
   {
    "type": "sung",
    "text": "ゆめの なかなら もう すんでるの",
-   "t": null
+   "t": 103.1
   },
   {
    "type": "section",
@@ -159,42 +159,42 @@
   {
    "type": "sung",
    "text": "ひろい おへやを そうぞうする",
-   "t": null
+   "t": 111.14
   },
   {
    "type": "sung",
    "text": "ながぐつの へやに ふくの へや",
-   "t": null
+   "t": 115.06
   },
   {
    "type": "sung",
    "text": "ぼうしの へやに こたつの へや",
-   "t": null
+   "t": 118.68
   },
   {
    "type": "sung",
    "text": "がっそうできる ひろまも ほしい",
-   "t": null
+   "t": 122.28
   },
   {
    "type": "sung",
    "text": "みんなが あそびに きてくれて",
-   "t": null
+   "t": 125.9
   },
   {
    "type": "sung",
    "text": "ボスも すわれる おおきな イス",
-   "t": null
+   "t": 129.78
   },
   {
    "type": "sung",
    "text": "ドアが ちゃんと ひらく おうち",
-   "t": null
+   "t": 133.38
   },
   {
    "type": "sung",
    "text": "……それが いちばんの ゆめ",
-   "t": null
+   "t": 138.18
   },
   {
    "type": "section",
@@ -203,22 +203,22 @@
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 141.38
   },
   {
    "type": "sung",
    "text": "ひろい おへやで くるりと まわりたい",
-   "t": null
+   "t": 145.42
   },
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 149.3
   },
   {
    "type": "sung",
    "text": "ゆめの なかなら もう すんでるの",
-   "t": null
+   "t": 151.68
   },
   {
    "type": "section",
@@ -227,17 +227,17 @@
   {
    "type": "spoken",
    "text": "「あと いくら？」",
-   "t": null
+   "t": 159.04
   },
   {
    "type": "spoken",
    "text": "……けいさんしたら",
-   "t": null
+   "t": 160.88
   },
   {
    "type": "spoken",
    "text": "……ねむくなった",
-   "t": null
+   "t": 162.24
   },
   {
    "type": "section",
@@ -246,42 +246,42 @@
   {
    "type": "sung",
    "text": "よるの まどから ほしを みる",
-   "t": null
+   "t": 165.5
   },
   {
    "type": "sung",
    "text": "ながれぼしに おねがい した",
-   "t": null
+   "t": 169.06
   },
   {
    "type": "sung",
    "text": "「いっせんごひゃくまん おちてきて」",
-   "t": null
+   "t": 172.92
   },
   {
    "type": "sung",
    "text": "……ながれぼしは なにも いわない",
-   "t": null
+   "t": 176.38
   },
   {
    "type": "sung",
    "text": "それでも あしたも ちょきんする",
-   "t": null
+   "t": 179.6
   },
   {
    "type": "sung",
    "text": "いちまい いちまい ゆっくりと",
-   "t": null
+   "t": 183.42
   },
   {
    "type": "sung",
    "text": "いつか かならず ひっこして",
-   "t": null
+   "t": 187.06
   },
   {
    "type": "sung",
    "text": "ひろい おへやで ワルツを おどろう",
-   "t": null
+   "t": 190.74
   },
   {
    "type": "section",
@@ -290,22 +290,22 @@
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 197.16
   },
   {
    "type": "sung",
    "text": "ひろい おへやで くるりと まわりたい",
-   "t": null
+   "t": 201.32
   },
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 204.94
   },
   {
    "type": "sung",
    "text": "ゆめの なかなら もう すんでるの",
-   "t": null
+   "t": 207.38
   },
   {
    "type": "section",
@@ -314,22 +314,22 @@
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 213.4
   },
   {
    "type": "sung",
    "text": "ひろい おへやで くるりと まわりたい",
-   "t": null
+   "t": 215.66
   },
   {
    "type": "sung",
    "text": "まちどおしい（まだかな！）",
-   "t": null
+   "t": 223.28
   },
   {
    "type": "sung",
    "text": "あしたも ちょきんの もちもちライフ",
-   "t": null
+   "t": 227.78
   },
   {
    "type": "section",
@@ -338,12 +338,12 @@
   {
    "type": "spoken",
    "text": "……もちもちでした",
-   "t": null
+   "t": 229.02
   },
   {
    "type": "spoken",
    "text": "……ちゃりん",
-   "t": null
+   "t": 233.96
   }
  ]
 }

@@ -9,12 +9,12 @@
   {
    "type": "spoken",
    "text": "もちもちです",
-   "t": null
+   "t": 4.68
   },
   {
    "type": "spoken",
    "text": "もうすぐ クリスマスです",
-   "t": null
+   "t": 7.52
   },
   {
    "type": "section",
@@ -23,42 +23,42 @@
   {
    "type": "sung",
    "text": "カレンダー見たら 12月",
-   "t": null
+   "t": 21.58
   },
   {
    "type": "sung",
    "text": "今年は 何を 作ろうかな",
-   "t": null
+   "t": 23.42
   },
   {
    "type": "sung",
    "text": "みんなに プレゼント 家具にしよう",
-   "t": null
+   "t": 26.1
   },
   {
    "type": "sung",
    "text": "イスに テーブル ベッドに本棚",
-   "t": null
+   "t": 28.62
   },
   {
    "type": "sung",
    "text": "包んでみたら 箱が大きい",
-   "t": null
+   "t": 31.64
   },
   {
    "type": "sung",
    "text": "箱が おうちより 大きくなった",
-   "t": null
+   "t": 33.74
   },
   {
    "type": "sung",
    "text": "どうやって 届けるか……",
-   "t": null
+   "t": 36.48
   },
   {
    "type": "sung",
    "text": "それは あしたの わたしが 考える",
-   "t": null
+   "t": 39.02
   },
   {
    "type": "section",
@@ -67,22 +67,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 42.18
   },
   {
    "type": "sung",
    "text": "きらきら きらきら（メリクリ！）",
-   "t": null
+   "t": 44.8
   },
   {
    "type": "sung",
    "text": "サンタを待ってる こたつの中",
-   "t": null
+   "t": 46.92
   },
   {
    "type": "sung",
    "text": "もちもちの クリスマス",
-   "t": null
+   "t": 49.64
   },
   {
    "type": "section",
@@ -91,22 +91,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 52.5
   },
   {
    "type": "sung",
    "text": "きらきら きらきら（メリクリ！）",
-   "t": null
+   "t": 55.42
   },
   {
    "type": "sung",
    "text": "サンタを待ってる こたつの中",
-   "t": null
+   "t": 57.7
   },
   {
    "type": "sung",
    "text": "もちもちの クリスマス",
-   "t": null
+   "t": 60.26
   },
   {
    "type": "section",
@@ -115,42 +115,42 @@
   {
    "type": "sung",
    "text": "ケーキを焼くよ はじめての",
-   "t": null
+   "t": 62.7
   },
   {
    "type": "sung",
    "text": "集めた材料 ぜんぶ入れる",
-   "t": null
+   "t": 65.02
   },
   {
    "type": "sung",
    "text": "オーブン開けたら やっぱりね",
-   "t": null
+   "t": 67.88
   },
   {
    "type": "sung",
    "text": "なぞの むらさき クリスマス",
-   "t": null
+   "t": 70.36
   },
   {
    "type": "sung",
    "text": "いちごを のせても むらさきに",
-   "t": null
+   "t": 73.32
   },
   {
    "type": "sung",
    "text": "ろうそく 立てたら むらさきの火",
-   "t": null
+   "t": 75.34
   },
   {
    "type": "sung",
    "text": "でも食べる もちもちだから",
-   "t": null
+   "t": 77.88
   },
   {
    "type": "sung",
    "text": "……ボスにも ひとつ 送っとこう",
-   "t": null
+   "t": 80.5
   },
   {
    "type": "section",
@@ -159,22 +159,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 83.34
   },
   {
    "type": "sung",
    "text": "きらきら きらきら（メリクリ！）",
-   "t": null
+   "t": 86.34
   },
   {
    "type": "sung",
    "text": "サンタを待ってる こたつの中",
-   "t": null
+   "t": 88.76
   },
   {
    "type": "sung",
    "text": "もちもちの クリスマス",
-   "t": null
+   "t": 91.32
   },
   {
    "type": "section",
@@ -183,42 +183,42 @@
   {
    "type": "sung",
    "text": "ツリーの てっぺん 右の長靴",
-   "t": null
+   "t": 93.76
   },
   {
    "type": "sung",
    "text": "去年と同じ……でも今年はちがう",
-   "t": null
+   "t": 96.28
   },
   {
    "type": "sung",
    "text": "左の長靴 となりに 飾る",
-   "t": null
+   "t": 98.88
   },
   {
    "type": "sung",
    "text": "やっと ふたりで メリークリスマス",
-   "t": null
+   "t": 101.56
   },
   {
    "type": "sung",
    "text": "サンタさんへ 手紙を書いた",
-   "t": null
+   "t": 104.12
   },
   {
    "type": "sung",
    "text": "「ほしいもの：家具を置く へや」",
-   "t": null
+   "t": 106.5
   },
   {
    "type": "sung",
    "text": "長靴ふたつ 窓に置いて",
-   "t": null
+   "t": 109.22
   },
   {
    "type": "sung",
    "text": "お菓子が入ると いいな",
-   "t": null
+   "t": 111.58
   },
   {
    "type": "section",
@@ -227,22 +227,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 114.46
   },
   {
    "type": "sung",
    "text": "きらきら きらきら（メリクリ！）",
-   "t": null
+   "t": 117.28
   },
   {
    "type": "sung",
    "text": "サンタを待ってる こたつの中",
-   "t": null
+   "t": 119.4
   },
   {
    "type": "sung",
    "text": "もちもちの クリスマス",
-   "t": null
+   "t": 122.12
   },
   {
    "type": "section",
@@ -251,12 +251,12 @@
   {
    "type": "spoken",
    "text": "「サンタさん 来るまで 起きてる！」",
-   "t": null
+   "t": 125.56
   },
   {
    "type": "spoken",
    "text": "……すや",
-   "t": null
+   "t": 129.42
   },
   {
    "type": "section",
@@ -265,42 +265,42 @@
   {
    "type": "sung",
    "text": "朝起きたら 長靴の中",
-   "t": null
+   "t": 130.26
   },
   {
    "type": "sung",
    "text": "お菓子が ぎっしり つまってる",
-   "t": null
+   "t": 132.44
   },
   {
    "type": "sung",
    "text": "それと 小さな 手紙が ひとつ",
-   "t": null
+   "t": 135.38
   },
   {
    "type": "sung",
    "text": "「みんなで 合奏 しませんか」",
-   "t": null
+   "t": 137.66
   },
   {
    "type": "sung",
    "text": "差出人は 書いてない",
-   "t": null
+   "t": 140.5
   },
   {
    "type": "sung",
    "text": "でも 音符の 絵が かいてある",
-   "t": null
+   "t": 142.8
   },
   {
    "type": "sung",
    "text": "サンタさんかな フレンドかな",
-   "t": null
+   "t": 145.42
   },
   {
    "type": "sung",
    "text": "……楽譜帳を 開いてみよう",
-   "t": null
+   "t": 147.94
   },
   {
    "type": "section",
@@ -309,42 +309,42 @@
   {
    "type": "sung",
    "text": "プレゼントの 大きな箱は",
-   "t": null
+   "t": 153.18
   },
   {
    "type": "sung",
    "text": "みんなの家に 入らなかった",
-   "t": null
+   "t": 155.74
   },
   {
    "type": "sung",
    "text": "だから 広場に 並べたよ",
-   "t": null
+   "t": 158.0
   },
   {
    "type": "sung",
    "text": "みんなが座って 休んでる",
-   "t": null
+   "t": 160.62
   },
   {
    "type": "sung",
    "text": "イスもテーブルも 大人気",
-   "t": null
+   "t": 163.7
   },
   {
    "type": "sung",
    "text": "かわいいは 世界を すくう",
-   "t": null
+   "t": 165.76
   },
   {
    "type": "sung",
    "text": "来年は もっと 作ろうね",
-   "t": null
+   "t": 168.38
   },
   {
    "type": "sung",
    "text": "……へや 足りるかな",
-   "t": null
+   "t": 171.54
   },
   {
    "type": "section",
@@ -353,22 +353,22 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 173.76
   },
   {
    "type": "sung",
    "text": "きらきら きらきら（メリクリ！）",
-   "t": null
+   "t": 176.66
   },
   {
    "type": "sung",
    "text": "サンタを待ってる こたつの中",
-   "t": null
+   "t": 178.9
   },
   {
    "type": "sung",
    "text": "もちもちの クリスマス",
-   "t": null
+   "t": 181.5
   },
   {
    "type": "section",
@@ -377,32 +377,32 @@
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 184.4
   },
   {
    "type": "sung",
    "text": "きらきら きらきら（メリクリ！）",
-   "t": null
+   "t": 186.96
   },
   {
    "type": "sung",
    "text": "長靴いっぱい しあわせ つめて",
-   "t": null
+   "t": 188.92
   },
   {
    "type": "sung",
    "text": "もちもちの クリスマス",
-   "t": null
+   "t": 192.04
   },
   {
    "type": "sung",
    "text": "もちもち もちもち（かわいい！）",
-   "t": null
+   "t": 194.42
   },
   {
    "type": "sung",
    "text": "ことしも ありがとう もちもちライフ",
-   "t": null
+   "t": 197.24
   },
   {
    "type": "section",
@@ -411,12 +411,7 @@
   {
    "type": "spoken",
    "text": "……もちもちでした",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "……メリー すや",
-   "t": null
+   "t": 205.1
   }
  ]
 }

@@ -9,12 +9,12 @@
   {
    "type": "spoken",
    "text": "もちもちです",
-   "t": null
+   "t": 2.26
   },
   {
    "type": "spoken",
    "text": "もちもちの ミュージックサイト できました",
-   "t": null
+   "t": 4.48
   },
   {
    "type": "section",
@@ -23,42 +23,42 @@
   {
    "type": "sung",
    "text": "つくった きょくを ならべたら",
-   "t": null
+   "t": 16.18
   },
   {
    "type": "sung",
    "text": "じゅうごきょく ずらりと いいかんじ",
-   "t": null
+   "t": 19.38
   },
   {
    "type": "sung",
    "text": "ほしの マークで おきにいり",
-   "t": null
+   "t": 22.64
   },
   {
    "type": "sung",
    "text": "スマホでも ちゃんと みられるよ",
-   "t": null
+   "t": 25.42
   },
   {
    "type": "sung",
    "text": "……あれ？ もじが はみだしてる",
-   "t": null
+   "t": 29.08
   },
   {
    "type": "sung",
    "text": "なおしたら こんどは ボタンが きえた",
-   "t": null
+   "t": 32.22
   },
   {
    "type": "sung",
    "text": "ボタンを だしたら えが きえた",
-   "t": null
+   "t": 36.24
   },
   {
    "type": "sung",
    "text": "……きづけば よなかの にじでした",
-   "t": null
+   "t": 38.94
   },
   {
    "type": "section",
@@ -67,22 +67,22 @@
   {
    "type": "sung",
    "text": "アビス ヘル スリー（ファイトー！）",
-   "t": null
+   "t": 42.22
   },
   {
    "type": "sung",
    "text": "みんなは きょうから ぼうけんへ",
-   "t": null
+   "t": 45.86
   },
   {
    "type": "sung",
    "text": "アビス ヘル スリー（がんばれ！）",
-   "t": null
+   "t": 49.3
   },
   {
    "type": "sung",
    "text": "わたしの アビスは ここに ある",
-   "t": null
+   "t": 52.6
   },
   {
    "type": "section",
@@ -91,42 +91,42 @@
   {
    "type": "sung",
    "text": "フレンドから メッセージ",
-   "t": null
+   "t": 63.18
   },
   {
    "type": "sung",
    "text": "「きょうから ヘル スリー いくでしょ？」",
-   "t": null
+   "t": 66.04
   },
   {
    "type": "sung",
    "text": "わたしの つえは プラスよん",
-   "t": null
+   "t": 69.52
   },
   {
    "type": "sung",
    "text": "……それに サイトが まだ ずれてる",
-   "t": null
+   "t": 72.3
   },
   {
    "type": "sung",
    "text": "「ごめん きょうは いけないの」",
-   "t": null
+   "t": 76.1
   },
   {
    "type": "sung",
    "text": "こたつで パジャマで キーボード",
-   "t": null
+   "t": 79.4
   },
   {
    "type": "sung",
    "text": "むらさきスープが さめていく",
-   "t": null
+   "t": 82.88
   },
   {
    "type": "sung",
    "text": "……ほんとは ちょっと いきたかった",
-   "t": null
+   "t": 85.88
   },
   {
    "type": "section",
@@ -135,22 +135,22 @@
   {
    "type": "sung",
    "text": "アビス ヘル スリー（ファイトー！）",
-   "t": null
+   "t": 89.04
   },
   {
    "type": "sung",
    "text": "みんなは きょうから ぼうけんへ",
-   "t": null
+   "t": 92.86
   },
   {
    "type": "sung",
    "text": "アビス ヘル スリー（がんばれ！）",
-   "t": null
+   "t": 96.24
   },
   {
    "type": "sung",
    "text": "わたしの アビスは ここに ある",
-   "t": null
+   "t": 99.4
   },
   {
    "type": "section",
@@ -159,42 +159,42 @@
   {
    "type": "sung",
    "text": "みんなの しゃしん とどいたよ",
-   "t": null
+   "t": 106.14
   },
   {
    "type": "sung",
    "text": "くらい アビスで ブイサイン",
-   "t": null
+   "t": 108.98
   },
   {
    "type": "sung",
    "text": "「ボスの おにいさん いたよ」って",
-   "t": null
+   "t": 112.28
   },
   {
    "type": "sung",
    "text": "……え？ ボス おにいさん いたの？",
-   "t": null
+   "t": 115.22
   },
   {
    "type": "sung",
    "text": "そのころ わたしの がめんでは",
-   "t": null
+   "t": 118.54
   },
   {
    "type": "sung",
    "text": "バグが いっぴき にげまわる",
-   "t": null
+   "t": 122.08
   },
   {
    "type": "sung",
    "text": "つかまえたら にひき ふえた",
-   "t": null
+   "t": 125.56
   },
   {
    "type": "sung",
    "text": "……こっちも なかなか ヘルモード",
-   "t": null
+   "t": 129.04
   },
   {
    "type": "section",
@@ -203,22 +203,22 @@
   {
    "type": "sung",
    "text": "アビス ヘル スリー（ファイトー！）",
-   "t": null
+   "t": 132.52
   },
   {
    "type": "sung",
    "text": "みんなは きょうから ぼうけんへ",
-   "t": null
+   "t": 135.82
   },
   {
    "type": "sung",
    "text": "アビス ヘル スリー（がんばれ！）",
-   "t": null
+   "t": 139.14
   },
   {
    "type": "sung",
    "text": "わたしの アビスは ここに ある",
-   "t": null
+   "t": 142.26
   },
   {
    "type": "section",
@@ -227,17 +227,17 @@
   {
    "type": "spoken",
    "text": "ボスから ひとこと きた",
-   "t": null
+   "t": 147.94
   },
   {
    "type": "spoken",
    "text": "「……ドン」",
-   "t": null
+   "t": 151.58
   },
   {
    "type": "spoken",
    "text": "……おにいちゃんに よろしくって ことかな",
-   "t": null
+   "t": 153.38
   },
   {
    "type": "section",
@@ -246,42 +246,42 @@
   {
    "type": "sung",
    "text": "よあけの ひかりが まどから さす",
-   "t": null
+   "t": 159.24
   },
   {
    "type": "sung",
    "text": "さいごの ずれを なおしたよ",
-   "t": null
+   "t": 162.68
   },
   {
    "type": "sung",
    "text": "ダークモードで みても かわいい",
-   "t": null
+   "t": 165.32
   },
   {
    "type": "sung",
    "text": "スマホで みても かわいい",
-   "t": null
+   "t": 168.7
   },
   {
    "type": "sung",
    "text": "はじめの いっきょく ながしてみる",
-   "t": null
+   "t": 172.18
   },
   {
    "type": "sung",
    "text": "……ちゃんと なった ぽろろんと",
-   "t": null
+   "t": 175.34
   },
   {
    "type": "sung",
    "text": "だれにも ほめられ ないけれど",
-   "t": null
+   "t": 178.62
   },
   {
    "type": "sung",
    "text": "じぶんで ぱちぱち はくしゅした",
-   "t": null
+   "t": 181.74
   },
   {
    "type": "section",
@@ -290,42 +290,42 @@
   {
    "type": "sung",
    "text": "みんなが ヘトヘト かえってきた",
-   "t": null
+   "t": 188.28
   },
   {
    "type": "sung",
    "text": "「サイト みたよ」って こえが する",
-   "t": null
+   "t": 191.58
   },
   {
    "type": "sung",
    "text": "アビスの かえりに きいてくれた",
-   "t": null
+   "t": 194.94
   },
   {
    "type": "sung",
    "text": "ほしの マークが ひとつ ふえた",
-   "t": null
+   "t": 198.3
   },
   {
    "type": "sung",
    "text": "つぎの アップデートの ときは",
-   "t": null
+   "t": 201.78
   },
   {
    "type": "sung",
    "text": "いっしょに いこうね アビスへ",
-   "t": null
+   "t": 205.16
   },
   {
    "type": "sung",
    "text": "……でも そのまえに",
-   "t": null
+   "t": 207.9
   },
   {
    "type": "sung",
    "text": "サイトの こうしん しなくちゃ",
-   "t": null
+   "t": 211.66
   },
   {
    "type": "section",
@@ -334,22 +334,22 @@
   {
    "type": "sung",
    "text": "アビス ヘル スリー（ファイトー！）",
-   "t": null
+   "t": 214.96
   },
   {
    "type": "sung",
    "text": "みんなは きょうから ぼうけんへ",
-   "t": null
+   "t": 218.26
   },
   {
    "type": "sung",
    "text": "アビス ヘル スリー（がんばれ！）",
-   "t": null
+   "t": 221.68
   },
   {
    "type": "sung",
    "text": "わたしの アビスは ここに ある",
-   "t": null
+   "t": 224.7
   },
   {
    "type": "section",
@@ -358,22 +358,22 @@
   {
    "type": "sung",
    "text": "アビス ヘル スリー（ファイトー！）",
-   "t": null
+   "t": 228.12
   },
   {
    "type": "sung",
    "text": "みんなは アビスで わたしは サイト",
-   "t": null
+   "t": 231.2
   },
   {
    "type": "sung",
    "text": "アビス ヘル スリー（おつかれ！）",
-   "t": null
+   "t": 234.64
   },
   {
    "type": "sung",
    "text": "これが わたしの もちもちライフ",
-   "t": null
+   "t": 238.3
   },
   {
    "type": "section",
@@ -382,12 +382,7 @@
   {
    "type": "spoken",
    "text": "……もちもちでした",
-   "t": null
-  },
-  {
-   "type": "spoken",
-   "text": "……ねおち",
-   "t": null
+   "t": 243.32
   }
  ]
 }

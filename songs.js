@@ -30,7 +30,8 @@ window.PLAYLISTS = [
       { title: "〜あと いっかいだけ〜",   sub: "Just One More Time",          file: "music/15.mp3", cover: "images/covers/15.jpg", suno: "471d62d1-a02a-485a-90c2-eaed5b014de8" },
       { title: "〜わたしの アビス〜",     sub: "My Abyss",                    file: "music/16.mp3", cover: "images/covers/16.jpg", suno: "354efdbb-9c2b-4242-b550-af8e2647901b" },
       { title: "〜ないしょの プレゼント〜", sub: "A Secret Present",            file: "music/17.mp3", cover: "images/covers/17.jpg", suno: "b98958b1-a01d-4e74-8ba6-3c323eb8c2bc" },
-      { title: "〜ゆめと かがみの かけら〜", sub: "Fragments of Dreams and Mirrors", file: "music/18.mp3", cover: "images/covers/18.jpg", suno: "19a4d03c-7644-4b76-a7f9-e1eb939f6ce6" }
+      { title: "〜ゆめと かがみの かけら〜", sub: "Fragments of Dreams and Mirrors", file: "music/18.mp3", cover: "images/covers/18.jpg", suno: "19a4d03c-7644-4b76-a7f9-e1eb939f6ce6" },
+      { title: "〜ふたりで メリーソング〜", sub: "A Merry Song for Two",          file: "music/19.mp3", cover: "images/covers/19.jpg", suno: "1385b071-1e66-4d6b-b782-681b020d7d01" }
     ]
   }
 ];

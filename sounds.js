@@ -1,7 +1,9 @@
-// サウンド集（楽器だけの曲）。MP3 は置かず、SUNO の曲ページへリンクするだけ
+// サウンド集（楽器だけの曲）。SUNO の曲ページへのリンクと、MP3 がある曲はこのページで再生（2026-12-06：MML を作る時に DL した MP3 を置く）
 //   title : 曲名   genre : ジャンル（カードに出る）   time : 長さ
 //   cat   : 絞り込みの分類（celtic / wa / epic / nordic / etc）
 //   suno  : SUNO の曲ID（https://suno.com/song/<ID>）   cover : images/sounds/ の絵（IDの先頭8文字）
+//   mp3   : このページで再生する MP3（music/sounds/ の中。SUNO のIDの先頭8文字.mp3）。無い曲は「SUNO で聴く」だけ
+//   suno が無い曲は「SUNO で聴く」を出さない（絵は cover、無ければアイコン）
 // 曲を足すときは、下に1行足して、絵を images/sounds/ に入れます（絵がなければアイコンが出ます）
 window.SOUND_CATS = [
   { id: "all",    name: "すべて" },
@@ -12,23 +14,25 @@ window.SOUND_CATS = [
   { id: "etc",    name: "いろいろ" }
 ];
 window.SOUNDS = [
-  { title: "Highland Blade Reel",       genre: "ケルトの戦いのリール",   time: "2:57", cat: "celtic", suno: "0bfc2bc7-ad95-434a-b5e2-c3e137e6ae0d" },
+  { title: "風見鶏のダンス",            genre: "ケルトのダンス",         time: "2:46", cat: "celtic", mp3: "music/sounds/kaze.mp3" },
+  { title: "扉の前の誓い",              genre: "ケルト・決戦の前",       time: "2:38", cat: "celtic", mp3: "music/sounds/tobira.mp3" },
+  { title: "Highland Blade Reel",       genre: "ケルトの戦いのリール",   time: "2:57", cat: "celtic", suno: "0bfc2bc7-ad95-434a-b5e2-c3e137e6ae0d", mp3: "music/sounds/0bfc2bc7.mp3" },
   { title: "The Final Charge",          genre: "ケルトの戦いのリール",   time: "1:01", cat: "celtic", suno: "80ea2852-0e1a-4e39-97f3-fc7442a44548" },
-  { title: "Mist over the Old Harbor",  genre: "ケルト・霧の港",         time: "3:19", cat: "celtic", suno: "27341e0f-bce0-4df1-bc06-2b70f25baf85" },
-  { title: "Rainy Window Bossa",        genre: "ボサノバ",               time: "3:18", cat: "etc",    suno: "cc3c1005-2396-4328-9071-469424417473" },
+  { title: "Mist over the Old Harbor",  genre: "ケルト・霧の港",         time: "3:19", cat: "celtic", suno: "27341e0f-bce0-4df1-bc06-2b70f25baf85", mp3: "music/sounds/27341e0f.mp3" },
+  { title: "Rainy Window Bossa",        genre: "ボサノバ",               time: "3:18", cat: "etc",    suno: "cc3c1005-2396-4328-9071-469424417473", mp3: "music/sounds/cc3c1005.mp3" },
   { title: "Desert Moon Caravan",       genre: "砂漠のキャラバン",       time: "2:57", cat: "etc",    suno: "b34b2524-0d2e-4f2e-87b0-caf4f9fb0748" },
   { title: "Sakura Blade Awakening",    genre: "和ロック",               time: "3:14", cat: "wa",     suno: "883f5f58-5508-4147-810a-bad2fdda6990" },
-  { title: "Sakura Blade Duel",         genre: "和ロック",               time: "3:13", cat: "wa",     suno: "07f87e77-3936-4289-9245-ba0b4a8c7be1" },
-  { title: "Before the Boss",           genre: "決戦の前",               time: "3:43", cat: "epic",   suno: "9de7ab30-6707-4117-87e0-a9183a8ac8fe" },
+  { title: "Sakura Blade Duel",         genre: "和ロック",               time: "3:13", cat: "wa",     suno: "07f87e77-3936-4289-9245-ba0b4a8c7be1", mp3: "music/sounds/07f87e77.mp3" },
+  { title: "Before the Boss",           genre: "決戦の前",               time: "3:43", cat: "epic",   suno: "9de7ab30-6707-4117-87e0-a9183a8ac8fe", mp3: "music/sounds/9de7ab30.mp3" },
   { title: "月夜の祭り路",              genre: "和風・お祭り",           time: "3:03", cat: "wa",     suno: "8233b322-52b5-4d37-94c0-803051816008" },
   { title: "夜明けの丘越え",            genre: "ケルト",                 time: "2:52", cat: "celtic", suno: "ba626bd0-5f9a-4136-8be3-56077fe95296" },
   { title: "眠らない夜",                genre: "ガレージロック",         time: "2:05", cat: "etc",    suno: "4f4ad6ef-c431-4ec5-82d2-f38e4a184b7f" },
   { title: "風の丘のリール",            genre: "ケルトのリール",         time: "0:46", cat: "celtic", suno: "e05cc826-fef0-4258-825d-8e186948f0c9" },
-  { title: "夜会のワルツ",              genre: "室内楽のワルツ",         time: "2:21", cat: "epic",   suno: "2cdf30ef-cf88-4678-a7e2-8e185e229ca4" },
+  { title: "夜会のワルツ",              genre: "室内楽のワルツ",         time: "2:21", cat: "epic",   suno: "2cdf30ef-cf88-4678-a7e2-8e185e229ca4", mp3: "music/sounds/2cdf30ef.mp3" },
   { title: "決戦の刻",                  genre: "オーケストラ",           time: "1:17", cat: "epic",   suno: "30e27ea6-e318-4169-a750-899948c6cc26" },
   { title: "光の行進",                  genre: "オーケストラ",           time: "1:49", cat: "epic",   suno: "ddbf1cf3-6280-4627-a397-13cacde79fb8" },
   { title: "風の道",                    genre: "フォークロック",         time: "3:07", cat: "etc",    suno: "e70b9079-ffe3-4197-9a70-8b43e2393814" },
-  { title: "白樺の谷の集い",            genre: "ケルト",                 time: "2:18", cat: "celtic", suno: "448dd43e-1348-47ab-9365-4aeaa912564b" },
+  { title: "白樺の谷の集い",            genre: "ケルト",                 time: "2:18", cat: "celtic", suno: "448dd43e-1348-47ab-9365-4aeaa912564b", mp3: "music/sounds/448dd43e.mp3" },
   { title: "竹林の静寂(MB)",            genre: "和風・しずか",           time: "3:22", cat: "wa",     suno: "193e6a08-7253-4f90-9488-2ef742d3b2ef" },
   { title: "桜吹雪の宴(MB)",            genre: "和風・お祭り",           time: "1:21", cat: "wa",     suno: "ca3e4588-109b-4477-bc43-d0d771a91ba6" },
   { title: "月下の舞(MB)",              genre: "和風・都節",             time: "2:16", cat: "wa",     suno: "bf8b3149-78e8-40c5-bbd5-dad2ce73c47c" },

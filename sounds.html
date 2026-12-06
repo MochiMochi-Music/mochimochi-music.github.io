@@ -267,6 +267,22 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
   font:500 13px "Shippori Mincho",serif;padding:5px 14px;border-radius:999px;box-shadow:0 2px 0 #d9bb90}
 .chip[aria-pressed=true]{background:#a9684d;color:#fff6e9;border-color:#874b3b;box-shadow:0 2px 0 #784a39}
 .chip .n{font:600 12px "Cormorant Garamond",serif;margin-left:4px;opacity:.8}
+.btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.play-btn[hidden],.suno-btn[hidden]{display:none}
+.play-btn{appearance:none;cursor:pointer;display:inline-flex;width:max-content;white-space:nowrap;align-items:center;gap:7px;color:#7a4a32;
+  font:600 12.5px "Shippori Mincho",serif;letter-spacing:.04em;padding:5px 14px 5px 7px;border-radius:999px;
+  border:2px solid #c49a62;background:linear-gradient(#fffaf0,#f6e6cd);box-shadow:0 2px 0 #d9bb90;transition:transform .15s,filter .15s}
+.play-btn .ic{width:20px;height:20px;border-radius:50%;background:#a85e49;color:#fff6e9;display:grid;place-items:center;flex:none}
+.play-btn .ic svg{width:10px;height:10px;fill:currentColor}
+.play-btn .i-pause,.is-playing .play-btn .i-play{display:none}
+.is-playing .play-btn .i-pause{display:block}
+.play-btn .i-play{margin-left:2px}
+.play-btn:hover{filter:brightness(1.04);transform:translateY(-1px)}
+.play-btn:focus-visible{outline:2px solid #6e4329;outline-offset:3px}
+.sound-card.is-playing{box-shadow:0 0 0 2px #d7b77e,0 0 17px #c99a5b77,inset 0 0 0 3px #fffaf0,inset 0 0 0 4.5px #e6cba3}
+.sound-card.is-playing .sound-title{color:#98583d}
+.sound-card.is-playing .sound-title:after{content:"  ♫";font-size:.8em;color:#b27a45}
+.sound-card .time .now{color:#a85e49}
 .suno-all{display:block;width:max-content;margin:26px auto 0;font-size:13px;color:#7a5032;text-underline-offset:4px;text-shadow:0 0 6px #fff8ea}
 @media(max-width:620px){
   .sound-grid{grid-template-columns:1fr;gap:12px}
@@ -304,7 +320,7 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
 
   <section class="section-head">
     <h2><span aria-hidden="true">✦</span><span>サウンド集<small>Sound Collection</small></span></h2>
-    <p class="lead"><span>もちもちが SUNO で作った、</span><span>楽器だけの曲を集めました。</span><br><span>「SUNO で聴く」を押すと、</span><span>SUNO の曲のページが開きます。</span><br><span>（SUNO に登録していなくても聴けます）</span></p>
+    <p class="lead"><span>もちもちが SUNO で作った、</span><span>楽器だけの曲を集めました。</span><br><span>「ここで聴く」はこのページで再生、</span><span>「SUNO で聴く」は SUNO の曲のページが開きます。</span><br><span>（SUNO に登録していなくても聴けます）</span></p>
     <div class="chips" id="chips" role="group" aria-label="ジャンルで絞り込む"></div>
   </section>
 
@@ -326,9 +342,14 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
     <div>
       <h3 class="sound-title"></h3>
       <div class="sound-meta"><span class="genre"></span><span class="time"></span></div>
-      <a class="suno-btn" target="_blank" rel="noopener">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0v12l10-6z"/></svg></span>SUNO で聴く<span class="ext" aria-hidden="true">↗</span>
-      </a>
+      <div class="btns">
+        <button class="play-btn" type="button" hidden>
+          <span class="ic" aria-hidden="true"><svg class="i-play" viewBox="0 0 10 12"><path d="M0 0v12l10-6z"/></svg><svg class="i-pause" viewBox="0 0 10 12"><path d="M0 0h3.5v12H0zM6.5 0H10v12H6.5z"/></svg></span><span class="lbl">ここで聴く</span>
+        </button>
+        <a class="suno-btn" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0v12l10-6z"/></svg></span>SUNO で聴く<span class="ext" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
   </article>
 </template>
@@ -344,18 +365,44 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
     const c = tpl.content.firstElementChild.cloneNode(true);
     const img = c.querySelector('img');
     img.addEventListener('error', () => { img.src = 'images/icon.jpg'; }, { once: true });
-    img.src = s.cover || ('images/sounds/' + s.suno.slice(0, 8) + '.jpg');
+    img.src = s.cover || (s.suno ? 'images/sounds/' + s.suno.slice(0, 8) + '.jpg' : 'images/icon.jpg');
     c.querySelector('.sound-title').textContent = s.title;
     c.querySelector('.genre').textContent = s.genre || '';
     c.querySelector('.time').textContent = s.time || '';
     const a = c.querySelector('.suno-btn');
-    a.href = 'https://suno.com/song/' + s.suno;
-    a.setAttribute('aria-label', s.title + ' を SUNO で聴く（新しいタブ）');
-    a.addEventListener('click', () => track('sound_open_suno', { song_title: s.title, playlist: 'サウンド集' }));
+    if (s.suno) {
+      a.href = 'https://suno.com/song/' + s.suno;
+      a.setAttribute('aria-label', s.title + ' を SUNO で聴く（新しいタブ）');
+      a.addEventListener('click', () => track('sound_open_suno', { song_title: s.title, playlist: 'サウンド集' }));
+    } else a.hidden = true;
+    if (s.mp3) {   // MP3 がある曲はこのページで再生（2026-12-06）
+      const b = c.querySelector('.play-btn'); b.hidden = false;
+      b.setAttribute('aria-label', s.title + ' をこのページで聴く');
+      b.addEventListener('click', () => toggle(s, c));
+    }
     c.dataset.cat = s.cat || 'etc';
     grid.appendChild(c);
     return c;
   });
+  const audio = new Audio(); audio.preload = 'none'; let playing = null;
+  const fmt = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+  function setState(card, on) {
+    card.classList.toggle('is-playing', on);
+    card.querySelector('.play-btn .lbl').textContent = on ? '一時停止' : 'ここで聴く';
+  }
+  function toggle(s, card) {
+    if (playing && playing.card === card) { audio.paused ? audio.play().catch(() => {}) : audio.pause(); return; }
+    if (playing) { setState(playing.card, false); playing.card.querySelector('.time').textContent = playing.s.time || ''; }
+    playing = { s, card }; audio.src = s.mp3; audio.currentTime = 0; audio.play().catch(() => {});
+    track('sound_play', { song_title: s.title, playlist: 'サウンド集' });
+  }
+  audio.addEventListener('play', () => playing && setState(playing.card, true));
+  audio.addEventListener('pause', () => playing && setState(playing.card, false));
+  audio.addEventListener('timeupdate', () => {
+    if (!playing || !audio.duration) return;
+    playing.card.querySelector('.time').innerHTML = '<span class="now">' + fmt(audio.currentTime) + '</span> / ' + (playing.s.time || fmt(audio.duration));
+  });
+  audio.addEventListener('ended', () => { if (playing) { setState(playing.card, false); playing.card.querySelector('.time').textContent = playing.s.time || ''; playing = null; } });
   let cur = 'all';
   function show(id) {
     cur = id;

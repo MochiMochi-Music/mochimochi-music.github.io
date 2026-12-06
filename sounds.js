@@ -8,6 +8,7 @@
 // 曲を足すときは、下に1行足して、絵を images/sounds/ に入れます（絵がなければアイコンが出ます）
 window.SOUND_CATS = [
   { id: "all",    name: "すべて" },
+  { id: "xmas",   name: "クリスマス" },
   { id: "celtic", name: "ケルト" },
   { id: "wa",     name: "和風" },
   { id: "epic",   name: "オーケストラ・決戦" },
@@ -15,8 +16,12 @@ window.SOUND_CATS = [
   { id: "etc",    name: "いろいろ" }
 ];
 window.SOUNDS = [
-  { title: "風見鶏のダンス",            genre: "ケルトのダンス",         time: "2:46", cat: "celtic", mp3: "music/sounds/kaze.mp3" },
-  { title: "扉の前の誓い",              genre: "ケルト・決戦の前",       time: "2:38", cat: "celtic", mp3: "music/sounds/tobira.mp3" },
+  { title: "MochiMochi's X'mas Cafe",   genre: "クリスマス・カフェジャズ",   time: "2:53", cat: "xmas", cover: "images/sounds/xcafe.jpg",  mp3: "music/sounds/xcafe.mp3" },
+  { title: "MochiMochi's X'mas Bar",    genre: "クリスマス・ラウンジジャズ", time: "3:32", cat: "xmas", cover: "images/sounds/xbar.jpg",   mp3: "music/sounds/xbar.mp3" },
+  { title: "MochiMochi's X'mas Party",  genre: "クリスマス・ダンスポップ",   time: "2:22", cat: "xmas", cover: "images/sounds/xparty.jpg", mp3: "music/sounds/xparty.mp3" },
+  { title: "MochiMochi's X'mas Night",  genre: "クリスマス・真夜中のワルツ", time: "2:55", cat: "xmas", cover: "images/sounds/xnight.jpg", mp3: "music/sounds/xnight.mp3" },
+  { title: "風見鶏のダンス",            genre: "ケルトのダンス",         time: "2:46", cat: "celtic", cover: "images/sounds/kaze.jpg", mp3: "music/sounds/kaze.mp3" },
+  { title: "扉の前の誓い",              genre: "ケルト・決戦の前",       time: "2:38", cat: "celtic", cover: "images/sounds/tobira.jpg", mp3: "music/sounds/tobira.mp3" },
   { title: "Highland Blade Reel",       genre: "ケルトの戦いのリール",   time: "2:57", cat: "celtic", suno: "0bfc2bc7-ad95-434a-b5e2-c3e137e6ae0d", mp3: "music/sounds/0bfc2bc7.mp3" },
   { title: "The Final Charge",          genre: "ケルトの戦いのリール",   time: "1:01", cat: "celtic", suno: "80ea2852-0e1a-4e39-97f3-fc7442a44548" },
   { title: "Mist over the Old Harbor",  genre: "ケルト・霧の港",         time: "3:19", cat: "celtic", suno: "27341e0f-bce0-4df1-bc06-2b70f25baf85", mp3: "music/sounds/27341e0f.mp3", mml: "mml/mist.html" },

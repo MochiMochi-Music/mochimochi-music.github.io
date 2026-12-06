@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mochimochi-music.github.io/sitemap.xml

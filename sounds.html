@@ -289,6 +289,10 @@ footer{position:relative;text-align:center;color:#a88a68;font:600 13px "Cormoran
 .sound-card.is-playing .sound-title{color:#98583d}
 .sound-card.is-playing .sound-title:after{content:"  ♫";font-size:.8em;color:#b27a45}
 .sound-card .time .now{color:#a85e49}
+.mml-btn[hidden]{display:none}
+.mml-btn{display:inline-flex;align-items:center;white-space:nowrap;text-decoration:none;color:#5e7b38;font:600 12.5px "Shippori Mincho",serif;padding:5px 12px;border-radius:999px;border:2px solid #93ae5c;background:linear-gradient(#fbfff2,#eef4dc);box-shadow:0 2px 0 #b8c98f}
+.mml-btn:hover{filter:brightness(1.04)}
+.mml-btn:focus-visible{outline:2px solid #6e4329;outline-offset:3px}
 .suno-all{display:block;width:max-content;margin:26px auto 0;font-size:13px;color:#7a5032;text-underline-offset:4px;text-shadow:0 0 6px #fff8ea}
 @media(max-width:620px){
   .sound-grid{grid-template-columns:1fr;gap:12px}
@@ -322,6 +326,7 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
   <nav class="site-nav" aria-label="ページ">
     <a class="site-tab" href="./"><span class="ic" aria-hidden="true">♫</span>もちもちライフ</a>
     <a class="site-tab" href="sounds.html" aria-current="page"><span class="ic" aria-hidden="true">✦</span>サウンド集</a>
+    <a class="site-tab" href="mml/"><span class="ic" aria-hidden="true">♪</span>MML楽譜</a>
   </nav>
 
   <section class="section-head">
@@ -336,6 +341,7 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
   <div class="town" aria-hidden="true"></div>
   <footer>✦ &nbsp;A LITTLE MUSIC, A LITTLE MAGIC&nbsp; ✦</footer>
   <p class="credit"><strong>© 2026 もちもち (MochiMochi-Music)</strong><br>
+  X：<a href="https://x.com/oOMochiMochiOo" target="_blank" rel="noopener">@oOMochiMochiOo</a>（新しい曲のお知らせ）<br>
   楽曲は SUNO で制作しました。<br>
   無断での転載・再配布はご遠慮ください。<br>
   アクセス解析に Google アナリティクスを使用しています。<br>
@@ -355,6 +361,7 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
         <a class="suno-btn" target="_blank" rel="noopener">
           <span class="ic" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0v12l10-6z"/></svg></span>SUNO で聴く<span class="ext" aria-hidden="true">↗</span>
         </a>
+        <a class="mml-btn" hidden>♪ MML楽譜</a>
       </div>
     </div>
   </article>
@@ -386,6 +393,7 @@ html{scrollbar-width:thin;scrollbar-color:#b98a5a #f3e3c8}
       b.setAttribute('aria-label', s.title + ' をこのページで聴く');
       b.addEventListener('click', () => toggle(s, c));
     }
+    if (s.mml) { const m = c.querySelector('.mml-btn'); m.hidden = false; m.href = s.mml; m.setAttribute('aria-label', s.title + ' のマビノギモバイル合奏MML'); }
     c.dataset.cat = s.cat || 'etc';
     grid.appendChild(c);
     return c;

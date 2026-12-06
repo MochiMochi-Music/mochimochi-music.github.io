@@ -16,10 +16,10 @@ window.SOUND_CATS = [
   { id: "etc",    name: "いろいろ" }
 ];
 window.SOUNDS = [
-  { title: "MochiMochi's X'mas Cafe",   genre: "クリスマス・カフェジャズ",   time: "2:53", cat: "xmas", cover: "images/sounds/xcafe.jpg",  mp3: "music/sounds/xcafe.mp3" },
-  { title: "MochiMochi's X'mas Bar",    genre: "クリスマス・ラウンジジャズ", time: "3:32", cat: "xmas", cover: "images/sounds/xbar.jpg",   mp3: "music/sounds/xbar.mp3" },
-  { title: "MochiMochi's X'mas Party",  genre: "クリスマス・ダンスポップ",   time: "2:22", cat: "xmas", cover: "images/sounds/xparty.jpg", mp3: "music/sounds/xparty.mp3" },
-  { title: "MochiMochi's X'mas Night",  genre: "クリスマス・真夜中のワルツ", time: "2:55", cat: "xmas", cover: "images/sounds/xnight.jpg", mp3: "music/sounds/xnight.mp3" },
+  { title: "MochiMochi's X'mas Cafe",   genre: "クリスマス・カフェジャズ",   time: "2:53", cat: "xmas", cover: "images/sounds/xcafe.jpg",  mp3: "music/sounds/xcafe.mp3", mml: "mml/xcafe.html" },
+  { title: "MochiMochi's X'mas Bar",    genre: "クリスマス・ラウンジジャズ", time: "3:32", cat: "xmas", cover: "images/sounds/xbar.jpg",   mp3: "music/sounds/xbar.mp3", mml: "mml/xbar.html" },
+  { title: "MochiMochi's X'mas Party",  genre: "クリスマス・ダンスポップ",   time: "2:22", cat: "xmas", cover: "images/sounds/xparty.jpg", mp3: "music/sounds/xparty.mp3", mml: "mml/xparty.html" },
+  { title: "MochiMochi's X'mas Night",  genre: "クリスマス・真夜中のワルツ", time: "2:55", cat: "xmas", cover: "images/sounds/xnight.jpg", mp3: "music/sounds/xnight.mp3", mml: "mml/xnight.html" },
   { title: "風見鶏のダンス",            genre: "ケルトのダンス",         time: "2:46", cat: "celtic", cover: "images/sounds/kaze.jpg", mp3: "music/sounds/kaze.mp3" },
   { title: "扉の前の誓い",              genre: "ケルト・決戦の前",       time: "2:38", cat: "celtic", cover: "images/sounds/tobira.jpg", mp3: "music/sounds/tobira.mp3" },
   { title: "Highland Blade Reel",       genre: "ケルトの戦いのリール",   time: "2:57", cat: "celtic", suno: "0bfc2bc7-ad95-434a-b5e2-c3e137e6ae0d", mp3: "music/sounds/0bfc2bc7.mp3" },

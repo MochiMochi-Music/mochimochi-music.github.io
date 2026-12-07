@@ -28,7 +28,7 @@ window.SOUNDS = [
   { title: "Rainy Window Bossa",        genre: "ボサノバ",               time: "3:18", cat: "etc",    suno: "cc3c1005-2396-4328-9071-469424417473", mp3: "music/sounds/cc3c1005.mp3", mml: "mml/bossa.html" },
   { title: "Desert Moon Caravan",       genre: "砂漠のキャラバン",       time: "2:57", cat: "etc",    suno: "b34b2524-0d2e-4f2e-87b0-caf4f9fb0748" },
   { title: "Sakura Blade Awakening",    genre: "和ロック",               time: "3:14", cat: "wa",     suno: "883f5f58-5508-4147-810a-bad2fdda6990" },
-  { title: "Sakura Blade Duel",         genre: "和ロック",               time: "3:13", cat: "wa",     suno: "07f87e77-3936-4289-9245-ba0b4a8c7be1", mp3: "music/sounds/07f87e77.mp3" },
+  { title: "Sakura Blade Duel",         genre: "和ロック",               time: "3:13", cat: "wa",     suno: "07f87e77-3936-4289-9245-ba0b4a8c7be1", mp3: "music/sounds/07f87e77.mp3", mml: "mml/sakurablade.html" },
   { title: "Before the Boss",           genre: "決戦の前",               time: "3:43", cat: "epic",   suno: "9de7ab30-6707-4117-87e0-a9183a8ac8fe", mp3: "music/sounds/9de7ab30.mp3", mml: "mml/bossprep.html" },
   { title: "月夜の祭り路",              genre: "和風・お祭り",           time: "3:03", cat: "wa",     suno: "8233b322-52b5-4d37-94c0-803051816008", mp3: "music/sounds/8233b322.mp3", mml: "mml/tsukiyo.html" },
   { title: "夜明けの丘越え",            genre: "ケルト",                 time: "2:52", cat: "celtic", suno: "ba626bd0-5f9a-4136-8be3-56077fe95296" },

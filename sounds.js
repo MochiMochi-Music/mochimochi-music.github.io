@@ -54,7 +54,7 @@ window.SOUNDS = [
   { title: "桜吹雪の宴",                genre: "和風・お祭り",           time: "3:06", cat: "wa",     suno: "05a3016e-e0d8-464c-ad21-97c04b97140d" },
   { title: "月下の舞",                  genre: "和風",                   time: "3:31", cat: "wa",     suno: "bd6d89a0-d35f-41aa-8831-2f5f6999291d" },
   { title: "クリスマス（北欧の冬）",    genre: "北欧の冬",               time: "2:37", cat: "nordic", suno: "0e0615f5-7fb3-4430-95f3-0d2bb5576161" },
-  { title: "おやすみ",                  genre: "ケルト・子守歌",         time: "3:07", cat: "celtic", suno: "6e95b6e3-5cfe-4d82-bf4c-68ec45c4a6c4" },
+  { title: "おやすみ",                  genre: "ケルト・子守歌",         time: "3:05", cat: "celtic", suno: "6e95b6e3-5cfe-4d82-bf4c-68ec45c4a6c4", mp3: "music/sounds/6e95b6e3.mp3", mml: "mml/oyasumi.html" },
   { title: "にぎやかな酒場",            genre: "ケルトの酒場",           time: "1:36", cat: "celtic", suno: "b0b09d65-4286-40f8-aff0-418805b9195f", mp3: "music/sounds/b0b09d65.mp3", mml: "mml/tavern.html" },
   { title: "聖夜のきらめき",            genre: "クリスマス",             time: "2:33", cat: "etc",    suno: "6df8d363-1b6b-496a-9dca-6c09841141e8" }
 ];

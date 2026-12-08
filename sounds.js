@@ -46,7 +46,7 @@ window.SOUNDS = [
   { title: "焚き火の灯",                genre: "北欧フォーク",           time: "2:04", cat: "nordic", suno: "dc7c1d2a-5abd-4aae-a518-87f381f1c225", mp3: "music/sounds/dc7c1d2a.mp3", mml: "mml/takibi.html" },
   { title: "月夜六楽",                  genre: "和風",                   time: "1:26", cat: "wa",     suno: "4bd2f29d-17f9-47e6-9756-eb968d3f6ebe" },
   { title: "雪の社",                    genre: "和風",                   time: "3:11", cat: "wa",     suno: "b374d342-f99b-44d4-937f-8f048150d2ab" },
-  { title: "桜祭の祝い調",              genre: "和風・お祭り",           time: "3:14", cat: "wa",     suno: "b6ad9120-d32e-432d-812a-9e24993d1c4d" },
+  { title: "桜祭の祝い調",              genre: "和風・お祭り",           time: "3:14", cat: "wa",     suno: "b6ad9120-d32e-432d-812a-9e24993d1c4d", mp3: "music/sounds/b6ad9120.mp3", mml: "mml/sakuramatsuri.html" },
   { title: "雪灯りの杜",                genre: "和風",                   time: "3:07", cat: "wa",     suno: "b791542a-f77e-435f-86e3-07888a635c95" },
   { title: "龍神の儀式",                genre: "和風・壮大",             time: "3:36", cat: "wa",     suno: "624b20d2-88b6-488a-b8e1-c0c42e83cd96" },
   { title: "竹林の風",                  genre: "和風・しずか",           time: "3:26", cat: "wa",     suno: "315f869a-34d4-49ce-9423-6aac71b8524f" },

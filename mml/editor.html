@@ -65,6 +65,7 @@ details{border-top:1px solid var(--line);padding-block:8px}summary{cursor:pointe
 @media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}#parts{grid-template-columns:repeat(3,minmax(0,1fr))}.pt .n{flex-wrap:wrap;font-size:14px}.pt small{margin-left:0}.pt .b>*{font-size:13px;flex-basis:30%}.pt .b [data-s]{flex-basis:55%}}
 header #tabs{justify-content:flex-start;gap:4px;margin-top:10px}header #tabs button{border:0;border-radius:10px 10px 0 0;min-width:96px}header #tabs [aria-selected=true]{background:var(--bg);color:var(--ink)}header.w{padding-bottom:0}
 #help{padding-block:24px 48px;max-width:1100px}#help h2{font-size:22px;margin:34px 0 10px}#help h2:first-child{margin-top:0}
+.lnk{border:0;background:none;padding:0;min-height:0;font-weight:700;text-decoration:underline;color:inherit}.lnk:hover{background:none}#help ul{padding-left:1.4em;margin:0 0 1em;max-width:46em}
 #help ol{padding-left:1.4em;margin:0}#help li{margin-bottom:8px}#help p{max-width:44em}
 #help svg{width:100%;height:auto;max-width:760px;display:block;border:1px solid var(--line);border-radius:12px;background:var(--roll)}#help svg text{font:700 15px "Zen Maru Gothic","Hiragino Sans",sans-serif;fill:var(--ink)}
 #help dl{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);margin:0;border-top:1px solid var(--line)}#help dt,#help dd{margin:0;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}#help dt{font-weight:700}
@@ -82,6 +83,7 @@ header #tabs{justify-content:flex-start;gap:4px;margin-top:10px}header #tabs but
 <div class="r" style="margin-top:8px"><button id="bLoad" class="go">この MML を開く</button><button id="bSample">見本を開く</button><button id="bClose">閉じる</button></div>
 <div id="saved"></div>
 <p class="hint">直した曲は、このブラウザに自動で保存されます（30曲まで）。ほかの人には見えません。大事な曲は MML をコピーして残してください。</p>
+<p class="hint">市販の曲やアニメ・ゲームの曲など、著作権のある曲を使う時は、<button id="bLaw" class="lnk">著作権の注意</button>を読んでください。</p>
 </section>
 <main id="main">
 <div class="w bar r"><input id="name" aria-label="曲名"><label>拍子 <select id="meter"><option value="384">4/4</option><option value="288">3/4・6/8</option></select></label>
@@ -120,8 +122,15 @@ header #tabs{justify-content:flex-start;gap:4px;margin-top:10px}header #tabs but
 <h2>iPhone・スマホの操作</h2>
 <p>音を押して選び、下のボタンで直します。指で動かすと画面が動くだけで、音は動きません。音が小さくて押しにくい時は「＋」で広げてください。</p>
 <h2>困った時</h2><dl><dt>小節の線がずれている</dt><dd>3/4 か 6/8 の曲かもしれません。「拍子」を切りかえてください。</dd><dt>音が出ない</dt><dd>端末の音量と消音モード、パートの「消音」を見てください。</dd><dt>ゲームと音がちがう</dt><dd>試し聴きの音は、ゲームの楽器とは別のものです。音量のバランスはゲームの中で確かめてください。</dd><dt>2400字をこえた</dt><dd>細かい音や音量の変化を減らすと短くなります。</dd><dt>チェックにたくさん出る</dt><dd>全部を直す必要はありません。押すとその場所に飛ぶので、聞いて気になる所だけ直してください。</dd><dt>保存した曲が消えた</dt><dd>曲は使っているブラウザの中にだけ残ります。履歴やサイトのデータを消すとなくなるので、大事な曲は MML をコピーして残してください。</dd></dl>
+<h2 id="law">著作権のある曲を使う時の注意</h2>
+<p>市販の曲、アニメやゲームの曲、ほかの人が作った曲や楽譜には、著作権があります。耳で聞いて自分で作った MML や、このツールで直した MML でも、元の曲の著作権はなくなりません。</p>
+<ul><li><b>人に渡す・公開する前に確かめてください。</b>著作権のある曲の MML を、許可なく SNS・ブログ・掲示板などに載せたり、配ったり、売ったりすると、著作権の侵害になることがあります。</li>
+<li><b>ほかの人が作った MML は、作った人の決まりを守ってください。</b>「転載禁止」「改変禁止」などと書かれている時は、それに従ってください。</li>
+<li><b>ゲームの中での演奏や、録画・配信は、</b>ゲームの利用規約と、使う動画サイトなどの決まりも確かめてください。</li>
+<li><b>安心して使えるのは、</b>自分で作った曲、作った人が許可している曲、著作権の保護期間が終わった曲です。古い曲でも、新しい編曲には別に著作権があることがあります。</li></ul>
+<p>このツールは、曲を使う許可を出すものではありません。どの曲を使い、どこに出すかは、使う人の責任で判断してください。ここに書いたのは一般的な注意です。迷った時は、公開せずに、権利を持っている人や JASRAC などの管理団体に確かめてください。</p>
 </section>
-<footer id="foot" class="w"><p>貼り付けた MML や直した曲は、使っている人のブラウザの中だけに残り、どこにも送られません。ページを開いた回数だけ、Google アナリティクスで集計しています。</p><p>ファンによる非公式のツールです。『マビノギモバイル』および NEXON とは関係ありません。</p><p>作った人：もちもち（X：<a href="https://x.com/oOMochiMochiOo" target="_blank" rel="noopener">@oOMochiMochiOo</a>）　<a href="./">MML楽譜</a>　<a href="../">曲集</a></p></footer>
+<footer id="foot" class="w"><p>貼り付けた MML や直した曲は、使っている人のブラウザの中だけに残り、どこにも送られません。ページを開いた回数だけ、Google アナリティクスで集計しています。</p><p>著作権のある曲の MML を、許可なく公開・配布しないでください。くわしくは<button class="lnk">著作権の注意</button>へ。</p><p>ファンによる非公式のツールです。『マビノギモバイル』および NEXON とは関係ありません。</p><p>作った人：もちもち（X：<a href="https://x.com/oOMochiMochiOo" target="_blank" rel="noopener">@oOMochiMochiOo</a>）　<a href="./">MML楽譜</a>　<a href="../">曲集</a></p></footer>
 <div id="toast" role="status" hidden></div>
 <script>
 {
@@ -399,6 +408,7 @@ $('diff').onclick=e=>{if(e.target.id!=='bBack')return;undo.push(snap());redo=[];
 function saved(){const b=$('saved');b.replaceChildren();if(docs.length){const h=document.createElement('h2');h.textContent='保存した曲';b.append(h)}
   docs.forEach(d=>{const r=document.createElement('div'),o=document.createElement('button'),x=document.createElement('button');o.className='o';o.textContent=d.name||'（名前なし）';o.onclick=()=>load(d);x.textContent='消す';let c=0;x.onclick=()=>{if(!c){c=1;x.textContent='本当に消す';return}docs=docs.filter(y=>y!==d);store();saved()};r.append(o,x);b.append(r)})}
 function tab(h){$('help').hidden=!h;$('main').hidden=h;if(h)$('open').hidden=true;$('tHelp').setAttribute('aria-selected',h);$('tEdit').setAttribute('aria-selected',!h);if(h)stop();else if(doc){size();draw()}}
+for(const b of document.querySelectorAll('.lnk'))b.onclick=()=>{tab(true);$('law').scrollIntoView()};
 $('tHelp').onclick=()=>{tab(true);scrollTo(0,0)};$('tEdit').onclick=()=>tab(false);
 $('bOpen').onclick=()=>{tab(false);$('open').hidden=!$('open').hidden;if(!$('open').hidden){saved();$(each?'e0':'src').focus()}};$('bClose').onclick=()=>$('open').hidden=true;
 const one=t=>t.replace(/MML@|;|\s/gi,''),BX=PN.map((_,i)=>'e'+i);let each=false;

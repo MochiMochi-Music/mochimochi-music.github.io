@@ -1,6 +1,6 @@
 // サウンド集（楽器だけの曲）。SUNO の曲ページへのリンクと、MP3 がある曲はこのページで再生（2026-12-06：MML を作る時に DL した MP3 を置く）
 //   title : 曲名   genre : ジャンル（カードに出る）   time : 長さ
-//   cat   : 絞り込みの分類（celtic / wa / epic / nordic / etc）
+//   cat   : 絞り込みの分類（vf / ny / xmas / celtic / wa / epic / nordic / etc）
 //   suno  : SUNO の曲ID（https://suno.com/song/<ID>）   cover : images/sounds/ の絵（IDの先頭8文字）
 //   mp3   : このページで再生する MP3（music/sounds/ の中。SUNO のIDの先頭8文字.mp3）。無い曲は「SUNO で聴く」だけ
 //   mml   : マビノギモバイルの合奏MMLのページ（mml/<キー>.html。make_site_mml.py で書き出す）
@@ -8,6 +8,8 @@
 // 曲を足すときは、下に1行足して、絵を images/sounds/ に入れます（絵がなければアイコンが出ます）
 window.SOUND_CATS = [
   { id: "all",    name: "すべて" },
+  { id: "vf",     name: "バイオリンとフルート" },
+  { id: "ny",     name: "年末年始" },
   { id: "xmas",   name: "クリスマス" },
   { id: "celtic", name: "ケルト" },
   { id: "wa",     name: "和風" },
@@ -16,6 +18,40 @@ window.SOUND_CATS = [
   { id: "etc",    name: "いろいろ" }
 ];
 window.SOUNDS = [
+  { title: "星灯りの市", genre: "バイオリンとフルート・8分の6拍子", time: "3:11", cat: "vf", cover: "images/sounds/006c73d6.jpg", mp3: "music/sounds/006c73d6.mp3" },
+  { title: "春待ちの窓辺", genre: "バイオリンとフルート・ワルツ", time: "3:27", cat: "vf", cover: "images/sounds/dfb26f21.jpg", mp3: "music/sounds/dfb26f21.mp3" },
+  { title: "帰り道の灯り", genre: "バイオリンとフルート・しっとり", time: "3:04", cat: "vf", cover: "images/sounds/8b014267.jpg", mp3: "music/sounds/8b014267.mp3" },
+  { title: "月映りの湖", genre: "バイオリンとフルート・しずか", time: "3:18", cat: "vf", cover: "images/sounds/657e05fe.jpg", mp3: "music/sounds/657e05fe.mp3" },
+  { title: "冬銀河の約束", genre: "バイオリンとフルート・バラード", time: "3:46", cat: "vf", cover: "images/sounds/f264b999.jpg", mp3: "music/sounds/f264b999.mp3" },
+  { title: "Sunny Grace", genre: "バイオリンとフルート・明るめ", time: "2:27", cat: "vf", cover: "images/sounds/fdc71765.jpg", mp3: "music/sounds/fdc71765.mp3" },
+  { title: "提灯横丁の夜祭", genre: "バイオリンとフルート・お祭り", time: "2:29", cat: "vf", cover: "images/sounds/3fe3eb81.jpg", mp3: "music/sounds/3fe3eb81.mp3" },
+  { title: "雪解けの手紙", genre: "バイオリンとフルート・しっとり", time: "3:53", cat: "vf", cover: "images/sounds/ba32f8e1.jpg", mp3: "music/sounds/ba32f8e1.mp3" },
+  { title: "除夜の灯り", genre: "バイオリン四重奏・雪の大晦日", time: "3:12", cat: "ny", cover: "images/sounds/68edd6cc.jpg", mp3: "music/sounds/68edd6cc.mp3" },
+  { title: "初春の舞", genre: "バイオリン四重奏・お正月", time: "1:44", cat: "ny", cover: "images/sounds/2d2d10b7.jpg", mp3: "music/sounds/2d2d10b7.mp3" },
+  { title: "ゆく年の雪", genre: "バイオリン四重奏・年の瀬", time: "3:12", cat: "ny", cover: "images/sounds/e8c84c11.jpg", mp3: "music/sounds/e8c84c11.mp3" },
+  { title: "晴れ着の朝", genre: "バイオリン四重奏・お正月", time: "1:59", cat: "ny", cover: "images/sounds/23e83b89.jpg", mp3: "music/sounds/23e83b89.mp3" },
+  { title: "百八つの祈り", genre: "バイオリン四重奏・3拍子", time: "3:08", cat: "ny", cover: "images/sounds/1ef12113.jpg", mp3: "music/sounds/1ef12113.mp3" },
+  { title: "初詣の参道", genre: "バイオリン四重奏・お正月", time: "2:22", cat: "ny", cover: "images/sounds/545e228e.jpg", mp3: "music/sounds/545e228e.mp3" },
+  { title: "年越しの合戦", genre: "バイオリン四重奏・戦い", time: "2:31", cat: "ny", cover: "images/sounds/65ad53db.jpg", mp3: "music/sounds/65ad53db.mp3" },
+  { title: "初陣の太刀", genre: "バイオリン四重奏・戦い", time: "2:09", cat: "ny", cover: "images/sounds/b3e8cf7f.jpg", mp3: "music/sounds/b3e8cf7f.mp3" },
+  { title: "新年の戦い", genre: "バイオリン四重奏・戦い", time: "2:23", cat: "ny", cover: "images/sounds/353b143d.jpg", mp3: "music/sounds/353b143d.mp3" },
+  { title: "嵐の前の静寂", genre: "バイオリン四重奏・しっとり", time: "3:18", cat: "ny", cover: "images/sounds/978a3f04.jpg", mp3: "music/sounds/978a3f04.mp3" },
+  { title: "年末の嵐", genre: "バイオリン四重奏・吹雪", time: "2:51", cat: "ny", cover: "images/sounds/4557e825.jpg", mp3: "music/sounds/4557e825.mp3" },
+  { title: "雪明かりの帰り道", genre: "バイオリン四重奏・しっとり", time: "3:44", cat: "ny", cover: "images/sounds/afe5212d.jpg", mp3: "music/sounds/afe5212d.mp3" },
+  { title: "灯油ストーブの夜", genre: "バイオリン四重奏・しっとり", time: "3:12", cat: "ny", cover: "images/sounds/97e42748.jpg", mp3: "music/sounds/97e42748.mp3" },
+  { title: "遠い日の年賀状", genre: "バイオリン四重奏・しっとり", time: "3:23", cat: "ny", cover: "images/sounds/22c56786.jpg", mp3: "music/sounds/22c56786.mp3" },
+  { title: "初明かり", genre: "バイオリン四重奏・しっとり", time: "3:27", cat: "ny", cover: "images/sounds/9fbfed5c.jpg", mp3: "music/sounds/9fbfed5c.mp3" },
+  { title: "Snowy Market Stroll", genre: "クリスマス・雪の市場", time: "2:31", cat: "xmas", cover: "images/sounds/c488dd3d.jpg", mp3: "music/sounds/c488dd3d.mp3", mml: "mml/snowy.html" },
+  { title: "Candlelit Waltz", genre: "クリスマス・ろうそくのワルツ", time: "2:33", cat: "xmas", cover: "images/sounds/36eb0695.jpg", mp3: "music/sounds/36eb0695.mp3", mml: "mml/candle.html" },
+  { title: "Gift Wrapping Morning", genre: "クリスマス・プレゼント包みの朝", time: "1:07", cat: "xmas", cover: "images/sounds/1248435f.jpg", mp3: "music/sounds/1248435f.mp3" },
+  { title: "Fireside Lullaby", genre: "クリスマス・暖炉の子守歌", time: "2:50", cat: "xmas", cover: "images/sounds/6d3720f6.jpg", mp3: "music/sounds/6d3720f6.mp3" },
+  { title: "Twinkle Lights Waltz", genre: "クリスマス・きらめきのワルツ", time: "3:18", cat: "xmas", cover: "images/sounds/433e6a19.jpg", mp3: "music/sounds/433e6a19.mp3" },
+  { title: "Starlit Violin Glow", genre: "クリスマス・ほしあかりのバイオリン", time: "3:13", cat: "xmas", cover: "images/sounds/93dd0c62.jpg", mp3: "music/sounds/93dd0c62.mp3" },
+  { title: "Violin Illumination Quartet", genre: "クリスマス・バイオリン四重奏", time: "1:47", cat: "xmas", cover: "images/sounds/9933bad4.jpg", mp3: "music/sounds/9933bad4.mp3" },
+  { title: "Fireworks Festival Dance", genre: "花火の祭り踊り", time: "2:14", cat: "etc", cover: "images/sounds/1393409c.jpg", mp3: "music/sounds/1393409c.mp3" },
+  { title: "Harvest Moon Carnival", genre: "収穫月のお祭り", time: "1:57", cat: "etc", cover: "images/sounds/f997b6f5.jpg", mp3: "music/sounds/f997b6f5.mp3" },
+  { title: "月祭り", genre: "収穫月のお祭り（別テイク）", time: "1:29", cat: "etc", cover: "images/sounds/07f7b6b2.jpg", mp3: "music/sounds/07f7b6b2.mp3" },
+  { title: "Sunny Parade", genre: "おひさまパレード", time: "2:22", cat: "etc", cover: "images/sounds/32bd6127.jpg", mp3: "music/sounds/32bd6127.mp3" },
   { title: "MochiMochi's X'mas Cafe",   genre: "クリスマス・カフェジャズ",   time: "2:53", cat: "xmas", cover: "images/sounds/xcafe.jpg",  mp3: "music/sounds/xcafe.mp3", mml: "mml/xcafe.html" },
   { title: "MochiMochi's X'mas Bar",    genre: "クリスマス・ラウンジジャズ", time: "3:32", cat: "xmas", cover: "images/sounds/xbar.jpg",   mp3: "music/sounds/xbar.mp3", mml: "mml/xbar.html" },
   { title: "MochiMochi's X'mas Party",  genre: "クリスマス・ダンスポップ",   time: "2:22", cat: "xmas", cover: "images/sounds/xparty.jpg", mp3: "music/sounds/xparty.mp3", mml: "mml/xparty.html" },

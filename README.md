@@ -49,6 +49,11 @@ SUNO に登録していない人でも、曲集ページならブラウザだけ
 - `cat` で絞り込みのジャンルを決めます（celtic・wa・epic・nordic・etc）
 - もとのプレイリスト：https://suno.com/playlist/29deffcc-def3-43da-955d-bc6ecd9dfb8d
 
+## MML 直し屋さん（mml/editor.html）
+
+MML を貼り付けて、直して、試し聴きできるツールです。このファイル1つで動きます。
+`mml/index.html` の「使い方」からリンクしています。
+
 ## フォルダの中身
 
 ```

@@ -34,7 +34,8 @@ window.PLAYLISTS = [
       { title: "〜ふたりで メリーソング〜", sub: "A Merry Song for Two",          file: "music/19.mp3", cover: "images/covers/19.jpg", suno: "1385b071-1e66-4d6b-b782-681b020d7d01" },
       { title: "〜わたしたち おとなに なりました〜", sub: "We've Grown Up",              file: "music/20.mp3", cover: "images/covers/20.jpg", suno: "584ad112-41ac-4dd8-8a25-c36c9021225a" },
       { title: "〜あったかコーデ ください〜", sub: "Warm Outfits, Please",        file: "music/21.mp3", cover: "images/covers/21.jpg", suno: "952312ac-6492-436b-a847-a3d57df02fea" },
-      { title: "〜おおみそか なのに こどもです〜", sub: "New Year's Eve, but We're Kids Again", file: "music/22.mp3", cover: "images/covers/22.jpg", suno: "50277a88-9731-45ce-af42-d09b9baecd5c" }
+      { title: "〜おおみそか なのに こどもです〜", sub: "New Year's Eve, but We're Kids Again", file: "music/22.mp3", cover: "images/covers/22.jpg", suno: "50277a88-9731-45ce-af42-d09b9baecd5c" },
+      { title: "〜まっかな モコの おしょうがつ〜", sub: "Moco's Big Red New Year", file: "music/23.mp3", cover: "images/covers/23.jpg", suno: "5a113151-f148-43bd-a804-bd11ea6666ab" }
     ]
   }
 ];
